@@ -1,0 +1,1753 @@
+{
+  "generated_at_utc": "2026-11-30T18:19:16.981730+00:00",
+  "status": "AWAITING_MANUAL_REVIEW",
+  "random_state": 42,
+  "provider": "google_ai_studio",
+  "model": "gemini-3.5-flash-lite",
+  "sampling_strategy": "Hybrid (15 centroid-closest + 10 random spread = 25/cluster)",
+  "clusters": {
+    "0": {
+      "cluster_id": 0,
+      "size": 11484,
+      "share_pct": 16.41,
+      "llm_proposed_label": "Politics & Government",
+      "description": "This cluster covers news articles focusing on federal administration actions, legal challenges involving government policies, civil liberties, and political disputes.",
+      "key_themes": [
+        "Government policy and legal challenges",
+        "First Amendment and free speech issues",
+        "Judicial rulings on administration actions",
+        "Immigration and border enforcement policy",
+        "Political campaigns and elections"
+      ],
+      "confidence": "high",
+      "sample_titles_preview": [
+        "After Banishing Journalists for Writing 'Purposely Negative' Stories, Trump Invokes 'National Security'",
+        "Judge Finds Rubio and Noem Intentionally Targeted Pro-Palestine Activists to Chill Speech",
+        "President Trump's Legal Argument in Support of Excluding CNN, MS NOW, and Politico from the White House",
+        "How Politico's Negligence and Ignorance Helped Float Another DHS Lie",
+        "New Attack Launched Against Trump's Corrupt US Attorney Scheme"
+      ],
+      "representative_samples": [
+        {
+          "Article_ID": 26978,
+          "Title": "After Banishing Journalists for Writing 'Purposely Negative' Stories, Trump Invokes 'National Security'",
+          "Source": "Reason",
+          "Summary": "President Donald Trump abruptly banned CNN, MS NOW, and Politico from the White House, initially citing consistently negative reporting of fake news. In response to a subsequent lawsuit filed by the news outlets, government lawyers have attempted to justify the ban on national se",
+          "Entities": "Trump Invokes ' (ORG); National Security' (ORG); Donald Trump (PERSON); CNN (ORG); MS NOW (ORG); Politico (PERSON); the White House (ORG); B",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3162
+        },
+        {
+          "Article_ID": 42095,
+          "Title": "Judge Finds Rubio and Noem Intentionally Targeted Pro-Palestine Activists to Chill Speech",
+          "Source": "The Intercept",
+          "Summary": "Federal Judge William G. Young ruled that the Trump administration unconstitutionally targeted noncitizens for pro-Palestine advocacy to suppress political speech. The landmark opinion found that Secretary of State Marco Rubio and Homeland Security Secretary Kristi Noem misused t",
+          "Entities": "Finds Rubio (PERSON); Noem Intentionally Targeted Pro-Palestine Activists (ORG); Chill Speech (PERSON); William G. Young (PERSON); Trump (PE",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3209
+        },
+        {
+          "Article_ID": 27001,
+          "Title": "President Trump's Legal Argument in Support of Excluding CNN, MS NOW, and Politico from the White House",
+          "Source": "Reason",
+          "Summary": "The Trump administration's legal team filed an opposition brief defending the exclusion of CNN, MS NOW, and Politico from White House press areas. Government lawyers argued that even if parts of the White House grounds are classified as nonpublic forums under previous legal prece",
+          "Entities": "Trump (PERSON); CNN (ORG); MS NOW (ORG); Politico (PERSON); the White House (ORG); White House (ORG); U.S. (GPE); Timothy Kelly (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.327
+        },
+        {
+          "Article_ID": 55751,
+          "Title": "How Politico's Negligence and Ignorance Helped Float Another DHS Lie",
+          "Source": "Talking Points Memo",
+          "Summary": "Political reporting from outlets like Politico has amplified unsubstantiated claims by the Department of Homeland Security regarding thousands of non-citizens on voter rolls in California and other states. Critics argue that repeating these unverified assertions reflects journali",
+          "Entities": "Politico (ORG); the Department of Homeland Security (ORG); California (GPE); Trump (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3281
+        },
+        {
+          "Article_ID": 54970,
+          "Title": "New Attack Launched Against Trump's Corrupt US Attorney Scheme",
+          "Source": "Talking Points Memo",
+          "Summary": "President Trump has utilized temporary appointments to install allies like Alina Habba and Lindsey Halligan as U.S. attorneys, bypassing Senate confirmation processes. This strategy aims to exert executive control over federal prosecutors in blue states while circumventing the co",
+          "Entities": "US (GPE); Trump (PERSON); Alina Habba (ORG); Lindsey Halligan (PERSON); U.S. (GPE); Senate (ORG); Appointments Clause (ORG); Seattle (GPE); ",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3283
+        },
+        {
+          "Article_ID": 34311,
+          "Title": "New Legal Documents Show Marco Rubio Targeted Students for Op-Eds and Protesting",
+          "Source": "The Intercept",
+          "Summary": "Newly unsealed legal documents reveal that Secretary of State Marco Rubio targeted international students and academics for deportation based on their protected speech rather than actual support for terrorism. The Department of Homeland Security and State Department records contr",
+          "Entities": "State (ORG); Marco Rubio (PERSON); The Department of Homeland Security (ORG); State Department (ORG); Trump (ORG); Mahmoud Khalil (PERSON); ",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3316
+        },
+        {
+          "Article_ID": 45679,
+          "Title": "WIN: Judge Blocks Trump's Efforts to Kneecap Renewables",
+          "Source": "CleanTechnica",
+          "Summary": "A federal judge in Boston ruled in favor of renewable energy developers, temporarily blocking several regulatory rollbacks initiated by the Trump administration. The U.S. District Court decision halted five separate agency actions targeting clean energy development. Donald Trump'",
+          "Entities": "WIN (ORG); Blocks Trump (PERSON); Kneecap Renewables (ORG); Boston (GPE); Trump (PERSON); The U.S. (ORG); District Court (ORG); Donald Trump",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3337
+        },
+        {
+          "Article_ID": 26038,
+          "Title": "A Redditor Criticized ICE. Trump Is Trying to Unmask Them by Dragging the Company to a Secret Grand Jury.",
+          "Source": "The Intercept",
+          "Summary": "Reddit was ordered by a federal court to appear before a Washington, D.C., grand jury after declining to comply with an Immigration and Customs Enforcement subpoena seeking to unmask an anonymous user. U.S. immigration agents have spent weeks attempting to identify the critic of ",
+          "Entities": "Unmask Them (ORG); Washington (GPE); D.C. (GPE); Immigration and Customs Enforcement (ORG); U.S. (GPE); the First Amendment (LAW)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3338
+        },
+        {
+          "Article_ID": 20745,
+          "Title": "Trump Admin Lobs Half-Hearted Hail Mary in Effort to Coerce States to Overhaul Elections",
+          "Source": "Talking Points Memo",
+          "Summary": "The U.S. Department of Justice appealed a federal judge's ruling that blocked its attempt to withhold FEMA funds to coerce states into altering election administration practices. U.S. District Judge Amir Ali previously rejected the administration's legal rationale, calling the ef",
+          "Entities": "Trump Admin Lobs Half-Hearted Hail Mary (PERSON); Effort (GPE); The U.S. Department of Justice (ORG); FEMA (ORG); U.S. (GPE); Amir Ali (PERS",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3358
+        },
+        {
+          "Article_ID": 399,
+          "Title": "Why a Case Against ICC Sanctions Is a Major Victory for Palestine Human Rights Work",
+          "Source": "The Intercept",
+          "Summary": "A federal judge ruled that the Trump administration cannot punish Americans for sharing evidence of Israeli war crimes with the International Criminal Court. The decision also blocked penalties for sharing information with sanctioned Palestinian human rights groups and a UN offic",
+          "Entities": "Trump (PERSON); Americans (NORP); Israeli (NORP); the International Criminal Court (ORG); Palestinian (NORP); UN (ORG); Donald Trump (PERSON",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.336
+        },
+        {
+          "Article_ID": 35657,
+          "Title": "Trump Wants the FCC To Punish His Enemies",
+          "Source": "Reason",
+          "Summary": "President Donald Trump recently threatened to use the Federal Communications Commission against Meet the Press host Kristen Welker. The Reason Roundtable panel discussed Trump's willingness to leverage government power against unfavorable media coverage. They also debated the cur",
+          "Entities": "Trump Wants (PERSON); FCC (ORG); Donald Trump (PERSON); the Federal Communications Commission (ORG); Meet the Press (ORG); Kristen Welker (P",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3366
+        },
+        {
+          "Article_ID": 48963,
+          "Title": "Trump Is Prosecuting a Congressional Democrat for Doing Her Job. The Media's Response: No Big Deal.",
+          "Source": "The Intercept",
+          "Summary": "The Department of Justice under the Trump administration filed criminal charges against Democratic Representative LaMonica McIver following an oversight visit to a New Jersey ICE facility. Rep. McIver was accused of assaulting an Immigration and Customs Enforcement officer during",
+          "Entities": "Trump Is Prosecuting a Congressional (ORG); Democrat (NORP); Media (ORG); The Department of Justice (ORG); Trump (ORG); Democratic (NORP); L",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3374
+        },
+        {
+          "Article_ID": 44355,
+          "Title": "The Student Newspaper Suing Marco Rubio Over Targeted Deportations",
+          "Source": "The Intercept",
+          "Summary": "The Stanford Daily has filed a First Amendment lawsuit against Secretary of State Marco Rubio and Homeland Security Secretary Kristi Noem. The independent student newspaper is challenging targeted deportation tactics used against foreign student journalists who criticized Israel'",
+          "Entities": "The Student Newspaper Suing (ORG); Marco Rubio (PERSON); The Stanford Daily (ORG); First Amendment (LAW); State (ORG); Homeland Security (OR",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3441
+        },
+        {
+          "Article_ID": 54385,
+          "Title": "The Brief: Trump Admin Concedes a Blunt Truth About Russ Vought's OMB",
+          "Source": "Talking Points Memo",
+          "Summary": "Court filings reveal that the administration withheld Biden-era clean energy grant funds exclusively from states that voted for Kamala Harris in 2024. The admission highlights ongoing legal disputes between federal authorities and academic researchers over political targeting of ",
+          "Entities": "Trump Admin (PERSON); Russ Vought's (PERSON); Biden-era (ORG); Kamala Harris (PERSON); U.S. (GPE); Hormuz (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3444
+        },
+        {
+          "Article_ID": 20923,
+          "Title": "Trump Keeps Contradicting the 'National Security' Rationale for Banishing Disfavored Journalists",
+          "Source": "Reason",
+          "Summary": "The Trump administration faced mounting scrutiny for offering contradictory justifications after banning prominent media outlets like CNN, MS NOW, and Politico from the White House. President Trump initially defended the ban by labeling the organizations as purveyors of fake and ",
+          "Entities": "Trump Keeps Contradicting (PERSON); Trump (PERSON); CNN (ORG); MS NOW (ORG); Politico (PERSON); the White House (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3446
+        },
+        {
+          "Article_ID": 10155,
+          "Title": "Blanche Is Trying to Give Fox News Viewers Something to Live For",
+          "Source": "Talking Points Memo",
+          "Summary": "Attorney General Todd Blanche has been utilizing appearances on Fox News to outline potential legal threats against various Democrats following recent midterm elections. The communications appear strategically timed to address post-election anxieties among the network's viewershi",
+          "Entities": "Blanche (ORG); Fox News Viewers Something to Live For (ORG); Todd Blanche (PERSON); Fox News (ORG); Democrats (NORP); Washington (GPE)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4656
+        },
+        {
+          "Article_ID": 66713,
+          "Title": "Why is coming out at work still so tough?",
+          "Source": "WorkLife",
+          "Summary": "A payroll service manager named Sophie Friedrich shared her difficulties coming out as queer in a workplace lacking an inclusive culture and appreciation. Research indicates that 53% of employed LGBTQ+ individuals feel their companies fail to foster an environment essential for t",
+          "Entities": "Sophie Friedrich (PERSON); 53% (PERCENT)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.7451
+        },
+        {
+          "Article_ID": 3876,
+          "Title": "Senate Dems Slam GOP & GAO Nom at the Center of Trump's Last Minute Power Grab",
+          "Source": "Talking Points Memo",
+          "Summary": "The Senate Homeland Security and Governmental Affairs Committee convened a contentious confirmation hearing for Eric Ueland, Trump's nominee to lead the Government Accountability Office. Ueland, a top official at the Office of Management and Budget, faces scrutiny over his abilit",
+          "Entities": "Senate Dems Slam GOP & (ORG); GAO Nom (PERSON); Last Minute Power Grab (ORG); The Senate Homeland Security (ORG); Governmental Affairs Commi",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4112
+        },
+        {
+          "Article_ID": 43711,
+          "Title": "Supreme Court Rules Against Missouri's Bid to Snatch Extra Seat in Midterms",
+          "Source": "Talking Points Memo",
+          "Summary": "The U.S. Supreme Court denied a request by Missouri Republicans to implement a disputed gerrymandered congressional map that would heavily favor Republicans. Shortly afterward, U.S. District Judge Stephen Clark issued a temporary restraining order requiring the state to use the m",
+          "Entities": "Supreme Court Rules (ORG); Missouri (GPE); The U.S. Supreme Court (ORG); Republicans (NORP); U.S. (GPE); Stephen Clark (PERSON); Republican ",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.535
+        },
+        {
+          "Article_ID": 15621,
+          "Title": "Atlanta's Former Mayor Is Running for Georgia Governor. The 2020 Protests Could Cost Her the Race.",
+          "Source": "Reason",
+          "Summary": "Former Atlanta Mayor Keisha Lance Bottoms is running for Georgia Governor against Republican businessman Rick Jackson, facing attacks regarding the civil unrest during her mayoral term in 2020. While Democrats anticipate strong nationwide midterms, Bottoms faces a distinct challe",
+          "Entities": "Atlanta (GPE); Georgia (GPE); Keisha Lance Bottoms (PERSON); Republican (NORP); Rick Jackson (PERSON); Democrats (NORP); Bottoms (ORG); Jon ",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6274
+        },
+        {
+          "Article_ID": 27200,
+          "Title": "The Media Just Can't Help Turning Iran Fighter Jet Rescue Into \"Black Hawk Down\"",
+          "Source": "The Intercept",
+          "Summary": "Mainstream media outlets faced heavy criticism for drawing dramatic parallels to the film Black Hawk Down while reporting on the rescue of a U.S. airman shot down over Iran. News organizations across the country published remarkably similar narratives detailing the nighttime resc",
+          "Entities": "U.S. (GPE); Iran (GPE); American (NORP)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6651
+        },
+        {
+          "Article_ID": 54710,
+          "Title": "California Spent $450 Million on a Failed 911 System. Now, the State Is Restarting the Project.",
+          "Source": "Reason",
+          "Summary": "California is restarting its Next Generation 911 project after an initial $450 million overhaul resulted in severe delays, dispatcher confusion, and compromised emergency care. Launched in 2019 by Governor Gavin Newsom, the initiative aimed to replace antiquated analog infrastruc",
+          "Entities": "California Spent (ORG); $450 Million (MONEY); the State Is Restarting the Project (ORG); California (GPE); Next Generation 911 (PRODUCT); Ga",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.553
+        },
+        {
+          "Article_ID": 1288,
+          "Title": "'We have no interest in hearing from Huw Edwards', Downing Street says",
+          "Source": "BBC Politics",
+          "Summary": "Downing Street has stated that broadcasters must act responsibly and that there is no public interest in hearing from disgraced former BBC News presenter Huw Edwards. Edwards, convicted in 2024 of making indecent images of children, recently participated in interviews for a Chann",
+          "Entities": "Huw Edwards' (ORG); Downing Street (ORG); BBC News (ORG); Huw Edwards (ORG); Edwards (PERSON); Channel 4 (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6301
+        },
+        {
+          "Article_ID": 36187,
+          "Title": "A Federal Judge Slams the Brakes on Big Bend Border Wall Construction",
+          "Source": "Mother Jones Politics",
+          "Summary": "Federal Judge Kathleen Cardone granted a preliminary injunction halting border wall construction in Texas's Big Bend sector. The ruling pauses barrier projects across national and state parks after conservation groups and local residents argued the construction would cause irrepa",
+          "Entities": "Kathleen Cardone (PERSON); Texas (GPE); Big Bend (ORG); Customs (ORG); Border Protection (ORG); the Department of Justice (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5565
+        },
+        {
+          "Article_ID": 42451,
+          "Title": "Pseudoscience: The Conspiracy Against Science",
+          "Source": "Science-Based Medicine",
+          "Summary": "Pseudoscience: The Conspiracy Against Science is a newly edited collection featuring 22 essays by prominent scientists from diverse disciplines. The volume examines the cognitive biases, historical factors, and societal mechanisms that drive the widespread acceptance of fake news",
+          "Entities": "nan",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6867
+        }
+      ]
+    },
+    "1": {
+      "cluster_id": 1,
+      "size": 9843,
+      "share_pct": 14.07,
+      "llm_proposed_label": "Sports",
+      "description": "This cluster covers professional sports news, primarily focusing on NFL and NBA player injuries, roster moves, game previews, and team management updates.",
+      "key_themes": [
+        "Player Injuries & Status Updates",
+        "Roster Moves & Trades",
+        "Game Previews & Analysis",
+        "Quarterback & Lineup Changes",
+        "Team Management & Coaching Decisions"
+      ],
+      "confidence": "high",
+      "sample_titles_preview": [
+        "Commanders WR Treylon Burks gets injury downgrade for Giants TNF game, but Dan Quinn isn't worried",
+        "Packers reveal Micah Parsons, Josh Jacobs official injury status for Rams clash",
+        "Browns' Harold Fannin Jr. injury upgrade is good news for pivotal Raiders clash",
+        "Hawks need Jalen Johnson to fix fatal flaw, Kingston Flemings to grow up fast after CJ McCollum injury",
+        "Ex-UFL MVP works out with Ravens as QB search seemingly not done yet"
+      ],
+      "representative_samples": [
+        {
+          "Article_ID": 39215,
+          "Title": "Commanders WR Treylon Burks gets injury downgrade for Giants TNF game, but Dan Quinn isn't worried",
+          "Source": "ClutchPoints",
+          "Summary": "Washington Commanders wide receiver Treylon Burks missed practice due to a foot injury, raising doubts about his availability for the upcoming Thursday Night Football game against the New York Giants. Head coach Dan Quinn downplayed the absence, indicating that resting Burks was ",
+          "Entities": "Commanders WR Treylon Burks (ORG); Giants (ORG); Dan Quinn (PERSON); Washington Commanders (ORG); Treylon Burks (ORG); the New York Giants (",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2706
+        },
+        {
+          "Article_ID": 9471,
+          "Title": "Packers reveal Micah Parsons, Josh Jacobs official injury status for Rams clash",
+          "Source": "ClutchPoints",
+          "Summary": "The Green Bay Packers have listed edge rusher Micah Parsons and running back Josh Jacobs as questionable ahead of their NFC showdown against the Los Angeles Rams. Parsons is expected to make his return from an ACL injury sustained last season, while Jacobs is managing a finger in",
+          "Entities": "Josh Jacobs (PERSON); Rams (PERSON); The Green Bay Packers (ORG); Micah Parsons (ORG); NFC (ORG); the Los Angeles Rams (ORG); ACL (ORG); Jac",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2708
+        },
+        {
+          "Article_ID": 2317,
+          "Title": "Browns' Harold Fannin Jr. injury upgrade is good news for pivotal Raiders clash",
+          "Source": "ClutchPoints",
+          "Summary": "The Cleveland Browns announced that tight end Harold Fannin Jr. was a full participant in Thursday's practice, upgrading his status as he manages a recurring groin injury ahead of their Sunday Night Football game against the Las Vegas Raiders. However, because the team only held ",
+          "Entities": "Browns (PERSON); Harold Fannin Jr. (PERSON); Raiders (PERSON); Cleveland Browns (ORG); the Las Vegas Raiders (ORG); the New Orleans Saints (",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2761
+        },
+        {
+          "Article_ID": 25218,
+          "Title": "Hawks need Jalen Johnson to fix fatal flaw, Kingston Flemings to grow up fast after CJ McCollum injury",
+          "Source": "ClutchPoints",
+          "Summary": "The Atlanta Hawks face significant roster adjustments after veteran guard CJ McCollum was diagnosed with a left calf strain and sidelined indefinitely. Sitting at 8-6 in the Eastern Conference, the team will need to rely more heavily on younger guards like Kingston Flemings and d",
+          "Entities": "Jalen Johnson (PERSON); Kingston Flemings (GPE); CJ McCollum (ORG); The Atlanta Hawks (ORG); Quin Snyder (PERSON); McCollum (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2865
+        },
+        {
+          "Article_ID": 49110,
+          "Title": "Ex-UFL MVP works out with Ravens as QB search seemingly not done yet",
+          "Source": "ClutchPoints",
+          "Summary": "The Baltimore Ravens are actively evaluating quarterback options ahead of their Week 9 Thursday Night Football matchup against the Jacksonville Jaguars. With starting quarterback Lamar Jackson expected to miss time due to injury and backup Tyler Huntley banged up, rookie third-st",
+          "Entities": "MVP (ORG); Ravens (ORG); QB (GPE); Lamar Jackson (PERSON); Tyler Huntley (PERSON); rookie (PERSON); Joe Fagnano (PERSON); UFL MVP (ORG); Ked",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2942
+        },
+        {
+          "Article_ID": 36707,
+          "Title": "Cardinals' biggest mistake at 2026 NFL Trade Deadline",
+          "Source": "ClutchPoints",
+          "Summary": "The Arizona Cardinals missed an opportunity to accelerate their rebuilding process by holding onto veteran players Budda Baker and Josh Sweat ahead of the trade deadline. Despite trading away other established talent like Marvin Harrison Jr. and Jacoby Brissett, general manager M",
+          "Entities": "Cardinals (ORG); NFL (ORG); The Arizona Cardinals (ORG); Budda Baker (PERSON); Josh Sweat (PERSON); Marvin Harrison Jr. (PERSON); Jacoby Bri",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2963
+        },
+        {
+          "Article_ID": 50289,
+          "Title": "Rams HC Sean McVay provides key Myles Garrett injury update before Commanders clash",
+          "Source": "ClutchPoints",
+          "Summary": "Los Angeles Rams head coach Sean McVay announced that star edge rusher Myles Garrett will return to practice following an injury. The Rams are currently 4-4 and attempting to secure a playoff spot with upcoming games against the Washington Commanders and Arizona Cardinals. The po",
+          "Entities": "Rams HC Sean McVay (ORG); Myles Garrett (PERSON); Commanders (ORG); Los Angeles Rams (GPE); Sean McVay (ORG); Rams (PERSON); the Washington ",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2998
+        },
+        {
+          "Article_ID": 48767,
+          "Title": "New QBs taking team pictures at practice sums up Ravens' hopeless QB situation",
+          "Source": "ClutchPoints",
+          "Summary": "The Baltimore Ravens are facing a severe quarterback shortage as injuries sideline every signal-caller currently in their regular roster. To maintain practice operations, the team hastily brought in free agents Kedon Slovis and Austin Reed for emergency depth. The quarterback cri",
+          "Entities": "Ravens (ORG); QB (GPE); Kedon Slovis (PERSON); Austin Reed (PERSON); Lamar Jackson (PERSON); the Buffalo Bills (ORG); John Harbaugh (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3023
+        },
+        {
+          "Article_ID": 40293,
+          "Title": "Falcons HC Kevin Stefanski's 1-word response to Bijan Robinson trade question after Giants rumor",
+          "Source": "ClutchPoints",
+          "Summary": "Atlanta Falcons head coach Kevin Stefanski offered a succinct one-word response dismissing rumors that the team entertained trade inquiries for star running back Bijan Robinson. Reports had surfaced indicating that the New York Giants inquired about Robinson's availability prior ",
+          "Entities": "Kevin Stefanski's (PERSON); Bijan Robinson (PERSON); Giants (ORG); Atlanta Falcons (ORG); Kevin Stefanski (PERSON); the New York Giants (ORG",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3027
+        },
+        {
+          "Article_ID": 38575,
+          "Title": "Kraken Activate Mackie Samoskevich, Place Jacob Melanson On IR",
+          "Source": "Pro Hockey Rumors",
+          "Summary": "The Seattle Kraken activated winger Mackie Samoskevich off injured reserve following an upper-body injury that caused him to miss the season opener. To clear space on the active roster, winger Jacob Melanson was placed on injured reserve and listed as week-to-week. Seattle acquir",
+          "Entities": "Kraken Activate (ORG); Mackie Samoskevich (PERSON); Jacob Melanson (PERSON); IR (ORG); Seattle (GPE); Samoskevich (PERSON); the Florida Pant",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3042
+        },
+        {
+          "Article_ID": 50565,
+          "Title": "Pacers' Pascal Siakam injury update vs. Hawks means entire starting lineup is out",
+          "Source": "ClutchPoints",
+          "Summary": "Indiana Pacers All-Star forward Pascal Siakam was ruled out for a game against the Atlanta Hawks for rest, leaving the team severely shorthanded. Siakam joins a lengthy injury list that includes Tyrese Haliburton, Ivica Zubac, Andrew Nembhard, Aaron Nesmith, T.J. McConnell, and B",
+          "Entities": "Pascal Siakam (ORG); Hawks (ORG); Indiana Pacers All-Star (ORG); the Atlanta Hawks (ORG); Siakam (ORG); Tyrese Haliburton (ORG); Ivica Zubac",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3043
+        },
+        {
+          "Article_ID": 48077,
+          "Title": "49ers' Christian McCaffrey among players to receive crucial injury updates Wednesday",
+          "Source": "ClutchPoints",
+          "Summary": "The San Francisco 49ers face potential roster challenges ahead of their matchup against the Las Vegas Raiders due to several key injuries. Running back Christian McCaffrey and wide receiver Mike Evans missed practice due to hamstring and related ailments, making their availabilit",
+          "Entities": "Christian McCaffrey (PERSON); the Las Vegas Raiders (ORG); Mike Evans (PERSON); Nick Bosa (PERSON); Kyle Shanahan (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3043
+        },
+        {
+          "Article_ID": 46970,
+          "Title": "Rangers rumors: Corey Seager, Jacob deGrom among Texas' potential trade candidates",
+          "Source": "ClutchPoints",
+          "Summary": "The Texas Rangers are reportedly considering a significant offseason roster shakeup to manage payroll and restructure their core lineup. Major league insiders suggest that veteran stars Corey Seager, Jacob deGrom, and Nathan Eovaldi could emerge as potential trade candidates. How",
+          "Entities": "Corey Seager (PERSON); Jacob (PERSON); Texas (GPE); The Texas Rangers (ORG); Nathan Eovaldi (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3061
+        },
+        {
+          "Article_ID": 49556,
+          "Title": "Ravens stealing QB from Packers amid brutal run of injuries",
+          "Source": "ClutchPoints",
+          "Summary": "The Baltimore Ravens are signing quarterback Kedon Slovis off the Green Bay Packers' practice squad following a severe series of injuries at the position. Star quarterback Lamar Jackson suffered a thumb injury that is expected to sideline him for the remainder of the season. The ",
+          "Entities": "Ravens (ORG); QB (GPE); Kedon Slovis (PERSON); the Green Bay Packers' (LOC); Lamar Jackson (PERSON); Jesse Minter (PERSON); Joe Fagnano (PER",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3065
+        },
+        {
+          "Article_ID": 46224,
+          "Title": "Last-minute fantasy football streaming options for NFL Week 9: Running Back",
+          "Source": "ClutchPoints",
+          "Summary": "Fantasy football managers heading into Week 9 face a dwindling waiver wire and must navigate critical running back streaming options due to injuries and bye weeks. Tyler Allgeier emerged as a top waiver target after a breakout performance featuring 147 rushing yards, a touchdown,",
+          "Entities": "NFL (ORG); Tyler Allgeier (ORG); Jonah Coleman (PERSON); Devin Singletary (PERSON); Woody Marks (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3065
+        },
+        {
+          "Article_ID": 40671,
+          "Title": "Donovan Mitchell finally breaks silence on Coco Jones wedding during Tonight Show debut",
+          "Source": "ClutchPoints",
+          "Summary": "NBA star Donovan Mitchell discussed his recent wedding to Coco Jones during his debut appearance on The Tonight Show Starring Jimmy Fallon. The couple married on August 1, 2026, ahead of the Cleveland Cavaliers' opening games of the new NBA season. Mitchell humorously debunked ru",
+          "Entities": "Donovan Mitchell (PERSON); Coco Jones (ORG); Tonight Show (EVENT); NBA (ORG); Coco Jones (PERSON); the Cleveland Cavaliers' (ORG); Mitchell ",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6699
+        },
+        {
+          "Article_ID": 19596,
+          "Title": "Brandon Ingram officially expected to make Clippers debut vs. Rockets",
+          "Source": "ClutchPoints",
+          "Summary": "LA Clippers forward Brandon Ingram is expected to make his season debut against the Houston Rockets following a lengthy recovery from heel and Achilles injuries. Ingram was acquired by the Clippers during the offseason in a trade that sent Kawhi Leonard to the Toronto Raptors. Th",
+          "Entities": "Brandon Ingram (PERSON); Rockets (PERSON); LA Clippers (ORG); Houston Rockets (GPE); Achilles (GPE); Clippers (PRODUCT); Kawhi Leonard (PERS",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.3599
+        },
+        {
+          "Article_ID": 34810,
+          "Title": "Eagles' Howie Roseman links up with Darian Mensah before Duke clash",
+          "Source": "ClutchPoints",
+          "Summary": "Philadelphia Eagles general manager Howie Roseman was seen conversing with Miami quarterback Darian Mensah ahead of a game against Duke. The interaction sparked speculation given Philadelphia's draft capital and future quarterback considerations. Mensah is regarded as a top prosp",
+          "Entities": "Eagles (GPE); Howie Roseman (PERSON); Darian Mensah (PERSON); Duke (ORG); Philadelphia Eagles (ORG); Miami (GPE); Philadelphia (GPE); NFL Dr",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4552
+        },
+        {
+          "Article_ID": 33573,
+          "Title": "Vikings' Andrew Van Ginkel injury about the only negative of Packers shellacking",
+          "Source": "ClutchPoints",
+          "Summary": "The Minnesota Vikings secured a decisive victory over the Green Bay Packers in Week 10, showcasing a strong performance from the team. However, the win was marred by a fourth-quarter quad injury sustained by linebacker Andrew Van Ginkel. The severity of the injury remains uncerta",
+          "Entities": "Vikings (ORG); Andrew Van Ginkel (PERSON); The Minnesota Vikings (ORG); the Green Bay Packers (LOC)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4724
+        },
+        {
+          "Article_ID": 16984,
+          "Title": "How Cardinals QB Josh Johnson will make Arizona history just by starting vs. Chiefs",
+          "Source": "ClutchPoints",
+          "Summary": "Arizona Cardinals quarterback Josh Johnson will make franchise history by starting against the Kansas City Chiefs at age 40. Johnson steps into the starting role after rookie quarterback Carson Beck was sidelined due to unexpected back spasms. Team records indicate Johnson will b",
+          "Entities": "Josh Johnson (PERSON); Arizona (GPE); Chiefs (ORG); Arizona Cardinals (ORG); the Kansas City Chiefs (ORG); Johnson (PERSON); rookie (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4675
+        },
+        {
+          "Article_ID": 47140,
+          "Title": "Jack Kopacka Signs In ECHL",
+          "Source": "Pro Hockey Rumors",
+          "Summary": "Forward Jack Kopacka has signed an ECHL contract with the Fort Wayne Komets for the 2026-27 season. The former Anaheim Ducks draft pick spent the last four years playing professional hockey in Sweden. Kopacka previously logged five games of ECHL experience and 37 AHL contests dur",
+          "Entities": "Jack Kopacka (PERSON); ECHL (ORG); the Fort Wayne Komets (ORG); Anaheim Ducks (ORG); Sweden (GPE); North American (NORP)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5458
+        },
+        {
+          "Article_ID": 24103,
+          "Title": "Nets coach Jordi Fernandez is ready to try just about anything to fix Brooklyn's effort level",
+          "Source": "ClutchPoints",
+          "Summary": "Brooklyn Nets head coach Jordi Fernandez expressed deep frustration following his team's 137-107 blowout loss to the Chicago Bulls, marking their third consecutive defeat. Facing a 3-11 record and defensive lapses that allowed a 37-point deficit, Fernandez joked that he might nee",
+          "Entities": "Jordi Fernandez (PERSON); Brooklyn (GPE); the Chicago Bulls (ORG); Spanish (NORP)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4894
+        },
+        {
+          "Article_ID": 28514,
+          "Title": "Cubs Outright Tyler Austin",
+          "Source": "MLB Trade Rumors",
+          "Summary": "The Chicago Cubs removed first baseman Tyler Austin from their 40-man roster by sending him through waivers after a right knee injury wiped out his 2026 comeback attempt. Austin signed a $1.25 million contract last December following successful seasons in Japan's Nippon Professio",
+          "Entities": "Cubs Outright Tyler Austin (PERSON); The Chicago Cubs (ORG); Tyler Austin (PERSON); Austin (PERSON); $1.25 million (MONEY); Japan (GPE); Nip",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5068
+        },
+        {
+          "Article_ID": 6663,
+          "Title": "Bill Simmons: 'Madden' is 'the craziest, most inexplicable sports biopic anyone's ever made'",
+          "Source": "Awful Announcing",
+          "Summary": "Media figures and NFL fans continue to express widespread dismay over Amazon MGM's new sports biopic, Madden, which holds a dismal 16% score on Rotten Tomatoes. The Ringer's Bill Simmons joined the chorus of critics, labeling the film the craziest and most inexplicable sports bio",
+          "Entities": "Bill Simmons (PERSON); Madden (PERSON); NFL (ORG); Amazon MGM's (ORG); 16% (PERCENT); Rotten Tomatoes (PERSON); Nicolas Cage's (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6305
+        },
+        {
+          "Article_ID": 49176,
+          "Title": "Ravens' projected starting QB for Jaguars clash seen in ankle brace in practice",
+          "Source": "ClutchPoints",
+          "Summary": "The Baltimore Ravens are facing major injury concerns ahead of their Thursday matchup against the Jacksonville Jaguars following a blowout loss to the Buffalo Bills. Starting quarterback Lamar Jackson is potentially out for the season with a thumb injury, and backup Tyler Huntley",
+          "Entities": "Ravens (ORG); QB (GPE); Jaguars (PERSON); the Jacksonville Jaguars (ORG); the Buffalo Bills (ORG); Lamar Jackson (PERSON); Tyler Huntley (PE",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.3958
+        }
+      ]
+    },
+    "2": {
+      "cluster_id": 2,
+      "size": 6281,
+      "share_pct": 8.98,
+      "llm_proposed_label": "Electric Vehicles",
+      "description": "Articles covering the global electric vehicle market, manufacturer updates, sales statistics, new model releases, and charging infrastructure.",
+      "key_themes": [
+        "EV Sales & Market Share",
+        "Automotive Manufacturers",
+        "New Vehicle Releases",
+        "Charging Infrastructure",
+        "Autonomous & Robotaxi Technology"
+      ],
+      "confidence": "high",
+      "sample_titles_preview": [
+        "New Tesla Purchase? Even the Base Level Model Y Is Incredible!",
+        "Toyota finally has EVs people want to buy - Why slow down now?",
+        "Affordable EV deals, Volvo EX30 update, and Tesla's latest Robotaxi crash",
+        "It's Official: The All-Electric Toyota C-HR EV Really Is Coming To The US",
+        "Toyota's new EVs are catching on as registrations jump 225% in April"
+      ],
+      "representative_samples": [
+        {
+          "Article_ID": 39642,
+          "Title": "New Tesla Purchase? Even the Base Level Model Y Is Incredible!",
+          "Source": "CleanTechnica",
+          "Summary": "The Tesla Model Y continues to dominate global automotive sales, ranking near the top of worldwide vehicle purchases. The entry-level Rear Wheel Drive variant offers competitive pricing and accessible financing options for consumers transitioning to electric vehicles. Teslas rema",
+          "Entities": "United States (GPE); CleanTechnica (ORG); EV (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2013
+        },
+        {
+          "Article_ID": 13944,
+          "Title": "Toyota finally has EVs people want to buy - Why slow down now?",
+          "Source": "Electrek",
+          "Summary": "Toyota has experienced strong sales for its updated electric SUV lineup in the United States, positioning the model among the top-selling electric vehicles behind Tesla. Despite overcoming early recall setbacks with its initial EV releases, the Japanese automaker is seeing high c",
+          "Entities": "Toyota (ORG); the United States (GPE); Tesla (ORG); EV (ORG); Japanese (NORP)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2114
+        },
+        {
+          "Article_ID": 18914,
+          "Title": "Affordable EV deals, Volvo EX30 update, and Tesla's latest Robotaxi crash",
+          "Source": "Electrek",
+          "Summary": "The episode of Quick Charge discusses rising car ownership costs and highlights affordable electric vehicle lease deals well below the national average. It also previews upcoming entry-level EVs from Kia and BMW while examining the future of Volvo's compact electric lineup. Addit",
+          "Entities": "Volvo (ORG); Tesla (ORG); Robotaxi (ORG); Quick Charge (ORG); Kia (ORG); BMW (ORG); Austin (GPE); Cybercab (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.217
+        },
+        {
+          "Article_ID": 56792,
+          "Title": "It's Official: The All-Electric Toyota C-HR EV Really Is Coming To The US",
+          "Source": "CleanTechnica",
+          "Summary": "Toyota is officially launching its all-electric C-HR crossover in the United States this year despite the ongoing loss of the federal $7,500 EV tax credit. The new zero-emission model will enter a competitive American market that already features over 100 available electric and p",
+          "Entities": "The All-Electric (ORG); US (GPE); Toyota (ORG); the United States (GPE); EV (ORG); American (NORP); Tesla (PERSON); CleanTechnica (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2182
+        },
+        {
+          "Article_ID": 12962,
+          "Title": "Toyota's new EVs are catching on as registrations jump 225% in April",
+          "Source": "Electrek",
+          "Summary": "Toyota experienced a 225% surge in electric vehicle registrations in April, bolstered by a growing lineup that includes the bZ, C-HR, and bZ Woodland electric SUVs. The automaker sold over 10,000 units in the first quarter, outperforming several competing models and trailing only",
+          "Entities": "Toyota (ORG); 225% (PERCENT); Woodland (GPE); Tesla (NORP); US (GPE); EV (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2194
+        },
+        {
+          "Article_ID": 19986,
+          "Title": "These Legacy Automakers Lead the EV Transition in the United States - BEV Share of Auto Brand & Group Sales",
+          "Source": "CleanTechnica",
+          "Summary": "CleanTechnica publishes regular quarterly reports tracking electric vehicle sales, top models, and the market share of battery electric vehicles among leading legacy automakers in the United States. These detailed analyses evaluate how traditional automotive brands and groups are",
+          "Entities": "the EV Transition (ORG); the United States (GPE); Auto Brand & Group Sales (ORG); CleanTechnica (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2218
+        },
+        {
+          "Article_ID": 47912,
+          "Title": "EV Driver \"Fills Up\" For Less Than $30 On Road Trip",
+          "Source": "CleanTechnica",
+          "Summary": "A Kia EV6 driver recently shared on social media that they spent less than thirty dollars to recharge their electric vehicle during a road trip. Rising gas and diesel prices continue to frustrate motorists, driving more individuals to consider switching to electric vehicles. Alth",
+          "Entities": "Less Than $30 (MONEY); Kia (ORG); less than thirty dollars (MONEY); CleanTechnica (ORG); EV (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2241
+        },
+        {
+          "Article_ID": 10757,
+          "Title": "EV sales are normalizing in the US - and TAKING OFF everywhere else",
+          "Source": "Electrek",
+          "Summary": "Global electric vehicle sales reached a record two million deliveries in June, led by strong performance in Europe and expansion by affordable Chinese brands. In contrast, US EV sales have normalized following the expiration of federal tax credits but are trending upward month ov",
+          "Entities": "EV (ORG); US (GPE); Europe (LOC); Chinese (NORP); California (GPE); 3,500 (MONEY); Rivian (NORP)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2249
+        },
+        {
+          "Article_ID": 63460,
+          "Title": "Global EV Sales Report - BEVs Reach 18% Share in August!",
+          "Source": "CleanTechnica",
+          "Summary": "Global plugin vehicle registrations reached 1.7 million units in August, marking a 14% increase compared to the same period in 2024. Battery electric vehicles drove growth with a 23% year-over-year surge to over 1.1 million units, while plugin hybrid registrations experienced a r",
+          "Entities": "Global EV Sales Report (ORG); Reach (ORG); 18% (PERCENT); 14% (PERCENT); 23% (PERCENT); 1% (PERCENT)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2256
+        },
+        {
+          "Article_ID": 14989,
+          "Title": "Podcast: Tesla Robotaxi, Rivian R2 configurator is live, China is taking over EU factories, and more",
+          "Source": "Electrek",
+          "Summary": "BMW launched a preferred pricing program offering its drivers a 20% discount on electric vehicle charging sessions at IONNA stations across the United States. The promotion runs through September 2026 and applies automatically when utilizing Plug & Charge or the MyBMW app. The di",
+          "Entities": "Tesla Robotaxi (PERSON); Rivian (NORP); China (GPE); EU (ORG); BMW (ORG); 20% (PERCENT); IONNA (ORG); the United States (GPE); Plug & Charge",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2269
+        },
+        {
+          "Article_ID": 17995,
+          "Title": "Toyota's electric SUV was the third best-selling EV in the US in Q1",
+          "Source": "Electrek",
+          "Summary": "Toyota's bZ electric SUV emerged as the third best-selling electric vehicle in the United States during the first quarter, surpassing competitors like the Hyundai Ioniq 5 and Ford Mustang Mach-E. Data from Cox Automotive showed total U.S. EV sales reached 216,399 units in Q1 2026",
+          "Entities": "Toyota (ORG); EV (ORG); US (GPE); bZ electric SUV (ORG); the United States (GPE); Hyundai (ORG); Ford (ORG); Mustang Mach-E. Data (PERSON); ",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2285
+        },
+        {
+          "Article_ID": 58792,
+          "Title": "How Vehicles Differentiate in Mature EV Markets - YouTube Discussion",
+          "Source": "CleanTechnica",
+          "Summary": "CleanTechnica hosts YouTube discussions featuring analysts Jose Pontes, Larry Evans, and Raymond Tribdino to explore vehicle differentiation in mature electric vehicle markets. As standard metrics like driving range and charging speed become increasingly uniform, manufacturers mu",
+          "Entities": "CleanTechnica (ORG); YouTube (PRODUCT); Jose Pontes (PERSON); Larry Evans (PERSON); Raymond Tribdino (PERSON); China (GPE); EV (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2288
+        },
+        {
+          "Article_ID": 3559,
+          "Title": "Subaru's next EV will be smarter, more efficient, and less like a Toyota",
+          "Source": "Electrek",
+          "Summary": "Subaru is moving away from its joint development partnership with Toyota to engineer its next generation of electric vehicles using proprietary in-house technology. The two automakers initially agreed in 2024 to co-develop four electric SUVs to share manufacturing and development",
+          "Entities": "Subaru (ORG); EV (ORG); Toyota (ORG); BYD (ORG); Tesla (NORP); Japan (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2298
+        },
+        {
+          "Article_ID": 29474,
+          "Title": "Europe EV Sales Report: BEVs Jump 50% & Reach 26% Market Share!",
+          "Source": "CleanTechnica",
+          "Summary": "European fully electric vehicle registrations reached 366,000 in June, marking a 50% year-over-year increase and a new monthly market share record of 26%. Overall plugin vehicle sales grew 41% compared to the previous year, driven by consumer demand, cheaper models, and an influx",
+          "Entities": "Europe EV Sales Report (ORG); 50% (PERCENT); 26% (PERCENT); European (NORP); 41% (PERCENT); Chinese (NORP); CleanTechnica (ORG); AI (GPE); S",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2303
+        },
+        {
+          "Article_ID": 64674,
+          "Title": "Global EV Sales Report - Plugin Vehicles Reach 26% Share!",
+          "Source": "CleanTechnica",
+          "Summary": "Global plugin vehicle registrations increased by 19% in July 2025, reaching 1.6 million units worldwide. Plugin vehicles accounted for a 26% share of the overall automotive market during the month. Battery electric vehicles grew by 31% to over one million units, while plugin hybr",
+          "Entities": "Global EV Sales Report - Plugin Vehicles Reach (ORG); 26% (PERCENT); 19% (PERCENT); 31% (PERCENT); 2% (PERCENT); China (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2363
+        },
+        {
+          "Article_ID": 13920,
+          "Title": "This $9,000 EV is about to take Mexico by storm: Meet Olinia",
+          "Source": "Electrek",
+          "Summary": "Mexican President Claudia Sheinbaum unveiled Olinia, the nation's first domestically developed electric vehicle, scheduled for release in 2027 with a starting price under $9,000. Built collaboratively by Mexican technological institutes and research centers, the EV aims to challe",
+          "Entities": "$9,000 (MONEY); EV (ORG); Mexico (GPE); Mexican (NORP); Claudia Sheinbaum (PERSON); Olinia (GPE); 9,000 (MONEY); Chinese (NORP); Sheinbaum (",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.3632
+        },
+        {
+          "Article_ID": 27257,
+          "Title": "Tesla can't sell its cars anymore so it is renting them now",
+          "Source": "Electrek",
+          "Summary": "Tesla has launched a new short-term car rental program at select U.S. stores following a sharp crash in vehicle sales. The slump in demand was triggered by the expiration of federal electric vehicle tax credits, which left stores dealing with piling inventories. The rental progra",
+          "Entities": "Tesla (ORG); U.S. (GPE); 60 (MONEY)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4327
+        },
+        {
+          "Article_ID": 57690,
+          "Title": "US Automakers Will Fall Further & Further Behind Chinese on Electrification",
+          "Source": "CleanTechnica",
+          "Summary": "A recent Wall Street Journal op-ed argues that US automakers will fall further behind Chinese competitors in vehicle electrification because they continue to focus heavily on gas-guzzling models. Chinese automakers are rapidly scaling production and accelerating development at a ",
+          "Entities": "US (GPE); Fall Further & Further (ORG); Wall Street Journal (ORG); Chinese (NORP); American (NORP); EV (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.3038
+        },
+        {
+          "Article_ID": 10775,
+          "Title": "Global EV sales hit 2 million in June - and the US falls further behind",
+          "Source": "Electrek",
+          "Summary": "Global electric vehicle sales reached 2 million in June 2026, bringing total year-to-date sales to 9.6 million vehicles. However, the market experiences a widening geographic divide, with Europe seeing strong growth driven by incentives and high gas prices. Conversely, North Amer",
+          "Entities": "US (GPE); Europe (LOC); North America (LOC); U.S. (GPE); EV (ORG); Chinese (NORP)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.2714
+        },
+        {
+          "Article_ID": 17870,
+          "Title": "No Wonder The Tesla Cybercab Launch Was So Underwhelming",
+          "Source": "CleanTechnica",
+          "Summary": "Tesla's Cybercab launch in Austin, Texas, faced an underwhelming reception and was notably missing CEO Elon Musk. Investors responded tepidly to the September 3 event, causing Tesla's stock to fluctuate in the following days. Additionally, the National Highway Traffic Safety Admi",
+          "Entities": "Tesla (ORG); Cybercab (GPE); Austin (GPE); Texas (GPE); Elon Musk (PERSON); the National Highway Traffic Safety Administration (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4439
+        },
+        {
+          "Article_ID": 11945,
+          "Title": "Zero emission truck deployments SURGED up 37% in 2025 as momentum builds",
+          "Source": "Electrek",
+          "Summary": "A new report from CALSTART indicates that zero-emission truck deployments in the United States surged by 37% overall in 2025, driven by a strong acceleration in the second half of the year. Although zero-emission commercial trucks accounted for a modest 4.14% of new deployments l",
+          "Entities": "37% (PERCENT); CALSTART (ORG); the United States (GPE); 4.14% (PERCENT)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4586
+        },
+        {
+          "Article_ID": 42498,
+          "Title": "Our New Jaecoo J5 Battery Electric Vehicle!",
+          "Source": "CleanTechnica",
+          "Summary": "The Jaecoo J5 battery electric vehicle, a sub-brand of Chery, has quickly entered Australia's top ten sales with 1,845 units sold since its early-year launch. A new owner named Kerry shares her excitement about the vehicle, viewing it as an experiment alongside her existing inter",
+          "Entities": "Chery (ORG); Australia (GPE); Kerry (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.329
+        },
+        {
+          "Article_ID": 64209,
+          "Title": "Tesla Model Y Rear Door Emergency Release Hack. Redesign In Progress.",
+          "Source": "CleanTechnica",
+          "Summary": "A couple in Virginia has filed a lawsuit against Tesla after being trapped inside their Model Y following a collision with a utility pole. An off-duty first responder rescued the driver through a broken window because the exterior door latch failed and the mechanical release was ",
+          "Entities": "Virginia (GPE); Tesla (ORG); Model Y (PRODUCT); Tesla (NORP)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5842
+        },
+        {
+          "Article_ID": 37233,
+          "Title": "Waymo Launches in Nashville",
+          "Source": "CleanTechnica",
+          "Summary": "Waymo has officially launched its commercial robotaxi service in Nashville, allowing everyday users to hail rides through the Waymo application. The company noted that thousands of riders from its interest list have already experienced the service since April without major incide",
+          "Entities": "Nashville (GPE); American (NORP)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6214
+        },
+        {
+          "Article_ID": 28412,
+          "Title": "Kia's Sportage-sized EV has all the right ingredients",
+          "Source": "Electrek",
+          "Summary": "Kia's mid-size electric SUV, the EV5, offers long driving range capabilities, fast charging, and a tech-oriented interior at a competitive price point. However, the automaker confirmed that the Sportage-sized electric vehicle will not be sold in the United States market. Followin",
+          "Entities": "Kia (ORG); EV (ORG); the United States (GPE); Europe (LOC); South Korea (GPE); Canada (GPE); North American (NORP)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.2869
+        }
+      ]
+    },
+    "3": {
+      "cluster_id": 3,
+      "size": 10727,
+      "share_pct": 15.33,
+      "llm_proposed_label": "Consumer Technology",
+      "description": "This cluster covers news and updates regarding consumer electronics, mobile devices, operating systems, and artificial intelligence integration by major tech companies like Apple, Google, and OpenAI.",
+      "key_themes": [
+        "Smartphones and Mobile Devices",
+        "Artificial Intelligence and Assistants",
+        "Consumer Apps and Software Deals",
+        "Smart Home and Wearable Technology",
+        "Tech Industry Business and Product Launches"
+      ],
+      "confidence": "high",
+      "sample_titles_preview": [
+        "Deals: Galaxy Z Fold 8 + Galaxy Watch 8/Ultra 2 up to $520 off, Pixel 11 models up to $322 off, more",
+        "Friday's Android app deals and freebies: Final Fantasy VII, Serial Cleaner, Parabellum, more",
+        "Pixelated 124: Is it time for a Nest Hub comeback?",
+        "Reports describe two ways for Apple to make more money; only one is good",
+        "Apple will launch 7+ new products in October, here's what's coming"
+      ],
+      "representative_samples": [
+        {
+          "Article_ID": 12292,
+          "Title": "Deals: Galaxy Z Fold 8 + Galaxy Watch 8/Ultra 2 up to $520 off, Pixel 11 models up to $322 off, more",
+          "Source": "9to5Google",
+          "Summary": "Apple recently dedicated a major keynote presentation to artificial intelligence, utilizing the term dozens of times while detailing new software capabilities. Tech newsletters covering the announcements highlighted both the rapid integration of AI assistants into daily routines ",
+          "Entities": "520 (MONEY); Pixel (PERSON); up to $322 (MONEY); Apple (ORG); AI (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2538
+        },
+        {
+          "Article_ID": 18570,
+          "Title": "Friday's Android app deals and freebies: Final Fantasy VII, Serial Cleaner, Parabellum, more",
+          "Source": "9to5Google",
+          "Summary": "A Friday lineup of Android app discounts highlights mobile games and software including Foretales, Looking for Aliens, and Serial Cleaner. In addition to software sales, price cuts are available on Google Pixel 10 Pro smartphones, Galaxy Buds 4 Pro, and Acer Chromebook Plus 516 l",
+          "Entities": "Android (ORG); Serial Cleaner (PERSON); Foretales (GPE); Aliens (PERSON); Google Pixel 10 (ORG); Acer Chromebook (PERSON); Google AI (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2859
+        },
+        {
+          "Article_ID": 4879,
+          "Title": "Pixelated 124: Is it time for a Nest Hub comeback?",
+          "Source": "9to5Google",
+          "Summary": "Episode 124 of the Pixelated podcast features hosts Damien, Abner, and Will discussing Motorola's North American flagship return with the Signature 27 smartphone. The hosts analyze whether the $1,600 non-foldable device can succeed despite rising component costs. Additionally, th",
+          "Entities": "Pixelated (ORG); Damien (PERSON); Abner (ORG); Motorola (ORG); North American (NORP); 1,600 (MONEY); Apple (ORG); HomeView (PRODUCT); Google",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.288
+        },
+        {
+          "Article_ID": 18325,
+          "Title": "Reports describe two ways for Apple to make more money; only one is good",
+          "Source": "9to5Mac",
+          "Summary": "Reports indicate that Apple is exploring two distinct routes to boost its Services revenue, though analysts suggest only one is advisable. The first proposal involves a privacy-centric home security and monitoring service that utilizes AI and environmental sensors rather than tra",
+          "Entities": "Apple (ORG); Services (ORG); AI (ORG); App Store (PERSON); Phil Schiller (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2885
+        },
+        {
+          "Article_ID": 12155,
+          "Title": "Apple will launch 7+ new products in October, here's what's coming",
+          "Source": "9to5Mac",
+          "Summary": "Apple is reportedly preparing a major hardware event for October 13, featuring significant upgrades across its smart home product lineup. Anticipated announcements include a redesigned Apple TV 4K powered by an A19 chip, a home hub touchscreen device dubbed HomePad, and an upgrad",
+          "Entities": "Apple (ORG); Apple TV 4K (ORG); A19 (ORG); HomePad (ORG); HomePod (ORG); Apple Intelligence (ORG); Siri AI (ORG); Mac (ORG); iPhone (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2888
+        },
+        {
+          "Article_ID": 12163,
+          "Title": "Apple reportedly planning second wave of product announcements later this month",
+          "Source": "9to5Mac",
+          "Summary": "Apple is reportedly planning a second wave of product announcements in the final week of October following a rumored October 13 event. Bloomberg analyst Mark Gurman reported that the mid-October event will feature a smart home hub, a new HomePod mini, and an updated Apple TV. Add",
+          "Entities": "Apple (ORG); Bloomberg (ORG); Mark Gurman (PERSON); HomePod (ORG); Apple TV (ORG); Macs (PERSON); iPad (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.296
+        },
+        {
+          "Article_ID": 56952,
+          "Title": "Marketplace Briefing: Amazon joins Google-backed shopping effort, suggesting a shift in AI strategy",
+          "Source": "Modern Retail",
+          "Summary": "Amazon has joined the technical council overseeing Google's Universal Commerce Protocol, an open standard designed to facilitate AI-driven shopping. The e-commerce giant was initially absent when Google introduced the initiative in January alongside other major retail and tech pa",
+          "Entities": "Marketplace Briefing (PERSON); Amazon (ORG); Google (ORG); AI (GPE); Universal Commerce Protocol (ORG); Meta (ORG); Microsoft (ORG); Stripe ",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2974
+        },
+        {
+          "Article_ID": 27698,
+          "Title": "ChatGPT's \"iPhone 6 Moment\" Is Happening Now - Here's How Investors Can Profit",
+          "Source": "InvestorPlace",
+          "Summary": "Market 360 highlights the transformative parallel between Apple's unveiling of the iPhone in 2007 and the current commercial breakthroughs in artificial intelligence. While early mobile devices faced skepticism, they ultimately revolutionized global communication and software cap",
+          "Entities": "Apple (ORG); iPhone (ORG); AI (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3036
+        },
+        {
+          "Article_ID": 25939,
+          "Title": "Google Brings Its Wallet to the iPhone as Apple Pay Gets a New Leader",
+          "Source": "PYMNTS",
+          "Summary": "Google has officially expanded Google Wallet to U.S. iPhones while integrating Google Pay checkout capabilities into its Gemini AI assistant. This strategic move coincides with Apple appointing a new leader to oversee its Apple Pay division ahead of the holiday shopping season. T",
+          "Entities": "Google Brings (ORG); iPhone (ORG); Google (ORG); Google Wallet (ORG); U.S. (GPE); Gemini (GPE); Apple (ORG); AI (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3064
+        },
+        {
+          "Article_ID": 414,
+          "Title": "Apple Black Friday, Siri AI usage limits, more on HomeView",
+          "Source": "9to5Mac",
+          "Summary": "In a recent podcast episode, hosts Benjamin and Chance discuss Apple's modest Black Friday shopping event and the potential return of PRODUCT(RED). They also examine Apple's ongoing ambiguity regarding future HomeView ambitions and new usage limits being enforced for Siri and App",
+          "Entities": "Apple Black Friday (ORG); Siri AI (ORG); HomeView (PRODUCT); Benjamin (PERSON); Apple (ORG); Black Friday (EVENT); Siri and Apple Intelligen",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3074
+        },
+        {
+          "Article_ID": 3971,
+          "Title": "Today's Android app deals and freebies: Agent A, Swim Out, The Mutiny, more",
+          "Source": "9to5Google",
+          "Summary": "Early Black Friday sales have launched across major retailers like Amazon, Best Buy, and Walmart alongside a fresh lineup of discounted Google Play apps and games. Notable software deals include price reductions on titles such as Swim Out, Agent A, and various icon packs and RPGs",
+          "Entities": "Android (ORG); Amazon (ORG); Best Buy (PERSON); Walmart (ORG); Google (ORG); Swim Out (PRODUCT); Google Home (ORG); Samsung Galaxy SmartTags",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3079
+        },
+        {
+          "Article_ID": 25860,
+          "Title": "Google readies 'AI Ultra Lite' plan and explicit 'usage limits' for Gemini",
+          "Source": "9to5Google",
+          "Summary": "Google is reportedly developing a new AI Ultra Lite subscription tier to sit between its existing Pro and Ultra plans, alongside a dedicated dashboard for tracking token usage. The tech industry has recently experienced a noticeable token crunch, driven by surging demand for AI a",
+          "Entities": "Gemini (GPE); Google (ORG); AI Ultra Lite (ORG); Ultra (NORP); AI (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3083
+        },
+        {
+          "Article_ID": 5810,
+          "Title": "In Graphic Detail: Welcome to the agentic commerce quarter",
+          "Source": "Modern Retail",
+          "Summary": "Holiday 2026 marks a significant push into agentic commerce as major tech and retail companies launch agent-led shopping features. OpenAI introduced the ChatGPT wallet and a commerce partner playbook to facilitate agent purchases through retailers. Google integrated UCP-powered c",
+          "Entities": "Graphic Detail (PERSON); Google (ORG); AI Mode (ORG); Gemini (GPE); Amazon (ORG); Meta (ORG); Walmart (ORG); Bain (ORG); AI (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3092
+        },
+        {
+          "Article_ID": 11310,
+          "Title": "Pixelated 116: How dynamic is this Duo?",
+          "Source": "9to5Google",
+          "Summary": "Episode 116 of the Pixelated podcast focuses on Apple's entry into the foldable smartphone market with the new iPhone Duo. The hosts analyze how Apple's device compares to established foldable offerings from competitors like Samsung and Google. Sponsored by Bitwarden and Proton U",
+          "Entities": "Duo (PERSON); Pixelated (ORG); Apple (ORG); Samsung (ORG); Google (ORG); Bitwarden (ORG); Proton Unlimited (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3098
+        },
+        {
+          "Article_ID": 12748,
+          "Title": "OpenAI Is Building What Comes After the iPhone",
+          "Source": "InvestorPlace",
+          "Summary": "Consumer technology is shifting away from traditional smartphones toward emerging AI-first devices developed by companies like OpenAI and Qualcomm. For nearly two decades, smartphones served as the central platform that propelled companies like Apple and Google to massive global ",
+          "Entities": "OpenAI Is Building What Comes After the iPhone (ORG); AI (GPE); OpenAI (GPE); Qualcomm (PERSON); Apple (ORG); Google (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.3112
+        },
+        {
+          "Article_ID": 3139,
+          "Title": "Tropical Smoothie powers expansion with strong supplier relationships, data strategy",
+          "Source": "Supply Chain Dive",
+          "Summary": "Tropical Smoothie Cafe is aggressively expanding its nationwide footprint after opening 165 cafes in 2025 and planning another 175 locations this year. To support this growth, the brand is leveraging long-term supplier relationships and comprehensive data analytics to forecast de",
+          "Entities": "Tropical Smoothie (ORG); Smoothie Cafe (PERSON); Kristi Kingery (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6635
+        },
+        {
+          "Article_ID": 29667,
+          "Title": "'An important capability for us': PepsiCo CEO on Publicis switch",
+          "Source": "Digiday",
+          "Summary": "PepsiCo CEO Ramon Laguarta highlighted the company's decision to shift its massive global media account to Publicis Groupe during an investor appearance. The transition occurred without a formal review, ending a three-decade partnership with Omnicom. The move consolidates substan",
+          "Entities": "PepsiCo (ORG); Publicis (PERSON); Ramon Laguarta (PERSON); Publicis Groupe (PERSON); Omnicom (ORG); Coca-Cola (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.577
+        },
+        {
+          "Article_ID": 7020,
+          "Title": "INMO GO3 smart glasses pack a display and Gemini integration with clever camera privacy",
+          "Source": "9to5Google",
+          "Summary": "The INMO GO3 smart glasses integrate dual MicroLED displays capable of 1,500 nits of peak brightness with a 30-degree field of view to reduce reliance on smartphones. Equipped with Google Gemini integration, the AI-forward eyewear enables users to interact with digital content se",
+          "Entities": "Gemini (GPE); Google Gemini (ORG); AI (GPE); 509 (MONEY)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5176
+        },
+        {
+          "Article_ID": 37424,
+          "Title": "An AI Future Built on Resilience, Not Restraint",
+          "Source": "National Review",
+          "Summary": "Despite dystopian warnings and calls for regulatory restraint from various industry leaders, Meta CEO Mark Zuckerberg advocates for a resilient approach to artificial intelligence development. Many technology executives have recently urged governments to pace AI progress due to f",
+          "Entities": "Meta (ORG); Mark Zuckerberg (PERSON); AI (GPE); Zuckerberg (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5741
+        },
+        {
+          "Article_ID": 32747,
+          "Title": "OpenAI Unlocks Cyber Power as Google Slashes AI Costs",
+          "Source": "PYMNTS",
+          "Summary": "Google reduced prices for its Gemini 4 Neon AI model to $3 per million input tokens, undercutting competing frontier models from OpenAI and Anthropic. Concurrently, OpenAI released GPT-6.2 Astra and GPT-6.2 Sol, featuring advanced cybersecurity capabilities and priced at $8 per m",
+          "Entities": "Gemini 4 Neon AI (ORG); OpenAI (GPE); OpenAI (ORG); GPT-6.2 Astra (PERSON); GPT-6.2 Sol (PERSON); $8 per million (MONEY); Control Room (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4109
+        },
+        {
+          "Article_ID": 15462,
+          "Title": "Drop test claims Pixel 11 Pro, specifically the smaller one, could break more easily",
+          "Source": "9to5Google",
+          "Summary": "European Product Registry for Energy Labelling data reveals that while Google's new Pixel 11 Pro offers enhanced scratch resistance, the smaller model may be more susceptible to drop damage. The entire Pixel 11 series earned an overall \"B\" rating from EPREL, maintaining standards",
+          "Entities": "Pixel 11 (LAW); European Product Registry for Energy Labelling (ORG); Google (ORG); EPREL (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5579
+        },
+        {
+          "Article_ID": 69834,
+          "Title": "Brands Briefing: Poppi scores a big exit, but dealmaking is still off to a slow start in 2025",
+          "Source": "Modern Retail",
+          "Summary": "PepsiCo's proposed $1.95 billion acquisition of Poppi marks a significant transaction within the beverage industry and highlights strong exit opportunities for nine-figure brands. Despite this major buyout, overall consumer mergers and acquisitions activity has experienced a slow",
+          "Entities": "Poppi (ORG); PepsiCo (ORG); $1.95 billion (MONEY); Poppi marks (ORG); Amazon (ORG); Target (ORG); Substack (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.3977
+        },
+        {
+          "Article_ID": 22750,
+          "Title": "9to5Mac Overtime 076: Native retro games on iPhone",
+          "Source": "9to5Mac",
+          "Summary": "The latest episode of the 9to5Mac Overtime podcast features hosts Fernando Silva and Jeff Benjamin discussing retro gaming on Apple platforms. Fernando reviews his Pokémon 3D modification on Mac, while Jeff shares his practical experience running a native port of Mario Kart 64 on",
+          "Entities": "iPhone (ORG); Fernando Silva (PERSON); Jeff Benjamin (PERSON); Apple (ORG); Fernando (PERSON); Pokémon 3D (PERSON); Mac (ORG); Jeff (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5199
+        },
+        {
+          "Article_ID": 22821,
+          "Title": "Viaim RecDots earbuds are the sleekest AI recording tool yet",
+          "Source": "9to5Google",
+          "Summary": "Viaim has launched the RecDot AI earbuds, combining everyday audio functionality with automated note-taking hardware. The earbuds are designed to provide a seamless user experience without requiring extra or complicated recording devices. Priced starting at $199, the device is cu",
+          "Entities": "Viaim RecDots (ORG); AI (GPE); RecDot (PRODUCT); 199 (MONEY)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5766
+        },
+        {
+          "Article_ID": 51433,
+          "Title": "AI & green screen speculation for Solo Sikoa-Roman Reigns WWE promo crushed",
+          "Source": "ClutchPoints",
+          "Summary": "WWE sources have refuted fan speculation that Solo Sikoa's recent promo on Monday Night Raw was created using artificial intelligence or green screens. Following admissions by TKO leadership regarding experimental AI use in creative processes, fans closely scrutinized recent tele",
+          "Entities": "AI & green (ORG); Solo Sikoa-Roman (ORG); WWE (ORG); Solo Sikoa's (PERSON); TKO (ORG); AI (GPE); Select (ORG); Sikoa (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6652
+        }
+      ]
+    },
+    "4": {
+      "cluster_id": 4,
+      "size": 10115,
+      "share_pct": 14.46,
+      "llm_proposed_label": "Healthcare & Medicine",
+      "description": "This cluster covers news and policy discussions regarding healthcare, pharmaceuticals, medical technology, clinical AI integration, and federal health regulations.",
+      "key_themes": [
+        "Artificial Intelligence in Healthcare",
+        "FDA and Federal Health Regulation",
+        "Pharmaceuticals and Clinical Trials",
+        "Healthcare Administration and Insurance",
+        "Public Health Policy"
+      ],
+      "confidence": "high",
+      "sample_titles_preview": [
+        "STAT+: AI doctors are coming. Should FDA make sure they're safe?",
+        "STAT+: Federal regulators invite industry, researchers, and lobbyists to closed-door meetings on clinical AI",
+        "STAT+: Why health AI pilots in Utah may be on a collision course with the FDA",
+        "STAT+: FDA, CMS look to collaborate with states on health AI",
+        "STAT+: How can HHS drive clinical AI adoption? The industry wish list is starting to take shape"
+      ],
+      "representative_samples": [
+        {
+          "Article_ID": 54366,
+          "Title": "STAT+: AI doctors are coming. Should FDA make sure they're safe?",
+          "Source": "STAT News",
+          "Summary": "A health tech newsletter explores Doctronic's recent experiment in Utah utilizing artificial intelligence to renew prescriptions without clinician input. The startup's approval by Utah regulators has raised questions about whether AI-driven medical services should be classified a",
+          "Entities": "FDA (ORG); Doctronic (ORG); Utah (GPE); AI (GPE); STAT (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2066
+        },
+        {
+          "Article_ID": 36295,
+          "Title": "STAT+: Federal regulators invite industry, researchers, and lobbyists to closed-door meetings on clinical AI",
+          "Source": "STAT News",
+          "Summary": "Federal health officials from the FDA and the Centers for Medicare and Medicaid Services held closed-door meetings with tech companies and lobbyists to promote clinical artificial intelligence. The \"clinical AI demo day\" at the FDA's headquarters included representatives from fir",
+          "Entities": "AI (GPE); FDA (ORG); the Centers for Medicare (ORG); Medicaid Services (ORG); Anthropic (NORP); Microsoft AI (ORG); Amazon One Medical (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2121
+        },
+        {
+          "Article_ID": 19850,
+          "Title": "STAT+: Why health AI pilots in Utah may be on a collision course with the FDA",
+          "Source": "STAT News",
+          "Summary": "STAT's AI Prognosis newsletter covers the intersection of artificial intelligence, health care, and medicine, focusing on real-world efficacy and beneficiary impacts. Authors Brittany Trang and Mario analyze FDA regulations, clinical AI use, Medicare payment policies, and consume",
+          "Entities": "Utah (GPE); FDA (ORG); STAT (ORG); AI Prognosis (ORG); Brittany Trang (PERSON); Medicare (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2126
+        },
+        {
+          "Article_ID": 12288,
+          "Title": "STAT+: FDA, CMS look to collaborate with states on health AI",
+          "Source": "STAT News",
+          "Summary": "Federal health agencies including the FDA and CMS are exploring collaborative efforts with state governments regarding health artificial intelligence policies. Discussions focus on regulating AI technologies and protecting medical practitioners from liability associated with AI t",
+          "Entities": "FDA (ORG); CMS (ORG); AI (GPE); STAT's Health Tech (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2178
+        },
+        {
+          "Article_ID": 52902,
+          "Title": "STAT+: How can HHS drive clinical AI adoption? The industry wish list is starting to take shape",
+          "Source": "STAT News",
+          "Summary": "Major health tech companies, including Epic, Oracle, Abridge, Aidoc, Tempus, and Doctronic, have submitted specific proposals in response to the Department of Health and Human Services' request for guidance on driving clinical AI adoption. This initiative aligns with the Trump ad",
+          "Entities": "HHS (ORG); AI (GPE); Epic (ORG); Oracle (PERSON); Abridge (PERSON); Aidoc (GPE); Tempus (PERSON); Doctronic (ORG); the Department of Health ",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2253
+        },
+        {
+          "Article_ID": 53160,
+          "Title": "STAT+: How Mayo Clinic's patients are helping Merck train its AI",
+          "Source": "STAT News",
+          "Summary": "The Mayo Clinic is sharing health data to help pharmaceutical companies like Merck train advanced artificial intelligence models. Brittany Trang's newsletter covers this health data partnership alongside broader regulatory pushes by the FDA. Meanwhile, Eli Lilly is inaugurating a",
+          "Entities": "Mayo Clinic's (ORG); Merck (ORG); AI (GPE); The Mayo Clinic (ORG); Brittany Trang's (PERSON); FDA (ORG); Eli Lilly (ORG); Indianapolis (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2278
+        },
+        {
+          "Article_ID": 40924,
+          "Title": "STAT+: GOP lawmakers push Trump's FDA to make sure clinical trials are diverse",
+          "Source": "STAT News",
+          "Summary": "Congressional Republicans are pushing the Trump administration's FDA to ensure that clinical trials maintain diverse participant enrollment. The legislative effort is tied to a new funding bill and seeks to revive a Biden-era initiative that has not yet been fully implemented. Su",
+          "Entities": "GOP (ORG); Trump (ORG); FDA (ORG); Republicans (NORP); Trump (PERSON); Biden (GPE); DEI (ORG); the Department of Health and Human Services (",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2339
+        },
+        {
+          "Article_ID": 64157,
+          "Title": "STAT+: Maybe AI isn't ready for primetime yet",
+          "Source": "STAT News",
+          "Summary": "STAT's AI Prognosis newsletter explores the current applications and limitations of artificial intelligence across healthcare sectors, including Genentech, the FDA, and the UK's National Health Service. The edition highlights ongoing discussions surrounding the integration of mac",
+          "Entities": "STAT (ORG); AI Prognosis (ORG); Genentech (ORG); FDA (ORG); UK (GPE); National Health Service (ORG); Trump (PERSON); AI (GPE); American (NOR",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2395
+        },
+        {
+          "Article_ID": 50767,
+          "Title": "STAT+: Beyond detection: In the age of clinical AI, what counts as an FDA 'breakthrough' medical device?",
+          "Source": "STAT News",
+          "Summary": "An analysis of the Food and Drug Administration's Breakthrough Device Program reveals a growing emphasis on authorizing comprehensive, multi-problem artificial intelligence solutions. Since its inception in 2016, the program has granted breakthrough designations to more than 1,20",
+          "Entities": "AI (GPE); FDA (ORG); the Food and Drug Administration's (ORG); Breakthrough Device Program (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2411
+        },
+        {
+          "Article_ID": 6367,
+          "Title": "STAT+: The emerging winners and losers in the AI scribe market",
+          "Source": "STAT News",
+          "Summary": "This edition of STAT's AI Prognosis newsletter explores the evolving market dynamics of artificial intelligence medical scribes. The briefing highlights upcoming discussions at the HLTH conference, featuring industry leaders from Epic, Innovaccer, Whoop, and Verily. Panelists pla",
+          "Entities": "AI (GPE); STAT (ORG); AI Prognosis (ORG); Epic (ORG); Whoop (ORG); Verily (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2473
+        },
+        {
+          "Article_ID": 61762,
+          "Title": "STAT+: As medical AI use grows, industry payments to providers remain opaque",
+          "Source": "STAT News",
+          "Summary": "A urology resident at the University of Toronto discovered that the manufacturer of an AI-powered prostate cancer tool included in clinical guidelines did not disclose financial payments to clinicians. The researcher searched the federal Open Payments database to investigate pote",
+          "Entities": "the University of Toronto (ORG); AI (GPE); FDA (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2507
+        },
+        {
+          "Article_ID": 56135,
+          "Title": "STAT+: Who will pay for AI in health care? 3 trends to watch in 2026",
+          "Source": "STAT News",
+          "Summary": "The healthcare industry faces a growing debate over whether and how clinical artificial intelligence tools should be reimbursed by insurers. As of September, the FDA has authorized over 1,300 AI-enabled medical devices for use. Despite this technological growth, active insurance ",
+          "Entities": "AI (GPE); FDA (ORG); clinicians (NORP)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2523
+        },
+        {
+          "Article_ID": 55033,
+          "Title": "STAT+: Congressional health care deal that funds NIH, cracks down on PBMs, expected to pass",
+          "Source": "STAT News",
+          "Summary": "Congress released a major health care deal as part of the Department of Health and Human Services spending bill. The bipartisan legislation includes funding for the National Institutes of Health and introduces measures to crack down on pharmacy benefit managers. STAT's D.C. Diagn",
+          "Entities": "NIH (ORG); Congress (ORG); the Department of Health and Human Services (ORG); the National Institutes of Health (ORG); STAT's (ORG); D.C. Di",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2549
+        },
+        {
+          "Article_ID": 54342,
+          "Title": "STAT+: The FDA questions underlying Utah's AI prescription pilot",
+          "Source": "STAT News",
+          "Summary": "Scientist Alex Dainis is gaining attention for a short-form video series tasting various amino acids. Meanwhile, STAT's AI Prognosis newsletter examines Utah's controversial artificial intelligence pilot program involving Doctronic. The sandbox initiative allows Doctronic to auto",
+          "Entities": "FDA (ORG); Utah (GPE); AI (GPE); Alex Dainis (PERSON); STAT (ORG); AI Prognosis (ORG); Doctronic (ORG); AI (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2578
+        },
+        {
+          "Article_ID": 47419,
+          "Title": "STAT+: FDA revisits a rare cancer treatment it rejected a few months ago",
+          "Source": "STAT News",
+          "Summary": "The latest biotech news covers projected savings from the Trump administration's secret drug pricing deals, which outside experts cannot independently verify. Additionally, FDA leadership faces fresh accusations of political interference regarding drug reviews. Meanwhile, artific",
+          "Entities": "FDA (ORG); Trump (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2588
+        },
+        {
+          "Article_ID": 10141,
+          "Title": "Beyond 8 P.M. Charting: Why Solving \"Pajama Time\" Demands Upstream Pre-Visit Intake",
+          "Source": "HIT Consultant",
+          "Summary": "Yosi Health CEO Hari Prasad highlighted that physician burnout and \"pajama time\" documentation often stem from inefficient upstream pre-visit intake processes rather than administrative tasks after hours. When patients arrive without completed medical histories or screening quest",
+          "Entities": "Yosi Health (ORG); Hari (NORP); clinicians (NORP)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4557
+        },
+        {
+          "Article_ID": 58509,
+          "Title": "85% of Cancer Patients Face Unnecessary Insurance \"Red Tape\" Due to Prior Authorization, Says New CancerCare Report",
+          "Source": "HIT Consultant",
+          "Summary": "A new national report from CancerCare reveals that 85% of cancer patients experience significant treatment delays and administrative stress due to insurance prior authorization requirements. The survey of 1,201 cancer patients highlights how utilization management practices intro",
+          "Entities": "85% (PERCENT); Cancer Patients Face Unnecessary Insurance (ORG); CancerCare (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4497
+        },
+        {
+          "Article_ID": 25731,
+          "Title": "Did Lockdowns Cause Cancer?",
+          "Source": "Science-Based Medicine",
+          "Summary": "The debate over pandemic policies continues as revisionist claims emerge regarding the severity of COVID-19's first wave in 2020. Some critics argue that lockdowns were unnecessary and that life could have remained normal by isolating only the vulnerable. Commentators push back a",
+          "Entities": "Lockdowns Cause Cancer (ORG); COVID-19 (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5639
+        },
+        {
+          "Article_ID": 44352,
+          "Title": "STAT+: J&J spends $1 billion to enter KRAS race for cancer treatments",
+          "Source": "STAT News",
+          "Summary": "Johnson & Johnson has agreed to acquire the startup Firefly Bio for $1 billion to expand its presence in the development of KRAS inhibitor cancer treatments. The acquisition follows recent clinical data from Revolution Medicines showing that targeted KRAS drugs can significantly ",
+          "Entities": "J&J (ORG); $1 billion (MONEY); KRAS (PERSON); Johnson & Johnson (ORG); Firefly Bio (ORG); KRAS (ORG); Revolution Medicines (ORG); roughly 30",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5136
+        },
+        {
+          "Article_ID": 62375,
+          "Title": "STAT+: Scientists who revolutionized cystic fibrosis treatment win prestigious Lasker Award",
+          "Source": "STAT News",
+          "Summary": "Scientists Paul Negulescu, Jesús González, and Michael Welsh have been awarded the prestigious Lasker Award for revolutionizing cystic fibrosis treatment. Their groundbreaking research led to the development of life-prolonging Vertex Pharmaceuticals drugs that significantly impro",
+          "Entities": "Lasker Award (ORG); Paul Negulescu (PERSON); Jesús González (PERSON); Michael Welsh (PERSON); Vertex Pharmaceuticals (ORG); 250,000 (MONEY)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.475
+        },
+        {
+          "Article_ID": 8929,
+          "Title": "Why Regulatory Flexibility Demands Decision-Ready Clinical Evidence",
+          "Source": "HIT Consultant",
+          "Summary": "IQVIA's Head of Regulatory Affairs Dr. Zainab Funsho emphasizes that regulatory flexibility in clinical trial design should be viewed as conditional. When official guidance is outdated or absent, sponsors have room to exercise judgment, but regulators will scrutinize the resultin",
+          "Entities": "IQVIA (ORG); Head of Regulatory Affairs (ORG); Zainab Funsho (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4529
+        },
+        {
+          "Article_ID": 58112,
+          "Title": "Drug Shortages Cost Hospitals Nearly $900M Annually in Labor",
+          "Source": "HIT Consultant",
+          "Summary": "A report from Vizient revealed that U.S. hospitals spent approximately 20 million hours and nearly $900 million annually managing drug shortages in 2023. These labor costs have more than doubled since 2019 as healthcare facilities struggle to navigate continuous supply chain disr",
+          "Entities": "Drug Shortages Cost Hospitals (ORG); Labor (GPE); Vizient (ORG); U.S. (GPE); nearly $900 million (MONEY)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5305
+        },
+        {
+          "Article_ID": 38542,
+          "Title": "Qventus Report: 94% of Healthcare CIOs Say AI Delays Create Competitive Disadvantage",
+          "Source": "HIT Consultant",
+          "Summary": "A new industry report by Qventus surveyed over 60 senior healthcare IT leaders and revealed that 94% view delays in artificial intelligence deployment as a competitive disadvantage. As electronic health record giants expand into AI, many health systems report that legacy vendor s",
+          "Entities": "Qventus (ORG); 94% (PERCENT); Healthcare (ORG); AI (GPE)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.3622
+        },
+        {
+          "Article_ID": 62296,
+          "Title": "STAT+: RFK Jr. adds five members to ACIP, key vaccine panel, days ahead of meeting",
+          "Source": "STAT News",
+          "Summary": "Health and Human Services Secretary Robert F. Kennedy Jr. appointed five new members to the CDC's Advisory Committee on Immunization Practices just days before a major meeting. The appointments have heightened anticipation surrounding the once-routine vaccine panel, introducing s",
+          "Entities": "RFK (ORG); ACIP (ORG); Health and Human Services (ORG); Robert F. Kennedy Jr. (PERSON); CDC (ORG); Advisory Committee on Immunization Practi",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4594
+        },
+        {
+          "Article_ID": 58334,
+          "Title": "STAT+: Many truck drivers don't live past 61. Could digital health help?",
+          "Source": "STAT News",
+          "Summary": "Long-haul truck drivers face severe health challenges, including high obesity rates and a significantly reduced average lifespan of 61 years due to poor diet and sleep deprivation. Digital health applications like the Offshift app aim to provide wellness alternatives and healthie",
+          "Entities": "Digital (ORG); Offshift (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5368
+        }
+      ]
+    },
+    "5": {
+      "cluster_id": 5,
+      "size": 13284,
+      "share_pct": 18.98,
+      "llm_proposed_label": "Finance & Markets",
+      "description": "This cluster covers news and analysis related to stock markets, corporate earnings, cryptocurrency investments, exchange-traded funds (ETFs), and personal retirement planning.",
+      "key_themes": [
+        "Stock Market Trends",
+        "Cryptocurrency & Digital Assets",
+        "AI Investments & Tech Stocks",
+        "Exchange-Traded Funds (ETFs)",
+        "Retirement & Personal Finance"
+      ],
+      "confidence": "high",
+      "sample_titles_preview": [
+        "Ethereum May Be Poised to Surge; NEHI Pays Investors to Wait",
+        "Only 37% of Wall Street's Money Managers Think AI Will Pay Off Within 2 Years - Half Are Still Bullish",
+        "AI Investment Boom Sucks Up Hoarded Cash from Stock Market Investors & Companies, Sprays it into the Real Economy",
+        "Stock Market Today: Nasdaq-100 Sinks 1% as Nvidia Faces Its First Earnings Without Jensen Huang",
+        "The Government's $37 Billion Intel Round Trip Is a Warning for Anyone Who Still Holds the Stock"
+      ],
+      "representative_samples": [
+        {
+          "Article_ID": 18185,
+          "Title": "Ethereum May Be Poised to Surge; NEHI Pays Investors to Wait",
+          "Source": "ETF Trends",
+          "Summary": "Ethereum has declined by over a third this year amid broader struggles across the cryptocurrency market. However, some market analysts believe digital assets have established solid support near $1,600, suggesting a potential near-term price recovery. Investors seeking exposure to",
+          "Entities": "May Be Poised (PERSON); Surge (PERSON); 1,600 (MONEY); Ethereum (ORG); SEC (ORG); 1.50% (PERCENT)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2112
+        },
+        {
+          "Article_ID": 34082,
+          "Title": "Only 37% of Wall Street's Money Managers Think AI Will Pay Off Within 2 Years - Half Are Still Bullish",
+          "Source": "24/7 Wall St",
+          "Summary": "A recent Barron's survey of 81 professional Wall Street investors reveals a disconnect between overall stock market optimism and skepticism regarding artificial intelligence investments. While half of the surveyed money managers remain bullish on American stocks for the coming ye",
+          "Entities": "Only 37% (PERCENT); Wall Street's (ORG); Money Managers Think (ORG); Barron (ORG); American (NORP); AI (GPE); An additional 32% (PERCENT); V",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2381
+        },
+        {
+          "Article_ID": 39794,
+          "Title": "AI Investment Boom Sucks Up Hoarded Cash from Stock Market Investors & Companies, Sprays it into the Real Economy",
+          "Source": "Wolf Street",
+          "Summary": "The AI investment boom is driving massive corporate share sales and mega-IPOs that absorb billions of dollars from investors. Companies like SpaceX, Anthropic, and OpenAI are expected to raise close to $200 billion through these equity offerings. Wolf Richter notes that this cash",
+          "Entities": "AI Investment Boom Sucks Up Hoarded Cash (ORG); Stock Market Investors & Companies (ORG); AI (GPE); billions of dollars (MONEY); OpenAI (GPE",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2475
+        },
+        {
+          "Article_ID": 18553,
+          "Title": "Stock Market Today: Nasdaq-100 Sinks 1% as Nvidia Faces Its First Earnings Without Jensen Huang",
+          "Source": "24/7 Wall St",
+          "Summary": "Wall Street experienced a downturn prior to the opening bell, with the Nasdaq-100 sinking 1 percent amid broader tech valuation pressures. Investor anxiety heightened ahead of Nvidia's upcoming earnings report, marking the company's first since Jensen Huang's resignation as CEO. ",
+          "Entities": "1% (PERCENT); Nvidia Faces Its First Earnings Without (ORG); Jensen Huang (PERSON); Nasdaq-100 (ORG); 1 percent (PERCENT); Nvidia (GPE); Jen",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2529
+        },
+        {
+          "Article_ID": 28880,
+          "Title": "The Government's $37 Billion Intel Round Trip Is a Warning for Anyone Who Still Holds the Stock",
+          "Source": "24/7 Wall St",
+          "Summary": "The U.S. government experienced a dramatic valuation swing on its 433.3 million Intel shares, dropping from roughly $61 billion in June to about $24 billion recently. President Trump originally negotiated the multi-billion-dollar stake in August 2025 by converting existing federa",
+          "Entities": "Government (ORG); $37 Billion (MONEY); U.S. (GPE); Intel (ORG); roughly $61 billion (MONEY); about $24 billion (MONEY); Trump (PERSON); mult",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2542
+        },
+        {
+          "Article_ID": 43560,
+          "Title": "Digital Assets Thoughts of the Week: Bitcoin & Crypto Edition",
+          "Source": "Crowdfund Insider",
+          "Summary": "US spot Bitcoin ETFs saw $74.6 million in inflows while Ether funds added $53 million, recovering after three consecutive sessions of heavy Bitcoin withdrawals totaling approximately $1.16 billion. BlackRock's IBIT experienced continued outflows while Fidelity's FBTC attracted fr",
+          "Entities": "Digital Assets Thoughts of (ORG); US (GPE); Bitcoin (NORP); $74.6 million (MONEY); $53 million (MONEY); approximately $1.16 billion (MONEY);",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2555
+        },
+        {
+          "Article_ID": 28093,
+          "Title": "Buy, Sell, or Hold? Monday's Top Upgrades and Downgrades: Advanced Micro Devices, Airbnb, DraftKings, L3 Harris Technologies, Molson-Coors, Nvidia, Take-Two Interactive, Uber Technologies, and More",
+          "Source": "24/7 Wall St",
+          "Summary": "Wall Street analysts issued a flurry of rating updates as stock futures traded higher following a volatile post-election week. Advanced Micro Devices earned a notable $600 target price while Nvidia experienced a shift in investor confidence. Market indices showed mixed results, w",
+          "Entities": "Sell (PERSON); Advanced Micro Devices, Airbnb (ORG); DraftKings (ORG); L3 Harris Technologies (PERSON); Molson-Coors (ORG); Nvidia (GPE); Ad",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.256
+        },
+        {
+          "Article_ID": 8862,
+          "Title": "Active Strategies & AI Hardware Take Center Stage in September ETF Launches",
+          "Source": "ETF Trends",
+          "Summary": "U.S. exchange-traded funds gathered $151 billion in September 2026, pushing year-to-date inflows to a record-breaking $1.54 trillion and total industry assets under management to $16.3 trillion. Asset managers like Goldman Sachs and Janus Henderson expanded their active equity an",
+          "Entities": "Active Strategies & AI Hardware Take Center Stage (ORG); U.S. (GPE); $151 billion (MONEY); $1.54 trillion (MONEY); $16.3 trillion (MONEY); G",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2562
+        },
+        {
+          "Article_ID": 34910,
+          "Title": "Big Tech's AI Bets Pay Off: How to Play Latest Earnings",
+          "Source": "ETF Trends",
+          "Summary": "Major technology companies including Meta, Microsoft, Amazon, and Alphabet recently reported strong first-quarter earnings for 2026, surpassing Wall Street expectations. The financial results indicate that artificial intelligence investments are transitioning from cost centers in",
+          "Entities": "Big Tech's (ORG); AI Bets Pay Off: How to Play Latest Earnings (ORG); Meta (ORG); Microsoft (ORG); Amazon (ORG); Alphabet (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2583
+        },
+        {
+          "Article_ID": 32685,
+          "Title": "Buy, Sell, or Hold? Wednesday's Top Upgrades and Downgrades: Adobe, Apple, Duolingo, Exxon Mobil, Fiserv, Fortinet, Gartner, Lockheed Martin, Skyworks Solutions, Visa and More",
+          "Source": "24/7 Wall St",
+          "Summary": "Wall Street analysts adjusted ratings across prominent stocks following a Democratic congressional victory and a rebound in major market indices. The Nasdaq climbed 0.83% to finish at 25,372, while the S&P 500 snapped a three-day losing streak after briefly touching correction te",
+          "Entities": "Sell (PERSON); Apple (ORG); Duolingo (GPE); Exxon Mobil (ORG); Fiserv (ORG); Fortinet (ORG); Gartner (ORG); Lockheed (ORG); Martin (PRODUCT)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2596
+        },
+        {
+          "Article_ID": 12718,
+          "Title": "The 27.1% Number That Just Killed the AI Bubble Debate",
+          "Source": "InvestorPlace",
+          "Summary": "Wall Street is experiencing a fundamental shift in artificial intelligence investments as S&P 500 second-quarter earnings for 2026 grow by 27.1%, more than double initial estimates. Skeptics who previously dismissed the AI boom as mere hype or questioned the return on massive cap",
+          "Entities": "27.1% (PERCENT); AI (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2627
+        },
+        {
+          "Article_ID": 17821,
+          "Title": "Is the Fed Behind the Curve? Inflation, Recession & Gold Outlook with Special Guest Ed Yardeni",
+          "Source": "InvestorPlace",
+          "Summary": "A sharp selloff in technology stocks wiped out nearly $1 trillion in market sector value following concerns that Anthropic's new AI chatbot tools could threaten traditional software companies. The Nasdaq subsequently rebounded as investors recognized that initial fears regarding ",
+          "Entities": "Recession & Gold Outlook (ORG); Guest Ed Yardeni (PERSON); nearly $1 trillion (MONEY); Anthropic (PERSON); AI (GPE); Nasdaq (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2641
+        },
+        {
+          "Article_ID": 2853,
+          "Title": "3 Cryptos Down More Than 90% That Could Still Recover in 2027",
+          "Source": "24/7 Wall St",
+          "Summary": "A recent market sell-off left eight major cryptocurrencies trading more than 90 percent below their all-time highs as of late 2026. Because a full return to previous peaks is unlikely in 2027, analysts are evaluating which coins have the best realistic chance to double in price. ",
+          "Entities": "More Than 90% (PERCENT); more than 90 percent (PERCENT); billions of dollars (MONEY)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2641
+        },
+        {
+          "Article_ID": 23138,
+          "Title": "The Week Wall Street Misread AI (and the $380B Capex Wave Ahead)",
+          "Source": "InvestorPlace",
+          "Summary": "Despite historically strong earnings reports from major technology companies like Meta, Microsoft, Amazon, and Alphabet, investor reactions varied wildly amid ongoing debates about artificial intelligence spending. While Wall Street expresses short-term anxiety over market valuat",
+          "Entities": "380B (MONEY); Meta (ORG); Microsoft (ORG); Amazon (ORG); Alphabet (ORG); an estimated $380 billion (MONEY); AI (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2643
+        },
+        {
+          "Article_ID": 24682,
+          "Title": "How Did These Stocks Jump 200% So Fast?",
+          "Source": "InvestorPlace",
+          "Summary": "Financial markets are currently experiencing a significant artificial intelligence boom accompanied by heavy government involvement in strategic industries. Federal initiatives are increasingly taking equity stakes in companies deemed critical to national security, a trend dubbed",
+          "Entities": "200% (PERCENT)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2648
+        },
+        {
+          "Article_ID": 67254,
+          "Title": "Kraken Parent Entity Payward Strengthens Institutional Bridges as Wells Fargo Explores Crypto Liquidity Partnership",
+          "Source": "Crowdfund Insider",
+          "Summary": "Payward, the parent company of cryptocurrency exchange Kraken, is reportedly in discussions with Wells Fargo to serve as a digital asset liquidity provider. The potential arrangement would allow the major banking institution to expand client crypto access by leveraging Payward's ",
+          "Entities": "Kraken Parent (ORG); Entity Payward (PERSON); Wells Fargo (ORG); Kraken (ORG); Payward (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5081
+        },
+        {
+          "Article_ID": 28863,
+          "Title": "$1,000 in XRP or $1,000 in Shiba Inu: Which Could Be Worth More by 2030?",
+          "Source": "24/7 Wall St",
+          "Summary": "An analysis comparing a $1,000 investment in XRP versus Shiba Inu evaluates the long-term growth potential of both digital assets by the year 2030. While XRP trades significantly below its all-time high, the meme cryptocurrency Shiba Inu has experienced an even steeper decline fr",
+          "Entities": "1,000 (MONEY); XRP (ORG); Shiba (GPE); Shiba Inu (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.3691
+        },
+        {
+          "Article_ID": 19364,
+          "Title": "They Retired at 62 With $900,000 Between Two IRAs and Lived on His Pension for 11 Years. At 73 Their First RMDs Came to $58,000, on Top of the Pension",
+          "Source": "24/7 Wall St",
+          "Summary": "A retired couple who lived on a pension for over a decade faced a significant tax impact upon reaching age 73 and taking their first required minimum distributions. With a combined $900,000 stored across two traditional IRAs alongside a $64,800 annual pension, their initial manda",
+          "Entities": "62 With $ (MONEY); 900,000 (MONEY); 58,000 (MONEY); 64,800 (MONEY); Medicare (ORG); Roth (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6567
+        },
+        {
+          "Article_ID": 13056,
+          "Title": "Clarity Act Failure Could Bring Opportunity With This ETF",
+          "Source": "ETF Trends",
+          "Summary": "Cryptocurrency markets and related equities dropped sharply after the Clarity Act failed to advance out of the Senate. Cryptocurrency brokerage giant Coinbase Global saw its shares slump 10.1% following the procedural stall. Consequently, leveraged exchange-traded funds like the ",
+          "Entities": "the Clarity Act (LAW); Senate (ORG); Coinbase Global (PRODUCT); 10.1% (PERCENT); the Direxion Daily COIN Bull (ORG); ETF (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4275
+        },
+        {
+          "Article_ID": 9567,
+          "Title": "Top Performing Leveraged/Inverse ETFs: 10/04/2026",
+          "Source": "ETF Trends",
+          "Summary": "GraniteShares 2x Long BB Daily ETF topped the weekly leveraged exchange-traded fund list with nearly 28% gains driven by BlackBerry Limited's strong quarterly earnings report and raised revenue guidance. GraniteShares 2x Long P Daily ETF ranked second on the list with approximate",
+          "Entities": "nearly 28% (PERCENT); BlackBerry Limited's (ORG); approximately 23% (PERCENT); Everpure (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4406
+        },
+        {
+          "Article_ID": 27428,
+          "Title": "Many Americans Buy Annuities to Avoid Market Risk. Here Are the 4 Risks They Take On Instead",
+          "Source": "24/7 Wall St",
+          "Summary": "While retirees often purchase annuities to secure guaranteed lifetime income and avoid market risk, the contracts introduce four hidden exposures. These financial instruments can quietly shrink payouts, lock up savings indefinitely, and impose steep costs for early exit. Experts ",
+          "Entities": "Americans (NORP); the 4 Risks They Take On Instead (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.561
+        },
+        {
+          "Article_ID": 293,
+          "Title": "Retirement Researchers Call Delaying Social Security the Cheapest Annuity You Can Buy. A 62-Year-Old With $700,000 Will Get It by Waiting Until 70",
+          "Source": "24/7 Wall St",
+          "Summary": "Retirement economists highlight that delaying Social Security benefits functions as an actuarially advantageous and cost-effective annuity. Researchers note that factors like high Treasury yields, taxes, and Medicare surcharges impact the decision to wait until age 70. Maximizing",
+          "Entities": "700,000 (MONEY); Social Security (ORG); Treasury (ORG); Medicare (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5965
+        },
+        {
+          "Article_ID": 16767,
+          "Title": "David Tepper Sold Every Broadcom Share Last Quarter and Bought More Micron and Nvidia. Broadcom Has Held Up Better Since",
+          "Source": "24/7 Wall St",
+          "Summary": "David Tepper's hedge fund Appaloosa liquidated its entire stake in Broadcom during the third quarter, dropping all 150,000 shares it held in June. The fund also sold off its holdings in Advanced Micro Devices and Qualcomm. Conversely, Appaloosa increased its investments in memory",
+          "Entities": "David Tepper Sold (PERSON); Micron (ORG); Nvidia (GPE); David Tepper's (PERSON); Appaloosa (GPE); Broadcom (ORG); Advanced Micro Devices (OR",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4318
+        },
+        {
+          "Article_ID": 4673,
+          "Title": "Want Dividend Dependability? This ETF Has It",
+          "Source": "ETF Trends",
+          "Summary": "The ALPS O'Shares U.S. Quality Dividend ETF offers investors payout dependability and portfolio stability amid historically low S&P 500 dividend yields and rising bond rates. Dividend reinvestment historically accounts for approximately 30% of total S&P 500 returns over extended ",
+          "Entities": "The ALPS O'Shares U.S. Quality (ORG); approximately 30% (PERCENT)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4992
+        },
+        {
+          "Article_ID": 12613,
+          "Title": "At 66 With $800,000, She'll Inherit Her Mother's House. The Tax Basis Resets to What It's Worth the Day Her Mother Dies, So Selling Soon Could Mean Little or No Tax",
+          "Source": "24/7 Wall St",
+          "Summary": "An heir who inherits her mother's house will benefit from a step-up in tax basis to the home's market value on the day of death, largely protecting her from a massive capital gains tax if sold soon. Despite her brother's mistaken warnings about crippling tax burdens, the real fin",
+          "Entities": "66 With $ (MONEY); 800,000 (MONEY); Inherit Her Mother's (ORG); House (ORG); The Tax Basis Resets (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.7444
+        }
+      ]
+    },
+    "6": {
+      "cluster_id": 6,
+      "size": 8241,
+      "share_pct": 11.78,
+      "llm_proposed_label": "Energy & Environment",
+      "description": "Articles covering renewable energy transitions, fossil fuels, electricity grid infrastructure, climate policy, and environmental regulations.",
+      "key_themes": [
+        "Solar and Renewable Energy",
+        "Electricity Grid & Infrastructure",
+        "Fossil Fuels & Oil Markets",
+        "Climate Policy & Emissions",
+        "Energy Economics & Data Centers"
+      ],
+      "confidence": "high",
+      "sample_titles_preview": [
+        "Solar Power Leaps Key Cost Barrier As Coal And Gas Sidelined (Shocker!)",
+        "The POWER Interview: Companies Remain Committed to Sustainability Targets",
+        "Solar and storage are central to Trump energy priorities",
+        "Elected Officials Reject The Trump Administration's Attacks On Solar",
+        "The messy middle of C&I solar"
+      ],
+      "representative_samples": [
+        {
+          "Article_ID": 22231,
+          "Title": "Solar Power Leaps Key Cost Barrier As Coal And Gas Sidelined (Shocker!)",
+          "Source": "CleanTechnica",
+          "Summary": "A new international study indicates that combined solar power and energy storage systems have surpassed fossil fuels in affordability across member nations of the Climate Vulnerable Forum. Despite U.S. federal policies promoting fossil energy dominance and discouraging renewable ",
+          "Entities": "Solar Power Leaps Key Cost Barrier As (ORG); the Climate Vulnerable Forum (ORG); U.S. (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.1972
+        },
+        {
+          "Article_ID": 61543,
+          "Title": "The POWER Interview: Companies Remain Committed to Sustainability Targets",
+          "Source": "Power Magazine",
+          "Summary": "Despite political pushback from the Trump administration, renewable energy continues to grow globally and across the United States. Data from the EIA indicates that solar and wind power generated a significant portion of U.S. electricity during the first half of 2025. Internation",
+          "Entities": "The POWER Interview: Companies Remain Committed (ORG); Trump (PERSON); the United States (GPE); EIA (ORG); U.S. (GPE); China (GPE); Europe (",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2168
+        },
+        {
+          "Article_ID": 65427,
+          "Title": "Solar and storage are central to Trump energy priorities",
+          "Source": "PV Magazine USA",
+          "Summary": "The Solar Energy Industries Association emphasizes that affordable solar and battery storage are critical for meeting soaring U.S. electricity demand and achieving the Trump administration's energy goals. As the lowest-cost and fastest-to-deploy power sources, these technologies ",
+          "Entities": "Solar (ORG); The Solar Energy Industries Association (ORG); U.S. (GPE); Trump (PERSON)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2356
+        },
+        {
+          "Article_ID": 64321,
+          "Title": "Elected Officials Reject The Trump Administration's Attacks On Solar",
+          "Source": "CleanTechnica",
+          "Summary": "Despite federal policy headwinds and administrative challenges, the United States solar industry installed nearly 18 gigawatts of new capacity in the first half of 2025. Renewable energy advocates emphasize that transitioning to carbon-neutral power sources remains essential for ",
+          "Entities": "Elected Officials Reject The Trump Administration's (ORG); Solar (ORG); the United States (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2386
+        },
+        {
+          "Article_ID": 61227,
+          "Title": "The messy middle of C&I solar",
+          "Source": "PV Magazine USA",
+          "Summary": "The U.S. commercial and industrial solar and energy storage sector is navigating a complex period characterized by supply chain volatility, shifting fire codes, and evolving financing landscapes. Industry experts discussed these challenges during a panel session at a pv magazine ",
+          "Entities": "C&I (ORG); U.S. (GPE); USA (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2403
+        },
+        {
+          "Article_ID": 57167,
+          "Title": "U.S. solar policy risks multiply as reconciliation speculation and financing friction rise",
+          "Source": "PV Magazine USA",
+          "Summary": "U.S. solar industry experts Jesse Pichel and Lev Seleznov highlight growing market concerns regarding potential reconciliation bills and financing friction. Discussions in Washington suggest policymakers may evaluate energy provisions that alter safe-harbored equipment treatments",
+          "Entities": "U.S. (GPE); Jesse Pichel (PERSON); Lev Seleznov (PERSON); Washington (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2542
+        },
+        {
+          "Article_ID": 64125,
+          "Title": "Why domestic solar manufacturing matters now more than ever",
+          "Source": "PV Magazine USA",
+          "Summary": "U.S. solar manufacturing experts emphasize that domestic clean energy supply chains are critical for long-term economic strength and national security. During a recent webinar hosted by the Conservative Energy Network, industry leaders discussed strategies to achieve clean energy",
+          "Entities": "U.S. (GPE); the Conservative Energy Network (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2562
+        },
+        {
+          "Article_ID": 57276,
+          "Title": "Guest post: How the US can cut its emissions in half by 2030",
+          "Source": "Carbon Brief",
+          "Summary": "A collaborative study published in Science utilizes six leading energy-economic models to chart pathways for the United States to slash greenhouse gas emissions by half by 2030. The research demonstrates a robust consensus that widespread electrification and low-carbon electricit",
+          "Entities": "US (GPE); Science (ORG); the United States (GPE); Paris (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2568
+        },
+        {
+          "Article_ID": 38769,
+          "Title": "Data center planning for local and state policymakers",
+          "Source": "PV Magazine USA",
+          "Summary": "Local and state policymakers are facing significant challenges managing the unprecedented scale and capital investment driving the rapid expansion of data centers across the United States. According to an AI Now Institute expert speaking in a Clean Energy Group webinar, the U.S. ",
+          "Entities": "the United States (GPE); AI Now Institute (ORG); a Clean Energy Group (ORG); U.S. (GPE); 54% (PERCENT)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2588
+        },
+        {
+          "Article_ID": 56860,
+          "Title": "Environment America's updated renewable energy dashboard reveals growth of clean technologies in the U.S.",
+          "Source": "PV Magazine USA",
+          "Summary": "The Environment America Research & Policy Center updated its renewable energy dashboard tracking clean technology growth across all 50 U.S. states. Utilizing data through the end of 2025 from agencies like the EIA and DOE, the report highlights significant expansions in wind, sol",
+          "Entities": "The Environment America Research & Policy Center (ORG); U.S. (GPE); EIA (ORG); DOE (ORG); EV (ORG); American (NORP)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.259
+        },
+        {
+          "Article_ID": 42482,
+          "Title": "Electricity Generation from Solar Could Exceed Coal in ERCOT for the First Time in 2026",
+          "Source": "CleanTechnica",
+          "Summary": "CleanTechnica reports that utility-scale solar energy generation in the ERCOT electricity grid covering Texas is projected to surpass coal for the first time in 2026. Solar generation is forecasted to reach 78 billion kilowatt-hours compared to 60 billion kilowatt-hours for coal.",
+          "Entities": "Solar (ORG); the First Time (ORG); CleanTechnica (ORG); Texas (GPE); Short-Term Energy Outlook (ORG); Substack (ORG); Patreon (ORG); AI (GPE",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2629
+        },
+        {
+          "Article_ID": 50092,
+          "Title": "New Power Plants for Data Centers Would Significantly Increase Pennsylvania's Climate Pollution",
+          "Source": "Inside Climate News",
+          "Summary": "A recent report by the Environmental Integrity Project warns that seven planned natural gas-fired power plants in Pennsylvania would significantly increase the state's climate pollution. These \"behind-the-meter\" facilities are designed to supply direct electricity to growing data",
+          "Entities": "New Power Plants for Data Centers Would Significantly Increase Pennsylvania's (ORG); the Environmental Integrity Project (ORG); Pennsylvania",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2659
+        },
+        {
+          "Article_ID": 26410,
+          "Title": "IEA: Renewables and AI are rapidly transforming the world's energy future",
+          "Source": "Electrek",
+          "Summary": "The International Energy Agency warns in its World Energy Outlook 2025 that renewables, artificial intelligence, and data demands are rapidly accelerating the global transition into the 'Age of Electricity.' Energy security risks have expanded beyond traditional oil and gas to in",
+          "Entities": "AI (GPE); The International Energy Agency (ORG); World Energy Outlook 2025 (ORG)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2686
+        },
+        {
+          "Article_ID": 35010,
+          "Title": "The US Is Stuck With This Ninny For How Much Longer?",
+          "Source": "CleanTechnica",
+          "Summary": "Recent commentary highlights how renewable energy technologies continue to advance despite political opposition and federal policy hurdles in the United States. Observers point to emerging economic and technological models showing that green energy adoption will outpace restricti",
+          "Entities": "US (GPE); the United States (GPE)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2701
+        },
+        {
+          "Article_ID": 53667,
+          "Title": "Regressive state solar policies create unworkable project economics",
+          "Source": "PV Magazine USA",
+          "Summary": "State governments rolling back clean energy incentives are complicating project economics at a time when electricity demand and utility rates are steadily increasing. The International Energy Agency's Global Energy Review noted that global electricity demand from data centers sur",
+          "Entities": "The International Energy Agency's (ORG); Global Energy Review (ORG); 17 percent (PERCENT); U.S. (GPE); 18.56 cents (MONEY)",
+          "Sample_Type": "centroid_closest",
+          "Cosine_Dist_To_Centroid": 0.2706
+        },
+        {
+          "Article_ID": 65317,
+          "Title": "Con Edison Investing in Major Reliability Projects Serving Customers in Brooklyn and Staten Island",
+          "Source": "Power Magazine",
+          "Summary": "Con Edison will energize $505 million worth of newly constructed underground transmission lines in Brooklyn and Staten Island this month to bolster regional power reliability. These infrastructure upgrades are designed to accommodate rising electricity demands driven by the growi",
+          "Entities": "Con Edison Investing (ORG); Major Reliability Projects Serving Customers (ORG); Brooklyn (GPE); Staten Island (GPE); Con Edison (ORG); $505 ",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4666
+        },
+        {
+          "Article_ID": 17121,
+          "Title": "Interview: we talk home batteries with FranklinWH CEO Gary Lam",
+          "Source": "Electrek",
+          "Summary": "FranklinWH co-founder and CEO Gary Lam joined the Quick Charge podcast to discuss the benefits and operational strategies of home battery systems. Lam explained how these energy storage units can reduce utility bills and increase home value, functioning effectively with or withou",
+          "Entities": "FranklinWH (PERSON); Gary Lam (PERSON); Quick Charge (PERSON); Lam (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6024
+        },
+        {
+          "Article_ID": 60201,
+          "Title": "Iran Energy Shock Tests Limits of Trump's Vision of US Energy Dominance",
+          "Source": "Inside Climate News",
+          "Summary": "President Donald Trump asserted that American domestic oil and gas production insulates the U.S. from global energy shocks caused by tensions with Iran. Despite record production, American consumers face surging gasoline prices exceeding four dollars per gallon amid disrupted tra",
+          "Entities": "Iran Energy Shock Tests Limits (ORG); Trump's Vision of US Energy Dominance (ORG); Donald Trump (PERSON); American (NORP); U.S. (GPE); Iran ",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4412
+        },
+        {
+          "Article_ID": 48894,
+          "Title": "Middle East Crude Oil Tanker Rates Reached A Multi-Decade High In March",
+          "Source": "CleanTechnica",
+          "Summary": "Tanker shipping rates for Very Large Crude Carriers traveling from the Middle East to Asia surged to multi-decade highs in March 2026. This sharp price increase was triggered by Iran's closure of the strategic Strait of Hormuz on March 2. The chokepoint's closure heightened physi",
+          "Entities": "Middle East Crude (LOC); Very Large Crude Carriers (ORG); the Middle East (LOC); Asia (LOC); Iran (GPE); the Persian Gulf (LOC); the Gulf of",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6577
+        },
+        {
+          "Article_ID": 23490,
+          "Title": "Broad Coalition of 95 Organizations Urges Congress to Reject Attacks on Long-Standing Clean Air Protections",
+          "Source": "CleanTechnica",
+          "Summary": "A coalition of 95 organizations urged Congress to reject four Congressional Review Act resolutions that seek to overturn Clean Air Act preemption waivers. These waivers allow states to enforce established emission standards for passenger cars, light and medium-duty vehicles, and ",
+          "Entities": "Congress (ORG); Congressional Review Act (ORG); Clean Air Act (LAW)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6103
+        },
+        {
+          "Article_ID": 21274,
+          "Title": "The Pentagon Makes Another Move in the Market - Are You Paying Attention Yet?",
+          "Source": "InvestorPlace",
+          "Summary": "Modern geopolitical conflicts increasingly center on supply chains, critical minerals, and advanced manufacturing rather than traditional battlefields. Securing the materials required to power artificial intelligence, semiconductors, and advanced defense systems remains a paramou",
+          "Entities": "Pentagon (ORG); the Market - Are You Paying Attention (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.5465
+        },
+        {
+          "Article_ID": 30026,
+          "Title": "Incoming El Niño Is so Extreme It Doesn't Have a Scientific Name",
+          "Source": "Inside Climate News",
+          "Summary": "Climate scientist Daniel Swain studies extreme weather events driven by a warming planet and communicates these findings to the public. He coined the term \"Ridiculously Resilient Ridge\" during his graduate studies and maintains the \"Weather West\" platform. Swain's ongoing researc",
+          "Entities": "Incoming El Niño (PERSON); Daniel Swain (PERSON); Swain (PERSON)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.694
+        },
+        {
+          "Article_ID": 57804,
+          "Title": "Wartsila Signs O&M Pact For Three Gas-Fired Plants in Brazil",
+          "Source": "Power Magazine",
+          "Summary": "Wärtsilä signed a five-year operation and maintenance agreement with Brazilian energy company Âmbar Energia for three power plants in Manaus. The outcome-based performance model utilizes Wärtsilä 50SG engines running on natural gas to ensure uninterrupted power availability and r",
+          "Entities": "Wartsila (GPE); Brazil (GPE); Wärtsilä (GPE); Brazilian (NORP); Âmbar Energia (PERSON); Manaus (ORG)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.6046
+        },
+        {
+          "Article_ID": 26718,
+          "Title": "Q&A: The UK government's 'carbon budget delivery plan' for 2035",
+          "Source": "Carbon Brief",
+          "Summary": "The UK government released its long-awaited carbon budget delivery plan to outline emissions reductions for the 2030s on the path to net-zero by 2050. Under the Climate Change Act, the UK is legally bound to set five-year carbon budgets, including a 78% emissions reduction target",
+          "Entities": "Q&A (ORG); UK (GPE); the Climate Change Act (LAW); 78% (PERCENT)",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4489
+        },
+        {
+          "Article_ID": 61228,
+          "Title": "CleanCapital and Energix announce deal for 120 MW Ohio brownfield solar development",
+          "Source": "PV Magazine USA",
+          "Summary": "Independent power producer CleanCapital has sold the Nottingham Solar project in Harrison County, Ohio, to Energix Renewables. The 120 MW utility-scale solar development is situated on a former coal strip mine and is scheduled for completion by January 1, 2027. Originally initiat",
+          "Entities": "CleanCapital (ORG); Energix (ORG); MW Ohio (ORG); Nottingham Solar (PERSON); Harrison County (GPE); Ohio (GPE); Energix Renewables (ORG); MW",
+          "Sample_Type": "random_spread",
+          "Cosine_Dist_To_Centroid": 0.4518
+        }
+      ]
+    }
+  }
+}

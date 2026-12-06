@@ -1,0 +1,121 @@
+{
+  "generated_at_utc": "2026-11-30T20:19:04.262805+00:00",
+  "status": "COMPLETE",
+  "random_state": 42,
+  "use_augmentation": false,
+  "stratified_by": "Cluster_Label",
+  "total_articles": 69975,
+  "num_classes": 7,
+  "splits": {
+    "train": {
+      "path": "Train-Test_Data/train.csv",
+      "rows": 48981,
+      "ratio": 0.7
+    },
+    "val": {
+      "path": "Train-Test_Data/val.csv",
+      "rows": 10497,
+      "ratio": 0.15
+    },
+    "test": {
+      "path": "Train-Test_Data/test.csv",
+      "rows": 10497,
+      "ratio": 0.15
+    }
+  },
+  "leakage_verification": {
+    "strict_no_data_leakage": true,
+    "article_id_overlap_train_val": 0,
+    "article_id_overlap_train_test": 0,
+    "article_id_overlap_val_test": 0,
+    "row_sum_matches_total": true
+  },
+  "label_id_map": {
+    "0": "Politics & Government",
+    "1": "Sports",
+    "2": "Electric Vehicles",
+    "3": "Consumer Technology",
+    "4": "Healthcare & Medicine",
+    "5": "Finance & Markets",
+    "6": "Energy & Environment"
+  },
+  "class_distribution": [
+    {
+      "cluster_id": 0,
+      "cluster_label": "Politics & Government",
+      "total": 11484,
+      "train_count": 8038,
+      "train_share_pct": 16.41,
+      "val_count": 1723,
+      "val_share_pct": 16.41,
+      "test_count": 1723,
+      "test_share_pct": 16.41
+    },
+    {
+      "cluster_id": 1,
+      "cluster_label": "Sports",
+      "total": 9843,
+      "train_count": 6889,
+      "train_share_pct": 14.06,
+      "val_count": 1477,
+      "val_share_pct": 14.07,
+      "test_count": 1477,
+      "test_share_pct": 14.07
+    },
+    {
+      "cluster_id": 2,
+      "cluster_label": "Electric Vehicles",
+      "total": 6281,
+      "train_count": 4397,
+      "train_share_pct": 8.98,
+      "val_count": 942,
+      "val_share_pct": 8.97,
+      "test_count": 942,
+      "test_share_pct": 8.97
+    },
+    {
+      "cluster_id": 3,
+      "cluster_label": "Consumer Technology",
+      "total": 10727,
+      "train_count": 7509,
+      "train_share_pct": 15.33,
+      "val_count": 1609,
+      "val_share_pct": 15.33,
+      "test_count": 1609,
+      "test_share_pct": 15.33
+    },
+    {
+      "cluster_id": 4,
+      "cluster_label": "Healthcare & Medicine",
+      "total": 10115,
+      "train_count": 7081,
+      "train_share_pct": 14.46,
+      "val_count": 1517,
+      "val_share_pct": 14.45,
+      "test_count": 1517,
+      "test_share_pct": 14.45
+    },
+    {
+      "cluster_id": 5,
+      "cluster_label": "Finance & Markets",
+      "total": 13284,
+      "train_count": 9298,
+      "train_share_pct": 18.98,
+      "val_count": 1993,
+      "val_share_pct": 18.99,
+      "test_count": 1993,
+      "test_share_pct": 18.99
+    },
+    {
+      "cluster_id": 6,
+      "cluster_label": "Energy & Environment",
+      "total": 8241,
+      "train_count": 5769,
+      "train_share_pct": 11.78,
+      "val_count": 1236,
+      "val_share_pct": 11.77,
+      "test_count": 1236,
+      "test_share_pct": 11.77
+    }
+  ]
+}

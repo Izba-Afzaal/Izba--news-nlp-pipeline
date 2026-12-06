@@ -1,0 +1,363 @@
+# 100% Live-Verified RSS Feeds across 7 Balanced Categories (10,000 each = 70,000 total).
+# Every feed below was verified HTTP 200 with valid English RSS/Atom entries.
+# Feeds with supports_pagination: true paginate via ?paged=2, ?paged=3, ... for deep post-2018 archives.
+
+categories:
+  health:
+    - name: "HIT Consultant"
+      url: "https://hitconsultant.net/feed/"
+      supports_pagination: true
+    - name: "STAT News"
+      url: "https://www.statnews.com/feed/"
+      supports_pagination: true
+    - name: "Science-Based Medicine"
+      url: "https://sciencebasedmedicine.org/feed/"
+      supports_pagination: true
+    - name: "Neuroscience News"
+      url: "https://neurosciencenews.com/feed/"
+      supports_pagination: true
+    - name: "MedCity News"
+      url: "https://medcitynews.com/feed/"
+      supports_pagination: false
+    - name: "MedicalXpress"
+      url: "https://medicalxpress.com/rss-feed/"
+      supports_pagination: false
+    - name: "ScienceDaily Health"
+      url: "https://www.sciencedaily.com/rss/health_medicine.xml"
+      supports_pagination: false
+    - name: "BBC Health"
+      url: "https://feeds.bbci.co.uk/news/health/rss.xml"
+      supports_pagination: false
+    - name: "NPR Health"
+      url: "https://feeds.npr.org/1128/rss.xml"
+      supports_pagination: false
+    - name: "News-Medical"
+      url: "https://www.news-medical.net/syndication.axd?format=rss"
+      supports_pagination: false
+    - name: "Fierce Healthcare"
+      url: "https://www.fiercehealthcare.com/rss/xml"
+      supports_pagination: false
+    - name: "Endpoints News"
+      url: "https://endpts.com/feed/"
+      supports_pagination: false
+    - name: "HealthCare Dive"
+      url: "https://www.healthcaredive.com/feeds/news/"
+      supports_pagination: false
+    - name: "BioPharma Dive"
+      url: "https://www.biopharmadive.com/feeds/news/"
+      supports_pagination: false
+    - name: "MedTech Dive"
+      url: "https://www.medtechdive.com/feeds/news/"
+      supports_pagination: false
+    - name: "KevinMD"
+      url: "https://www.kevinmd.com/feed"
+      supports_pagination: false
+    - name: "NutritionFacts"
+      url: "https://nutritionfacts.org/feed/"
+      supports_pagination: false
+    - name: "Mad in America"
+      url: "https://www.madinamerica.com/feed/"
+      supports_pagination: false
+    - name: "The Conversation Health"
+      url: "https://theconversation.com/us/health/articles.atom"
+      supports_pagination: false
+    - name: "WHO News"
+      url: "https://www.who.int/rss-feeds/news-english.xml"
+      supports_pagination: false
+    - name: "MedPage Today"
+      url: "https://www.medpagetoday.com/rss/headlines.xml"
+      supports_pagination: false
+    - name: "Public Health Post"
+      url: "https://publichealthpost.org/feed/"
+      supports_pagination: false
+    - name: "AJMC"
+      url: "https://www.ajmc.com/rss"
+      supports_pagination: false
+
+  politics:
+    - name: "Reason"
+      url: "https://reason.com/feed/"
+      supports_pagination: true
+    - name: "The Intercept"
+      url: "https://theintercept.com/feed/?rss"
+      supports_pagination: true
+    - name: "National Review"
+      url: "https://www.nationalreview.com/feed/"
+      supports_pagination: true
+    - name: "Mother Jones Politics"
+      url: "https://www.motherjones.com/politics/feed/"
+      supports_pagination: true
+    - name: "Talking Points Memo"
+      url: "https://talkingpointsmemo.com/feed"
+      supports_pagination: true
+    - name: "Roll Call"
+      url: "https://rollcall.com/feed/"
+      supports_pagination: false
+    - name: "Politico"
+      url: "https://rss.politico.com/politics-news.xml"
+      supports_pagination: false
+    - name: "NPR Politics"
+      url: "https://feeds.npr.org/1014/rss.xml"
+      supports_pagination: false
+    - name: "BBC Politics"
+      url: "https://feeds.bbci.co.uk/news/politics/rss.xml"
+      supports_pagination: false
+    - name: "Vox Politics"
+      url: "https://www.vox.com/rss/politics/index.xml"
+      supports_pagination: false
+
+  technology:
+    - name: "Electrek"
+      url: "https://electrek.co/feed/"
+      supports_pagination: true
+    - name: "9to5Mac"
+      url: "https://9to5mac.com/feed/"
+      supports_pagination: true
+    - name: "9to5Google"
+      url: "https://9to5google.com/feed/"
+      supports_pagination: true
+    - name: "TechCrunch"
+      url: "https://techcrunch.com/feed/"
+      supports_pagination: true
+    - name: "Gizmodo"
+      url: "https://gizmodo.com/feed"
+      supports_pagination: true
+    - name: "VentureBeat"
+      url: "https://venturebeat.com/feed/"
+      supports_pagination: false
+    - name: "Ars Technica"
+      url: "https://feeds.arstechnica.com/arstechnica/index"
+      supports_pagination: false
+    - name: "The Verge"
+      url: "https://www.theverge.com/rss/index.xml"
+      supports_pagination: false
+    - name: "Wired"
+      url: "https://www.wired.com/feed/rss"
+      supports_pagination: false
+    - name: "Engadget"
+      url: "https://www.engadget.com/rss.xml"
+      supports_pagination: false
+    - name: "Mashable Tech"
+      url: "https://mashable.com/feeds/rss/tech"
+      supports_pagination: false
+    - name: "BBC Technology"
+      url: "https://feeds.bbci.co.uk/news/technology/rss.xml"
+      supports_pagination: false
+    - name: "The Register"
+      url: "https://www.theregister.com/headlines.atom"
+      supports_pagination: false
+    - name: "MIT Technology Review"
+      url: "https://www.technologyreview.com/feed/"
+      supports_pagination: false
+
+  stock:
+    - name: "24/7 Wall St"
+      url: "https://247wallst.com/feed/"
+      supports_pagination: true
+    - name: "InvestorPlace"
+      url: "https://investorplace.com/feed/"
+      supports_pagination: true
+    - name: "ETF Trends"
+      url: "https://www.etftrends.com/feed/"
+      supports_pagination: true
+    - name: "Seeking Alpha Market News"
+      url: "https://seekingalpha.com/market_currents.xml"
+      supports_pagination: true
+    - name: "MarketBeat"
+      url: "https://www.marketbeat.com/feed/"
+      supports_pagination: false
+    - name: "The Street"
+      url: "https://www.thestreet.com/.rss/full/"
+      supports_pagination: false
+    - name: "Motley Fool"
+      url: "https://www.fool.com/feeds/index.aspx"
+      supports_pagination: false
+    - name: "TradingView News"
+      url: "https://www.tradingview.com/feed/"
+      supports_pagination: false
+    - name: "FXEmpire Stocks"
+      url: "https://www.fxempire.com/api/v1/en/articles/rss/news"
+      supports_pagination: false
+    - name: "Dividend.com"
+      url: "https://www.dividend.com/feed/"
+      supports_pagination: false
+    - name: "Investing.com Stock News"
+      url: "https://www.investing.com/rss/news_25.rss"
+      supports_pagination: false
+    - name: "AlphaStreet"
+      url: "https://news.alphastreet.com/feed/"
+      supports_pagination: false
+
+  business:
+    - name: "FreightWaves"
+      url: "https://www.freightwaves.com/news/feed"
+      supports_pagination: true
+    - name: "Digiday"
+      url: "https://digiday.com/feed/"
+      supports_pagination: true
+    - name: "Marginal Revolution"
+      url: "https://marginalrevolution.com/feed"
+      supports_pagination: true
+    - name: "PYMNTS"
+      url: "https://www.pymnts.com/feed/"
+      supports_pagination: true
+    - name: "Small Business Trends"
+      url: "https://smallbiztrends.com/feed"
+      supports_pagination: true
+    - name: "Wolf Street"
+      url: "https://wolfstreet.com/feed/"
+      supports_pagination: true
+    - name: "Naked Capitalism"
+      url: "https://www.nakedcapitalism.com/feed"
+      supports_pagination: true
+    - name: "Modern Retail"
+      url: "https://www.modernretail.co/feed/"
+      supports_pagination: true
+    - name: "WorkLife"
+      url: "https://www.worklife.news/feed/"
+      supports_pagination: true
+    - name: "Crowdfund Insider"
+      url: "https://www.crowdfundinsider.com/feed/"
+      supports_pagination: true
+    - name: "Financial Samurai"
+      url: "https://www.financialsamurai.com/feed/"
+      supports_pagination: true
+    - name: "CNBC Top News"
+      url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"
+      supports_pagination: false
+    - name: "CNBC Business"
+      url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147"
+      supports_pagination: false
+    - name: "CNBC Finance"
+      url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"
+      supports_pagination: false
+    - name: "BBC Business"
+      url: "https://feeds.bbci.co.uk/news/business/rss.xml"
+      supports_pagination: false
+    - name: "NPR Business"
+      url: "https://feeds.npr.org/1006/rss.xml"
+      supports_pagination: false
+    - name: "Retail Dive"
+      url: "https://www.retaildive.com/feeds/news/"
+      supports_pagination: false
+    - name: "CFO Dive"
+      url: "https://www.cfodive.com/feeds/news/"
+      supports_pagination: false
+    - name: "Banking Dive"
+      url: "https://www.bankingdive.com/feeds/news/"
+      supports_pagination: false
+    - name: "Supply Chain Dive"
+      url: "https://www.supplychaindive.com/feeds/news/"
+      supports_pagination: false
+    - name: "PaymentsDive"
+      url: "https://www.paymentsdive.com/feeds/news/"
+      supports_pagination: false
+    - name: "Fast Company"
+      url: "https://www.fastcompany.com/latest/rss"
+      supports_pagination: false
+    - name: "Fortune"
+      url: "https://fortune.com/feed/"
+      supports_pagination: false
+    - name: "Entrepreneur"
+      url: "https://www.entrepreneur.com/latest.rss"
+      supports_pagination: false
+    - name: "Calculated Risk"
+      url: "https://www.calculatedriskblog.com/feeds/posts/default"
+      supports_pagination: false
+    - name: "ZeroHedge"
+      url: "https://feeds.feedburner.com/zerohedge/feed"
+      supports_pagination: false
+
+  energy:
+    - name: "Energy Storage News"
+      url: "https://www.energy-storage.news/feed/"
+      supports_pagination: true
+    - name: "CleanTechnica"
+      url: "https://cleantechnica.com/feed/"
+      supports_pagination: true
+    - name: "Rigzone"
+      url: "https://www.rigzone.com/news/rss/rigzone_latest.aspx"
+      supports_pagination: true
+    - name: "PV Magazine USA"
+      url: "https://pv-magazine-usa.com/feed/"
+      supports_pagination: true
+    - name: "Power Magazine"
+      url: "https://www.powermag.com/feed/"
+      supports_pagination: true
+    - name: "Carbon Brief"
+      url: "https://www.carbonbrief.org/feed/"
+      supports_pagination: true
+    - name: "Inside Climate News"
+      url: "https://insideclimatenews.org/feed/"
+      supports_pagination: true
+    - name: "Canary Media"
+      url: "https://www.canarymedia.com/rss.rss"
+      supports_pagination: false
+    - name: "World Nuclear News"
+      url: "https://www.world-nuclear-news.org/rss"
+      supports_pagination: false
+    - name: "Offshore Energy"
+      url: "https://www.offshore-energy.biz/feed/"
+      supports_pagination: false
+    - name: "Windpower Monthly"
+      url: "https://www.windpowermonthly.com/rss"
+      supports_pagination: false
+    - name: "OilPrice"
+      url: "https://oilprice.com/rss/main"
+      supports_pagination: false
+    - name: "Solar Power World"
+      url: "https://www.solarpowerworldonline.com/feed/"
+      supports_pagination: false
+    - name: "Energy Live News"
+      url: "https://www.energylivenews.com/feed/"
+      supports_pagination: false
+    - name: "Utility Dive"
+      url: "https://www.utilitydive.com/feeds/news/"
+      supports_pagination: false
+    - name: "Natural Gas Intel"
+      url: "https://www.naturalgasintel.com/feed/"
+      supports_pagination: false
+
+  sports:
+    - name: "ClutchPoints"
+      url: "https://clutchpoints.com/feed"
+      supports_pagination: true
+    - name: "MLB Trade Rumors"
+      url: "https://www.mlbtraderumors.com/feed"
+      supports_pagination: true
+    - name: "Pro Hockey Rumors"
+      url: "https://www.prohockeyrumors.com/feed"
+      supports_pagination: true
+    - name: "Awful Announcing"
+      url: "https://awfulannouncing.com/feed"
+      supports_pagination: true
+    - name: "World Soccer Talk"
+      url: "https://worldsoccertalk.com/feed/"
+      supports_pagination: false
+    - name: "Fansided"
+      url: "https://fansided.com/feed/"
+      supports_pagination: false
+    - name: "BBC Sport"
+      url: "https://feeds.bbci.co.uk/sport/rss.xml"
+      supports_pagination: false
+    - name: "Yahoo Sports"
+      url: "https://sports.yahoo.com/rss/"
+      supports_pagination: false
+    - name: "CBS Sports"
+      url: "https://www.cbssports.com/rss/headlines/"
+      supports_pagination: false
+    - name: "Sportsnaut"
+      url: "https://sportsnaut.com/feed/"
+      supports_pagination: false
+    - name: "Sky Sports"
+      url: "https://www.skysports.com/rss/12040"
+      supports_pagination: false
+    - name: "Yardbarker"
+      url: "https://www.yardbarker.com/rss/rumors"
+      supports_pagination: false
+    - name: "Pro Football Rumors"
+      url: "https://www.profootballrumors.com/feed"
+      supports_pagination: false
+    - name: "ProFootballTalk"
+      url: "https://www.nbcsports.com/nfl/profootballtalk.rss"
+      supports_pagination: false

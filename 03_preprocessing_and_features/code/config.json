@@ -1,0 +1,90 @@
+{
+  "random_state": 42,
+  "use_augmentation": false,
+  "input_csv": "Clean_Data/clean_data.csv",
+  "summarized_csv": "Processed_Data/summarized_data.csv",
+  "output_csv": "Processed_Data/processed_data.csv",
+  "summary_json": "Processed_Data/summary.json",
+  "embeddings_npy": "Processed_Data/article_embeddings.npy",
+  "report_md": "reports/step_03_summarization_report.md",
+  "feature_engineering_report_md": "reports/step_05_feature_engineering_report.md",
+  "summarization": {
+    "provider": "google_ai_studio",
+    "model": "gemini-3.5-flash-lite",
+    "api_key_env_var": "GEMINI_API_KEY",
+    "backup_api_key_env_var": "GEMINI_API_KEY_2",
+    "api_base_url": "https://generativelanguage.googleapis.com/v1beta/models",
+    "max_sentences": 5,
+    "min_summary_chars": 40,
+    "batch_size": 40,
+    "max_input_chars_per_article": 1000,
+    "temperature": 0.1,
+    "max_tokens": 7500,
+    "max_workers": 2,
+    "requests_per_minute_limit": 12,
+    "max_retries": 5,
+    "retry_backoff_sec": 4.0,
+    "checkpoint_csv": "Processed_Data/summaries_checkpoint.csv",
+    "checkpoint_report_every": 1000
+  },
+  "feature_engineering": {
+    "text_inputs": ["Title", "Summary", "Entities"],
+    "combine_template": "{Title}. {Summary} Key Entities: {Entities}",
+    "ner_entities": {
+      "enabled": true,
+      "library": "spacy",
+      "model": "en_core_web_sm",
+      "entity_labels": ["ORG", "PERSON", "GPE", "LOC", "PRODUCT", "EVENT", "MONEY", "PERCENT", "LAW", "NORP"],
+      "max_entities_per_article": 15
+    },
+    "excluded_columns": ["Category", "Tags", "Content"],
+    "metadata_columns": [
+      "Article_ID",
+      "Title",
+      "Summary",
+      "Sentence_Count",
+      "Source",
+      "URL",
+      "Origin",
+      "Author",
+      "Time",
+      "Timezone",
+      "Description",
+      "Domain",
+      "Word_Count",
+      "Char_Count",
+      "Language"
+    ],
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dim": 384,
+    "max_seq_length": 256,
+    "batch_size_gpu": 512,
+    "batch_size_cpu": 128,
+    "checkpoint_every": 10000,
+    "checkpoint_dir": "Processed_Data/embedding_checkpoints",
+    "normalize_embeddings": true,
+    "dimensionality_reduction": {
+      "enabled": false,
+      "method": "none"
+    },
+    "comparison_experiment": {
+      "sample_size": 5000,
+      "tfidf_max_features": 10000,
+      "eval_k_clusters": 7
+    },
+    "last_run_device": "cpu",
+    "last_run_batch_size": 128
+  },
+  "split": {
+    "input_csv": "Cluster_Data/cluster_data.csv",
+    "output_dir": "Train-Test_Data",
+    "train_csv": "Train-Test_Data/train.csv",
+    "val_csv": "Train-Test_Data/val.csv",
+    "test_csv": "Train-Test_Data/test.csv",
+    "summary_json": "Train-Test_Data/summary.json",
+    "test_size": 0.15,
+    "val_size": 0.15,
+    "stratify": true,
+    "strict_no_data_leakage": true
+  }
+}

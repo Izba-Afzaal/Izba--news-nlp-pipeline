@@ -1,0 +1,24 @@
+RoBERTa Exp-4 (Full 69,975 Relabeled, 6 Epochs) | Best Epoch: 6 | Test Acc: 96.05% | Macro-F1: 96.15% | Wrong: 415/10497
+
+             Category  Class_Acc_%  OvR_Acc_%  Precision_%  Recall_%  F1_%  Wrong  Support
+Politics & Government        94.17      98.37        95.69     94.17 94.92     99     1697
+               Sports        99.26      99.79        99.26     99.26 99.26     11     1480
+    Electric Vehicles        97.04      99.48        97.15     97.04 97.09     28      947
+  Consumer Technology        94.43      98.29        94.37     94.43 94.40     89     1597
+Healthcare & Medicine        97.44      99.01        95.81     97.44 96.62     39     1526
+    Finance & Markets        95.41      98.28        95.55     95.41 95.48     92     2005
+ Energy & Environment        95.42      98.88        95.12     95.42 95.27     57     1245
+
+                       precision    recall  f1-score   support
+
+Politics & Government     0.9569    0.9417    0.9492      1697
+               Sports     0.9926    0.9926    0.9926      1480
+    Electric Vehicles     0.9715    0.9704    0.9709       947
+  Consumer Technology     0.9437    0.9443    0.9440      1597
+Healthcare & Medicine     0.9581    0.9744    0.9662      1526
+    Finance & Markets     0.9555    0.9541    0.9548      2005
+ Energy & Environment     0.9512    0.9542    0.9527      1245
+
+             accuracy                         0.9605     10497
+            macro avg     0.9613    0.9617    0.9615     10497
+         weighted avg     0.9605    0.9605    0.9604     10497

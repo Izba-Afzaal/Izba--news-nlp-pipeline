@@ -1,0 +1,229 @@
+{
+  "experiment_name": "roberta_exp4_full_69k_relabeled_6ep",
+  "backbone": "roberta-base",
+  "total_parameters": 124945927,
+  "best_epoch": 6,
+  "test_rows": 10497,
+  "train_accuracy": 0.9973,
+  "val_accuracy": 0.9628,
+  "overall_metrics": {
+    "accuracy": 0.9605,
+    "macro_precision": 0.9613,
+    "macro_recall": 0.9617,
+    "macro_f1": 0.9615,
+    "weighted_precision": 0.9605,
+    "weighted_recall": 0.9605,
+    "weighted_f1": 0.9604
+  },
+  "anti_leakage_untouched_original": {
+    "accuracy": 0.9487,
+    "macro_f1": 0.95,
+    "wrong": 539
+  },
+  "class_wise_metrics": [
+    {
+      "class_id": 0,
+      "class_name": "Politics & Government",
+      "class_accuracy": 0.9417,
+      "ovr_accuracy": 0.9837,
+      "precision": 0.9569,
+      "recall": 0.9417,
+      "f1_score": 0.9492,
+      "correct": 1598,
+      "wrong": 99,
+      "support": 1697
+    },
+    {
+      "class_id": 1,
+      "class_name": "Sports",
+      "class_accuracy": 0.9926,
+      "ovr_accuracy": 0.9979,
+      "precision": 0.9926,
+      "recall": 0.9926,
+      "f1_score": 0.9926,
+      "correct": 1469,
+      "wrong": 11,
+      "support": 1480
+    },
+    {
+      "class_id": 2,
+      "class_name": "Electric Vehicles",
+      "class_accuracy": 0.9704,
+      "ovr_accuracy": 0.9948,
+      "precision": 0.9715,
+      "recall": 0.9704,
+      "f1_score": 0.9709,
+      "correct": 919,
+      "wrong": 28,
+      "support": 947
+    },
+    {
+      "class_id": 3,
+      "class_name": "Consumer Technology",
+      "class_accuracy": 0.9443,
+      "ovr_accuracy": 0.9829,
+      "precision": 0.9437,
+      "recall": 0.9443,
+      "f1_score": 0.944,
+      "correct": 1508,
+      "wrong": 89,
+      "support": 1597
+    },
+    {
+      "class_id": 4,
+      "class_name": "Healthcare & Medicine",
+      "class_accuracy": 0.9744,
+      "ovr_accuracy": 0.9901,
+      "precision": 0.9581,
+      "recall": 0.9744,
+      "f1_score": 0.9662,
+      "correct": 1487,
+      "wrong": 39,
+      "support": 1526
+    },
+    {
+      "class_id": 5,
+      "class_name": "Finance & Markets",
+      "class_accuracy": 0.9541,
+      "ovr_accuracy": 0.9828,
+      "precision": 0.9555,
+      "recall": 0.9541,
+      "f1_score": 0.9548,
+      "correct": 1913,
+      "wrong": 92,
+      "support": 2005
+    },
+    {
+      "class_id": 6,
+      "class_name": "Energy & Environment",
+      "class_accuracy": 0.9542,
+      "ovr_accuracy": 0.9888,
+      "precision": 0.9512,
+      "recall": 0.9542,
+      "f1_score": 0.9527,
+      "correct": 1188,
+      "wrong": 57,
+      "support": 1245
+    }
+  ],
+  "confusion_matrix": [
+    [
+      1598,
+      6,
+      1,
+      24,
+      27,
+      17,
+      24
+    ],
+    [
+      5,
+      1469,
+      0,
+      4,
+      1,
+      1,
+      0
+    ],
+    [
+      5,
+      0,
+      919,
+      8,
+      0,
+      5,
+      10
+    ],
+    [
+      17,
+      4,
+      5,
+      1508,
+      17,
+      36,
+      10
+    ],
+    [
+      9,
+      1,
+      0,
+      15,
+      1487,
+      14,
+      0
+    ],
+    [
+      19,
+      0,
+      7,
+      33,
+      16,
+      1913,
+      17
+    ],
+    [
+      17,
+      0,
+      14,
+      6,
+      4,
+      16,
+      1188
+    ]
+  ],
+  "roc_auc": {
+    "macro": 0.9964,
+    "weighted": 0.9963,
+    "per_class": [
+      {
+        "Class_ID": 0,
+        "Category": "Politics & Government",
+        "ROC_AUC": 0.9932,
+        "ROC_AUC_%": 99.32,
+        "Support": 1697
+      },
+      {
+        "Class_ID": 1,
+        "Category": "Sports",
+        "ROC_AUC": 0.9998,
+        "ROC_AUC_%": 99.98,
+        "Support": 1480
+      },
+      {
+        "Class_ID": 2,
+        "Category": "Electric Vehicles",
+        "ROC_AUC": 0.9976,
+        "ROC_AUC_%": 99.76,
+        "Support": 947
+      },
+      {
+        "Class_ID": 3,
+        "Category": "Consumer Technology",
+        "ROC_AUC": 0.9962,
+        "ROC_AUC_%": 99.62,
+        "Support": 1597
+      },
+      {
+        "Class_ID": 4,
+        "Category": "Healthcare & Medicine",
+        "ROC_AUC": 0.9984,
+        "ROC_AUC_%": 99.84,
+        "Support": 1526
+      },
+      {
+        "Class_ID": 5,
+        "Category": "Finance & Markets",
+        "ROC_AUC": 0.9956,
+        "ROC_AUC_%": 99.56,
+        "Support": 2005
+      },
+      {
+        "Class_ID": 6,
+        "Category": "Energy & Environment",
+        "ROC_AUC": 0.9941,
+        "ROC_AUC_%": 99.41,
+        "Support": 1245
+      }
+    ]
+  }
+}

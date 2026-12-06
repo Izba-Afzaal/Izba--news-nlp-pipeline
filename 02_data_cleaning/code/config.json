@@ -1,0 +1,75 @@
+{
+  "random_state": 42,
+  "input_csv": "Scraper_Data/scrapped_data.csv",
+  "output_csv": "Clean_Data/clean_data.csv",
+  "summary_json": "Clean_Data/summary.json",
+  "stats_csv": "Clean_Data/cleaning_stats.csv",
+  "report_md": "reports/step_02_cleaning_report.md",
+  "trim_categories_for_balance": false,
+  "required_columns": ["Article_ID", "Title", "Source", "URL", "Origin", "Content", "Time", "Timezone", "Description"],
+  "deduplication": {
+    "normalize_urls_strip_query": true,
+    "check_exact_url": true,
+    "check_exact_title": true,
+    "check_exact_content": true,
+    "check_near_duplicate_prefix_chars": 300
+  },
+  "text_cleaning": {
+    "unicode_normalization": "NFKC",
+    "decode_html_entities": true,
+    "strip_html_tags": true,
+    "remove_boilerplate_phrases": true,
+    "preserve_stopwords_and_casing": true,
+    "deduplicate_description_against_content": true,
+    "description_overlap_threshold": 0.80
+  },
+  "author_cleaning": {
+    "replace_generic_with_nan": true,
+    "generic_patterns": [
+      "staff reporter",
+      "staff writer",
+      "staff",
+      "editorial",
+      "editorial board",
+      "editorial team",
+      "editorial staff",
+      "associated press",
+      "ap",
+      "ap news",
+      "reuters",
+      "wire service",
+      "news desk",
+      "newsroom",
+      "admin",
+      "administrator",
+      "editor",
+      "editors",
+      "guest",
+      "guest author",
+      "contributor",
+      "team",
+      "unknown",
+      "anonymous",
+      "none",
+      "n/a"
+    ]
+  },
+  "validation": {
+    "min_title_chars": 15,
+    "max_title_chars": 300,
+    "min_title_words": 3,
+    "min_description_chars": 30,
+    "max_description_chars": 1200,
+    "min_content_chars": 300,
+    "min_content_words": 60,
+    "max_non_ascii_ratio": 0.25,
+    "min_alpha_ratio": 0.55,
+    "min_year": 2018,
+    "allow_future_days_tolerance": 1,
+    "language_filter": "en"
+  },
+  "source_diversity": {
+    "dominance_warning_threshold_pct": 30.0,
+    "per_category_warning_threshold_pct": 50.0
+  }
+}

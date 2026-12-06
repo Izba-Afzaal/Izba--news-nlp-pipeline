@@ -1,0 +1,81 @@
+﻿Article_ID,Split,Domain,Cosine_Dist_To_Centroid,Old_Label,New_Label,Model_Conf_%,Title
+57368,val,reason.com,0.6538,Consumer Technology,Politics & Government,96.97,Paramount's Acquisition of Warner Bros. Wouldn't Be the End of Hollywood or Press Freedom
+54397,train,worklife.news,0.8177,Consumer Technology,Politics & Government,96.15,"How rudeness and envy at work harm productivity, engagement"
+25702,val,reason.com,0.7174,Finance & Markets,Politics & Government,96.8,Federal Courts Are Running a Surplus Charging for Public Records
+67269,val,worklife.news,0.7087,Healthcare & Medicine,Politics & Government,96.74,Anxiety is damaging Gen Z at work - here's how to manage it constructively
+56799,val,cleantechnica.com,0.6771,Energy & Environment,Politics & Government,95.89,"Theories on Venezuela Continue, But Is Greenland Next? And Who Else?"
+638,val,nationalreview.com,0.8807,Consumer Technology,Politics & Government,96.93,What I'm Thankful For
+5441,val,nationalreview.com,0.9433,Consumer Technology,Politics & Government,97.04,Binoche Triumphs over Feminism
+35244,test,nationalreview.com,0.7184,Consumer Technology,Politics & Government,97.02,Don't Fear Flock Cameras
+11454,val,reason.com,0.6629,Finance & Markets,Politics & Government,93.95,Billionaires Have Already Paid Us Back. So Why Does California Want More?
+16628,val,statnews.com,0.6628,Healthcare & Medicine,Politics & Government,96.64,Opinion: My mother killed herself. I wish assisted suicide had been an option
+22127,test,reason.com,0.6457,Consumer Technology,Politics & Government,96.9,Oyez! Oyez! Oyez! The October Term 2026 of FantasySCOTUS is now in session
+17742,val,reason.com,0.7496,Finance & Markets,Politics & Government,97.2,"College Still Has a Future, but It's No Longer the Default Choice"
+40918,test,insideclimatenews.org,0.7661,Energy & Environment,Politics & Government,96.5,Bomb Fishing Is Reducing Coral Reefs to 'Rubble'
+1611,val,reason.com,0.7307,Healthcare & Medicine,Politics & Government,96.34,No Emotional Distress Damages in Contract Suit Over Placenta
+44701,test,reason.com,0.7437,Consumer Technology,Politics & Government,96.98,"Border Cops Can Search Your Phone Whenever They Want, If You're Within 100 Miles of the Border"
+65998,val,financialsamurai.com,0.6825,Finance & Markets,Politics & Government,96.62,Investor Virtue Signaling In A Capitalist Country Is Fascinating
+67684,test,worklife.news,0.7261,Sports,Politics & Government,95.55,Calling in sick because of the Super Bowl? Here's what your boss has to say about it
+42756,test,sciencebasedmedicine.org,0.6229,Healthcare & Medicine,Politics & Government,93.8,Gun Violence as a Public Health Issue
+55899,test,worklife.news,0.7908,Consumer Technology,Politics & Government,93.74,Have we entered an era of 'toxic productivity'?
+35142,test,247wallst.com,0.7841,Politics & Government,Finance & Markets,94.99,"He Withdrew $18,000 From His 401(k) for a Down Payment. The $10,000 First-Time Homebuyer Exception Won't Apply to His 401(k) Withdrawal"
+34546,test,247wallst.com,0.6672,Politics & Government,Finance & Markets,93.49,"A Red Baron Worker Raises More Than $700,000 After a Viral Prank. His Windfall Won't Add a Dollar to His Social Security Earnings Record"
+43966,val,nationalreview.com,0.794,Politics & Government,Finance & Markets,94.85,America's 250-Year Winning Streak
+15796,val,247wallst.com,0.6592,Healthcare & Medicine,Finance & Markets,94.95,"Mom Will Take a $50,000 Reverse Mortgage Draw as Higher Rates Squeeze Retirees, Keeping It in Savings. Medicaid Ignores the Loan the Month It Arrives. If It's Still in the Bank Next Month, All $50,000 Counts Against a $2,000 Limit"
+68828,test,worklife.news,0.6849,Politics & Government,Finance & Markets,94.96,The Great Disconnection: People no longer recognize their workplace
+7471,test,247wallst.com,0.8646,Politics & Government,Finance & Markets,94.06,Leave a Job at 55 or Later and That Employer's 401(k) Opens Without the 10% Penalty. Roll It Into an IRA First and the Door Closes Until 591⁄2
+29387,test,247wallst.com,0.6129,Consumer Technology,Finance & Markets,93.65,Older Nvidia Chips Just Cost Oracle Its Microsoft AI Deal
+66672,val,crowdfundinsider.com,0.6077,Consumer Technology,Finance & Markets,94.44,OpenAI Research Model Used Public Seed Phrase to Spend from Unauthorized Wallet on Ethereum Sepolia Testnet
+69906,test,crowdfundinsider.com,0.6518,Politics & Government,Finance & Markets,93.3,ECB President Lagarde Reportedly Pressed Greece to Halt Binance's Near-Complete MiCA License
+35910,val,awfulannouncing.com,0.6403,Politics & Government,Finance & Markets,93.75,"UFC Fight Night broadcast airs Trump ad promising Americans $5,000 for GOP midterm win"
+1986,val,investorplace.com,0.7081,Politics & Government,Finance & Markets,95.15,The Election Is Over. Now Comes the Race for 2027's Biggest Winners
+3296,val,247wallst.com,0.8725,Politics & Government,Finance & Markets,93.77,"He Left His Job at 56 With a 401(k) There and Another From an Old Employer. Everyone Says the Rule of 55 Lets Him Tap Both Without a Penalty. It Covers Only the Plan at the Job He Just Left, and Only If That Plan Allows It"
+65226,val,wolfstreet.com,0.6967,Politics & Government,Finance & Markets,94.96,"Bad Settlements Beat Good Lawsuits: A CRE Landlord, a Restaurant, and Commercial Rents that Plunged"
+69699,test,financialsamurai.com,0.7236,Healthcare & Medicine,Finance & Markets,93.7,Life Insurance Needs When You're Financially Independent Or Retired
+40271,val,powermag.com,0.6106,Energy & Environment,Finance & Markets,94.88,Star Catcher Raises $65 Million to Build First Power Grid in Space
+5284,test,gizmodo.com,0.8065,Energy & Environment,Consumer Technology,96.91,'The Lord of the Rings: The Rings of Power' Is Officially Renewed for Season 4
+42909,val,reason.com,0.6091,Politics & Government,Consumer Technology,96.51,FCC Wants To Ban Drones It Already Approved for Sale
+20839,train,9to5mac.com,0.7686,Politics & Government,Consumer Technology,94.04,PSA: ChatGPT outage is blocking users from logging in or creating new accounts [U: Fixed]
+54389,test,worklife.news,0.6396,Finance & Markets,Consumer Technology,96.39,How an anti-hustle CEO built a successful startup
+30639,val,worklife.news,0.7103,Politics & Government,Consumer Technology,96.61,WTF is 'mindful maneuvering'?
+58050,val,worklife.news,0.6189,Healthcare & Medicine,Consumer Technology,96.94,How chief learning officers are upskilling employees with generative AI
+58076,val,worklife.news,0.6534,Energy & Environment,Consumer Technology,96.92,Here's how to bring offsite energy back to the office
+39250,test,theintercept.com,0.6011,Politics & Government,Consumer Technology,96.12,The FBI Wants AI Surveillance Drones With Facial Recognition
+7027,val,9to5google.com,0.6178,Healthcare & Medicine,Consumer Technology,96.96,"Supernatural, the best VR workout app, makes its glorious comeback today"
+65127,val,worklife.news,0.6978,Healthcare & Medicine,Consumer Technology,95.23,Job references are a hurdle for Gen Z post-pandemic
+42455,test,reason.com,0.7196,Energy & Environment,Consumer Technology,96.57,"Bureaucracy, Labor, & Tariffs: How Government Is Making BLTs More Expensive"
+2015,val,investorplace.com,0.7281,Politics & Government,Consumer Technology,96.92,AI Has Entered the Chain of Command
+51785,val,powermag.com,0.6589,Energy & Environment,Consumer Technology,96.39,"Solving Problems, Not Chasing Technology"
+30789,val,247wallst.com,0.6428,Finance & Markets,Consumer Technology,94.9,"Toys 'R' Us Is Opening 120 Holiday Stores. He Retires at 62 and Takes a Seasonal Job, Only to Find His Social Security Checks at Risk"
+68837,val,worklife.news,0.7373,Finance & Markets,Consumer Technology,94.92,Is long-term employee retention a losing battle?
+50102,test,insideclimatenews.org,0.7128,Politics & Government,Energy & Environment,96.91,A New Mexico Town Is Running Dry. An Immigration Detention Center Is Its Biggest Water Customer.
+46098,val,cleantechnica.com,0.695,Politics & Government,Energy & Environment,97.55,Will Banning Social Media for Minors Actually Help Reduce Carbon Emissions?
+56699,val,insideclimatenews.org,0.7522,Politics & Government,Energy & Environment,93.29,Washington Wildlife Commissioners Enact Policy Reforms to Protect Cougars
+64736,val,carbonbrief.org,0.6057,Politics & Government,Energy & Environment,97.38,Climate strikers: Open letter to EU leaders on why their new climate law is 'surrender'
+50233,val,cleantechnica.com,0.6498,Politics & Government,Energy & Environment,94.87,What Do Multiple Arrests in Indonesia Mean for Europe's Biofuels Policy?
+1294,val,bbc.co.uk,0.7515,Politics & Government,Energy & Environment,97.35,Heathrow third runway plans 'should be grounded'
+62629,val,insideclimatenews.org,0.6085,Healthcare & Medicine,Energy & Environment,95.58,A New Wine Label Promotes Workers' Rights
+49038,test,powermag.com,0.7653,Consumer Technology,Energy & Environment,97.39,When Air Gaps Are Not Enough-Managing File and Media Risk in Nuclear Facilities
+63815,train,insideclimatenews.org,0.6906,Politics & Government,Energy & Environment,97.53,Tiny Texas School District Rejects Tax Deal with $6 Billion LNG Project
+67697,val,modernretail.co,0.6655,Politics & Government,Energy & Environment,93.16,Tariff whiplash throws a wrench in brands' supply chain diversification plans
+22247,val,cleantechnica.com,0.6012,Politics & Government,Energy & Environment,97.33,"Science, Attribution Studies, & Identifying Climate Criminals"
+69996,val,worklife.news,0.7324,Consumer Technology,Healthcare & Medicine,96.36,More employers extending fertility benefits to LGBTQ+ workforce
+47797,test,statnews.com,0.797,Energy & Environment,Healthcare & Medicine,96.32,Opinion: Are blue zones real? Answering that question is harder than ever
+61149,val,modernretail.co,0.6573,Politics & Government,Healthcare & Medicine,96.01,Class-action lawsuits over nutritional claims on the rise in MAHA era
+24771,val,statnews.com,0.6561,Politics & Government,Healthcare & Medicine,96.75,Opinion: Social media bans are passing around the world. How will we know if they help teens?
+20207,val,247wallst.com,0.806,Consumer Technology,Healthcare & Medicine,93.64,"Her Old Whole Life Policy May Pay Its Own Premium If She Misses One, Through a Feature Called an Automatic Premium Loan"
+43437,val,modernretail.co,0.6826,Consumer Technology,Healthcare & Medicine,93.45,'We aren't impacted': Lettuce brands are on an awareness push amid the cyclospora outbreak
+68567,val,worklife.news,0.8297,Politics & Government,Healthcare & Medicine,96.44,People are struggling to make new pals at work
+41314,test,sciencebasedmedicine.org,0.9851,Politics & Government,Healthcare & Medicine,96.69,Fish Oil Doesn't Help Dry Eyes
+33112,val,sciencebasedmedicine.org,0.683,Politics & Government,Healthcare & Medicine,94.73,Irreversible Damage to the Trans Community: A Critical Review of Abigail Shrier's Irreversible Damage (Part One)
+7412,test,gizmodo.com,0.9504,Politics & Government,Healthcare & Medicine,96.06,Scientists Uncover Disturbing Link Between Microplastics and Colorectal Cancer
+5418,val,electrek.co,0.6483,Consumer Technology,Electric Vehicles,98.17,"Musk explains why Tesla Robotaxi is not running at night, and lidar is the answer"
+11890,test,electrek.co,0.6471,Consumer Technology,Electric Vehicles,98.17,Elon Musk shuts down '4D chess' theory on Tesla Optimus production
+2156,val,electrek.co,0.6049,Consumer Technology,Electric Vehicles,98.21,Xiaomi's humanoid robots work a full 8-hour shift in its EV factory
+8793,test,electrek.co,0.6535,Consumer Technology,Electric Vehicles,98.1,The strange story behind Colorado's 'no catch' free e-bike company
+33359,train,cleantechnica.com,0.7594,Consumer Technology,Electric Vehicles,95.6,"Watching The World's First Flight of the NAVEE WaveFly 5X in Suzhou, China"
+4343,val,freightwaves.com,0.7752,Consumer Technology,Electric Vehicles,94.31,"PACCAR recalls 6,185 trucks over radar braking fault"
+23150,val,clutchpoints.com,0.7365,Consumer Technology,Sports,96.56,"It's only fitting that GTA 6 is coming out on the anniversary of infamous Malice at the Palace between Pistons, Pacers"
+25160,test,clutchpoints.com,0.6776,Consumer Technology,Sports,93.18,Miami Heat's 'Vicy City'-themed arena part of $975K GTA VI collaboration
+36216,test,modernretail.co,0.7038,Consumer Technology,Sports,96.12,Carhartt is aligning with the NFL through the tradespeople building Highmark Stadium
+23987,val,awfulannouncing.com,0.64,Politics & Government,Sports,96.88,Dan Le Batard admits he deserves to be called a snitch after uncovering 'White House' story

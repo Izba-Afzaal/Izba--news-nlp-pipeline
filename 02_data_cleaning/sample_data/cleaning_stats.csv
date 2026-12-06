@@ -1,0 +1,30 @@
+﻿Metric_Group,Metric,Count,Pct_of_Raw
+Overview,Records Received (Raw),70000,100.0
+Overview,Records Removed (Total),24,0.03
+Overview,Records Remaining (Clean),69976,99.97
+Removed_Reason,missing_title,0,0.0
+Removed_Reason,missing_content,0,0.0
+Removed_Reason,invalid_url,1,0.0
+Removed_Reason,invalid_date,0,0.0
+Removed_Reason,future_date,0,0.0
+Removed_Reason,too_old_date,0,0.0
+Removed_Reason,exact_duplicate_url,0,0.0
+Removed_Reason,exact_duplicate_title,11,0.02
+Removed_Reason,exact_duplicate_content,0,0.0
+Removed_Reason,near_duplicate,11,0.02
+Removed_Reason,invalid_title_length,0,0.0
+Removed_Reason,too_short_content,0,0.0
+Removed_Reason,corrupted_text,0,0.0
+Removed_Reason,non_english,1,0.0
+Removed_Reason,boilerplate_only,0,0.0
+Field_Cleaning,urls_normalized,0,0.0
+Field_Cleaning,authors_cleaned_to_nan,1227,1.75
+Field_Cleaning,description_overlaps_deduped,22420,32.03
+Field_Cleaning,boilerplate_modified_articles,5132,7.33
+Clean_Category,sports,10000,14.29
+Clean_Category,business,9999,14.29
+Clean_Category,technology,9998,14.29
+Clean_Category,health,9997,14.29
+Clean_Category,politics,9996,14.28
+Clean_Category,energy,9995,14.28
+Clean_Category,stock,9991,14.28

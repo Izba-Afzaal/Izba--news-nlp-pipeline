@@ -1,0 +1,55 @@
+{
+  "macro": 0.9964,
+  "weighted": 0.9963,
+  "per_class": [
+    {
+      "Class_ID": 0,
+      "Category": "Politics & Government",
+      "ROC_AUC": 0.9932,
+      "ROC_AUC_%": 99.32,
+      "Support": 1697
+    },
+    {
+      "Class_ID": 1,
+      "Category": "Sports",
+      "ROC_AUC": 0.9998,
+      "ROC_AUC_%": 99.98,
+      "Support": 1480
+    },
+    {
+      "Class_ID": 2,
+      "Category": "Electric Vehicles",
+      "ROC_AUC": 0.9976,
+      "ROC_AUC_%": 99.76,
+      "Support": 947
+    },
+    {
+      "Class_ID": 3,
+      "Category": "Consumer Technology",
+      "ROC_AUC": 0.9962,
+      "ROC_AUC_%": 99.62,
+      "Support": 1597
+    },
+    {
+      "Class_ID": 4,
+      "Category": "Healthcare & Medicine",
+      "ROC_AUC": 0.9984,
+      "ROC_AUC_%": 99.84,
+      "Support": 1526
+    },
+    {
+      "Class_ID": 5,
+      "Category": "Finance & Markets",
+      "ROC_AUC": 0.9956,
+      "ROC_AUC_%": 99.56,
+      "Support": 2005
+    },
+    {
+      "Class_ID": 6,
+      "Category": "Energy & Environment",
+      "ROC_AUC": 0.9941,
+      "ROC_AUC_%": 99.41,
+      "Support": 1245
+    }
+  ]
+}

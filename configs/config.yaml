@@ -1,0 +1,214 @@
+# ==============================================================================
+# Single Source of Truth Configuration File
+# Rule: Everything used in code MUST be defined here and kept up-to-date.
+# Every pipeline run snapshots this file into its output/report directory.
+# ==============================================================================
+
+project:
+  name: "rss-news-nlp-pipeline"
+  version: "0.3.0"
+  random_state: 42
+  deterministic: true
+  use_augmentation: false  # Explicitly disabled per project requirements
+
+paths:
+  data_raw: "data/raw"
+  data_interim: "data/interim"
+  data_processed: "data/processed"
+  data_labeled: "data/labeled"
+  models_dir: "models"
+  reports_dir: "reports"
+  logs_dir: "logs"
+
+# ------------------------------------------------------------------------------
+# Step 1: Balanced 70K RSS Feeds Scraper (7 Categories x 10,000 Articles)
+# Strictly English-only, 2018+, zero duplicates, zero post-cleaning imbalance
+# ------------------------------------------------------------------------------
+scraper:
+  target_articles: 70000
+  per_category_target: 10000
+  categories:
+    - "health"
+    - "politics"
+    - "technology"
+    - "stock"
+    - "business"
+    - "energy"
+    - "sports"
+  fields:
+    - "Article_ID"
+    - "Title"
+    - "Source"
+    - "URL"
+    - "Origin"
+    - "Author"
+    - "Time"
+    - "Timezone"
+    - "Category"
+    - "Description"
+    - "Content"
+    - "Domain"
+    - "Word_Count"
+    - "Language"
+    - "Tags"
+  validation:
+    min_title_chars: 15
+    max_title_chars: 300
+    min_title_words: 3
+    min_description_chars: 30
+    max_description_chars: 1200
+    min_description_words: 5
+    min_content_chars: 300
+    min_content_words: 60
+    min_year: 2018
+    allow_future_days_tolerance: 1
+    english_only: true
+    max_non_ascii_ratio: 0.25
+    min_alpha_ratio: 0.55
+    near_duplicate_prefix_chars: 300
+    require_author: true
+    require_published_time: true
+    resolve_final_url: true
+  feeds_file: "configs/rss_feeds.yaml"
+  checkpoint_dir: "data/raw/checkpoints"
+  output_file: "data/raw/articles_raw.csv"
+  checkpoint_report_every: 1000
+  request_timeout_sec: 12
+  max_retries: 2
+  retry_backoff_sec: 1.5
+  network_down_wait_sec: 30
+  per_domain_delay_sec: 0.15
+  max_workers: 36
+  max_pages_per_feed: 1200
+  max_consecutive_empty_pages: 3
+  round_robin_batch_size: 150
+
+# ------------------------------------------------------------------------------
+# Step 2: Cleaning, Preprocessing & Feature Engineering
+# ------------------------------------------------------------------------------
+preprocessing:
+  min_content_chars: 300
+  min_word_count: 60
+  deduplicate_on:
+    - "URL"
+    - "Title"
+    - "Content"
+  remove_html: true
+  normalize_whitespace: true
+  lowercase_for_clustering: false
+  language_filter: "en"
+  output_file: "Clean_Data/clean_data.csv"
+
+feature_engineering:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  embedding_dim: 384
+  batch_size_gpu: 512
+  batch_size_cpu: 128
+  checkpoint_every: 10000
+  max_seq_length: 256
+  normalize_embeddings: true
+  dimensionality_reduction:
+    enabled: false
+    method: "none"
+  excluded_columns:
+    - "Category"
+    - "Tags"
+    - "Content"
+  tfidf_max_features: 10000
+  embeddings_output_file: "Processed_Data/article_embeddings.npy"
+  processed_metadata_csv: "Processed_Data/processed_data.csv"
+
+# ------------------------------------------------------------------------------
+# Step 3: Unsupervised Clustering & Category Labeling
+# ------------------------------------------------------------------------------
+clustering:
+  algorithm: "pending"
+  dimensionality_reduction:
+    enabled: false
+    method: "none"
+  dbscan:
+    eps: 0.35
+    min_samples: 50
+    metric: "euclidean"
+  balance_constraints:
+    enforce_balanced_clusters: true
+    min_cluster_size: 500
+    max_imbalance_ratio: 2.0
+    drop_noise_label: -1
+  output_clustered_file: "Cluster_Data/cluster_data.csv"
+  output_labeled_file: "Cluster_Data/cluster_data.csv"
+  label_map_file: "configs/label_map.json"
+
+# ------------------------------------------------------------------------------
+# Step 4: Supervised Deep Learning (Encoder-Based Transformer)
+# ------------------------------------------------------------------------------
+split:
+  test_size: 0.15
+  val_size: 0.15
+  stratify: true
+  prevent_leakage_group_col: null
+  train_file: "Train-Test_Data/train.csv"
+  val_file: "Train-Test_Data/val.csv"
+  test_file: "Train-Test_Data/test.csv"
+
+model:
+  architecture: "encoder_transformer"
+  backbone: "distilbert-base-uncased"
+  max_length: 256
+  freeze_encoder_layers: 0
+  custom_head:
+    hidden_dims: [256]
+    dropout: 0.3
+    activation: "gelu"
+    use_layer_norm: true
+
+training:
+  epochs: 5
+  batch_size: 16
+  eval_batch_size: 32
+  optimizer:
+    name: "adamw"
+    learning_rate: 2.0e-5
+    weight_decay: 0.01
+    betas: [0.9, 0.999]
+  scheduler:
+    name: "linear_warmup"
+    warmup_ratio: 0.1
+  loss_function:
+    name: "weighted_cross_entropy"
+    use_class_weights: true
+    label_smoothing: 0.0
+  early_stopping_patience: 2
+  gradient_clip_norm: 1.0
+  mixed_precision: true
+  checkpoint_dir: "Model_Result/checkpoint"
+
+thresholding:
+  enabled: true
+  strategy: "per_class_f1_tuning"
+  default_threshold: 0.5
+  search_grid_min: 0.1
+  search_grid_max: 0.9
+  search_grid_step: 0.02
+  thresholds_output_file: "Model_Result/class_thresholds.json"
+
+# ------------------------------------------------------------------------------
+# Step 5: Evaluation & Prediction
+# ------------------------------------------------------------------------------
+evaluation:
+  metrics:
+    - "precision"
+    - "recall"
+    - "f1_score"
+  averages:
+    - "macro"
+    - "weighted"
+  report_class_wise: true
+  confusion_matrix: true
+  output_dir: "Model_Result"
+
+prediction:
+  model_dir: "Model_Result"
+  use_tuned_thresholds: true
+  batch_size: 32
+  output_file: "Processed_Data/predictions.csv"

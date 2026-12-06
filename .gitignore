@@ -1,0 +1,31 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Large Model Weights, Checkpoints & Embeddings (>100 MB GitHub limit)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npy
+*.zip
+checkpoint/
+checkpoints/
+embedding_checkpoints/
+
+# Full Large Datasets (only 80-row samples are tracked)
+data/raw/
+Scraper_Data/*.csv
+Clean_Data/clean_data.csv
+Processed_Data/*.csv
+Cluster_Data/*.csv
+Train-Test_Data/*.csv
+Train-Test_Data_Relabeled_Full/*.csv
+
+# Python & Runtime Artifacts
+__pycache__/
+*.pyc
+*.tmp
+logs/
+.ipynb_checkpoints/

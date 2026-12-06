@@ -1,0 +1,28 @@
+{
+  "sample_size": 5000,
+  "random_state": 42,
+  "eval_k_clusters": 7,
+  "distance_metric": "cosine",
+  "results": [
+    {
+      "representation": "TF-IDF (10,000D, 1-2 n-grams, L2-norm)",
+      "type": "statistical_sparse",
+      "dimensions": 10000,
+      "sparsity_pct": 99.54,
+      "cosine_silhouette": 0.0147,
+      "davies_bouldin_index": 10.7524,
+      "runtime_sec": 6.99
+    },
+    {
+      "representation": "all-MiniLM-L6-v2 (384D, L2-norm, No Reduction)",
+      "type": "semantic_dense",
+      "dimensions": 384,
+      "sparsity_pct": 0.0,
+      "cosine_silhouette": 0.0953,
+      "davies_bouldin_index": 3.8683,
+      "runtime_sec": 3.34
+    }
+  ],
+  "selected_representation": "all-MiniLM-L6-v2 (384D, L2-norm, No Reduction)",
+  "selection_criterion": "Higher Cosine Silhouette Score, lower Davies-Bouldin Index, dense semantic meaning preservation (0% sparsity), and full 384D fidelity with no dimensionality reduction"
+}

@@ -1,0 +1,24 @@
+{
+  "generated_at_utc": "2026-11-30T18:19:30.060441+00:00",
+  "manual_reviewed": true,
+  "provider": "google_ai_studio",
+  "model": "gemini-3.5-flash-lite",
+  "approved_labels": {
+    "0": "Politics & Government",
+    "1": "Sports",
+    "2": "Electric Vehicles",
+    "3": "Consumer Technology",
+    "4": "Healthcare & Medicine",
+    "5": "Finance & Markets",
+    "6": "Energy & Environment"
+  },
+  "review_notes": {
+    "0": "Approved after manual inspection of 25 representative articles.",
+    "1": "Approved after manual inspection of 25 representative articles.",
+    "2": "Approved after manual inspection of 25 representative articles.",
+    "3": "Approved after manual inspection of 25 representative articles.",
+    "4": "Approved after manual inspection of 25 representative articles.",
+    "5": "Approved after manual inspection of 25 representative articles.",
+    "6": "Approved after manual inspection of 25 representative articles."
+  }
+}

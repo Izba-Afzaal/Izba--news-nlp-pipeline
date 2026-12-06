@@ -1,0 +1,99 @@
+{
+  "experiment_name": "roberta_exp4_full_69k_relabeled_6ep",
+  "random_state": 42,
+  "deterministic": true,
+  "use_augmentation": false,
+  "cleaning": {
+    "remove_outliers": false,
+    "relabel_mislabels": true,
+    "min_cosine_dist": 0.6,
+    "min_confidence": 0.93,
+    "preserve_original_split_ids": true
+  },
+  "data": {
+    "train_csv": "Train-Test_Data_Relabeled_Full/train.csv",
+    "val_csv": "Train-Test_Data_Relabeled_Full/val.csv",
+    "test_csv": "Train-Test_Data_Relabeled_Full/test.csv",
+    "input_columns": [
+      "Title",
+      "Summary",
+      "Entities"
+    ],
+    "text_separator": ". ",
+    "label_column": "Cluster_Label",
+    "id_column": "Article_ID",
+    "cluster_id_column": "Cluster_ID"
+  },
+  "model": {
+    "backbone": "roberta-base",
+    "max_length": 256,
+    "pooling": "mean",
+    "freeze_encoder_layers": 0,
+    "custom_head": {
+      "hidden_dims": [
+        384
+      ],
+      "dropout": 0.3,
+      "activation": "gelu",
+      "use_layer_norm": true
+    }
+  },
+  "training": {
+    "epochs": 6,
+    "batch_size": 16,
+    "eval_batch_size": 32,
+    "num_workers": 0,
+    "log_every_steps": 250,
+    "save_epoch_checkpoints": false,
+    "optimizer": {
+      "name": "adamw",
+      "learning_rate": 2e-05,
+      "weight_decay": 0.02,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "momentum": 0.9
+    },
+    "scheduler": {
+      "name": "cosine",
+      "warmup_ratio": 0.1
+    },
+    "loss_function": {
+      "name": "focal_loss",
+      "use_class_weights": true,
+      "class_weight_boost": {
+        "0": 1.25,
+        "3": 1.15
+      },
+      "label_smoothing": 0.05,
+      "focal_gamma": 1.5
+    },
+    "early_stopping_patience": 2,
+    "gradient_clip_norm": 1.0,
+    "mixed_precision": true
+  },
+  "thresholding": {
+    "enabled": false
+  },
+  "inference": {
+    "top2_confidence_threshold": 0.85,
+    "min_secondary_prob": 0.1
+  },
+  "outputs": {
+    "result_dir": "Model_Result/roberta_exp4_full_relabeled",
+    "best_model_path": "Model_Result/roberta_exp4_full_relabeled/best_model.pt",
+    "thresholds_path": "Model_Result/roberta_exp4_full_relabeled/class_thresholds.json",
+    "history_path": "Model_Result/roberta_exp4_full_relabeled/training_history.json",
+    "test_metrics_path": "Model_Result/roberta_exp4_full_relabeled/test_metrics.json",
+    "roc_auc_path": "Model_Result/roberta_exp4_full_relabeled/roc_auc_metrics.json",
+    "train_log": "Model_Result/roberta_exp4_full_relabeled/train.log",
+    "test_log": "Model_Result/roberta_exp4_full_relabeled/test.log",
+    "test_report": "Model_Result/roberta_exp4_full_relabeled/test_report.txt",
+    "relabel_audit_csv": "Cluster_Data/relabeling_audit_log_full_69k.csv",
+    "training_curves_png": "reports/figures/step_08_roberta_exp4_training_curves.png",
+    "confusion_matrix_png": "reports/figures/step_09_roberta_exp4_confusion_matrix.png",
+    "roc_auc_png": "reports/figures/step_09_roberta_exp4_roc_auc.png",
+    "ablation_png": "reports/figures/step_09_ablation_exp2_vs_exp4_vs_exp3.png"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "random_state": 42,
+  "input_csv": "Processed_Data/processed_data.csv",
+  "embeddings_npy": "Processed_Data/article_embeddings.npy",
+  "output_csv": "Cluster_Data/cluster_data.csv",
+  "summary_json": "Cluster_Data/summary.json",
+  "algorithms_to_compare": [
+    "kmeans",
+    "dbscan",
+    "agglomerative"
+  ],
+  "selected_algorithm": "kmeans",
+  "kmeans": {
+    "n_clusters_candidates": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "n_init": 20
+  },
+  "dbscan": {
+    "eps": 0.35,
+    "min_samples": 50,
+    "metric": "cosine"
+  },
+  "balance_constraints": {
+    "enforce_balanced_clusters": true,
+    "min_cluster_size": 500,
+    "max_imbalance_ratio": 2.5,
+    "noise_label": -1
+  },
+  "labeling": {
+    "provider": "google_ai_studio",
+    "model": "gemini-3.5-flash-lite",
+    "api_key_env_var": "GEMINI_API_KEY",
+    "samples_per_cluster": 25,
+    "manual_review_required": true
+  },
+  "selected_params": {
+    "n_clusters": 7,
+    "n_init": 20,
+    "metric": "cosine_on_l2_norm",
+    "random_state": 42
+  }
+}

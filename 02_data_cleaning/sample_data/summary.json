@@ -1,0 +1,144 @@
+{
+  "generated_at_utc": "2026-11-28T09:02:07.077580+00:00",
+  "random_state": 42,
+  "input_csv": "Scraper_Data/scrapped_data.csv",
+  "output_csv": "Clean_Data/clean_data.csv",
+  "records_received": 70000,
+  "records_removed": 24,
+  "records_remaining": 69976,
+  "removal_rate_pct": 0.03,
+  "elapsed_sec": 366.68,
+  "removed_reasons": {
+    "missing_title": 0,
+    "missing_content": 0,
+    "invalid_url": 1,
+    "invalid_date": 0,
+    "future_date": 0,
+    "too_old_date": 0,
+    "exact_duplicate_url": 0,
+    "exact_duplicate_title": 11,
+    "exact_duplicate_content": 0,
+    "near_duplicate": 11,
+    "invalid_title_length": 0,
+    "too_short_content": 0,
+    "corrupted_text": 0,
+    "non_english": 1,
+    "boilerplate_only": 0
+  },
+  "operations_stats": {
+    "urls_normalized": 0,
+    "authors_cleaned_to_nan": 1227,
+    "description_overlaps_deduped": 22420,
+    "boilerplate_modified_articles": 5132
+  },
+  "cleaning_operations_performed": [
+    "URL validation & query-parameter/fragment stripping before deduplication",
+    "Unicode NFKC normalization, HTML entity decoding, HTML tag removal, smart-quote standardization",
+    "Publisher boilerplate phrase removal (newsletter/promo/copyright/read-more)",
+    "Exact deduplication on normalized URL, normalized Title, and normalized Content SHA-256",
+    "Near-duplicate detection on first 300 normalized content characters",
+    "Date range validation (2018-01-01 to present UTC; future & pre-2018 dates removed)",
+    "Generic author byline cleaning ('Staff Reporter', 'Editorial', 'AP', 'Reuters', etc. -> NaN)",
+    "Content-to-Description overlap detection & deduplication (>=80% overlap removed from Description)",
+    "Length, corruption (non-ASCII/alpha ratio), and English language validation",
+    "Source diversity & concentration audit (global >=30% warning, per-category >=50% note)"
+  ],
+  "category_distribution": {
+    "sports": 10000,
+    "business": 9999,
+    "technology": 9998,
+    "health": 9997,
+    "politics": 9996,
+    "energy": 9995,
+    "stock": 9991
+  },
+  "source_diversity_check": {
+    "unique_sources": 87,
+    "global_threshold_pct": 30.0,
+    "per_category_threshold_pct": 50.0,
+    "global_warnings": [],
+    "per_category_warnings": [
+      {
+        "category": "sports",
+        "source": "ClutchPoints",
+        "count": 6280,
+        "share_pct": 62.8
+      },
+      {
+        "category": "stock",
+        "source": "24/7 Wall St",
+        "count": 5143,
+        "share_pct": 51.48
+      }
+    ],
+    "top_10_sources": [
+      {
+        "source": "ClutchPoints",
+        "count": 6280,
+        "share_pct": 8.97
+      },
+      {
+        "source": "24/7 Wall St",
+        "count": 5143,
+        "share_pct": 7.35
+      },
+      {
+        "source": "CleanTechnica",
+        "count": 4690,
+        "share_pct": 6.7
+      },
+      {
+        "source": "Reason",
+        "count": 4067,
+        "share_pct": 5.81
+      },
+      {
+        "source": "STAT News",
+        "count": 3976,
+        "share_pct": 5.68
+      },
+      {
+        "source": "Electrek",
+        "count": 3961,
+        "share_pct": 5.66
+      },
+      {
+        "source": "HIT Consultant",
+        "count": 3530,
+        "share_pct": 5.04
+      },
+      {
+        "source": "9to5Google",
+        "count": 2712,
+        "share_pct": 3.88
+      },
+      {
+        "source": "9to5Mac",
+        "count": 2473,
+        "share_pct": 3.53
+      },
+      {
+        "source": "ETF Trends",
+        "count": 2430,
+        "share_pct": 3.47
+      }
+    ]
+  },
+  "post_clean_verification": {
+    "duplicate_urls": 0,
+    "duplicate_titles": 0,
+    "missing_required_core": {
+      "Title": 0,
+      "Source": 0,
+      "URL": 0,
+      "Time": 0,
+      "Content": 0,
+      "Category": 0
+    },
+    "non_null_authors": 68749,
+    "nan_authors": 1227,
+    "non_empty_descriptions": 47556,
+    "avg_title_chars": 72.63,
+    "avg_content_words": 951.87
+  }
+}

@@ -1,0 +1,6 @@
+Epoch 1/6 (732.5s) | Train Loss=0.3322 Acc=86.61% | Val Loss=0.1414 Acc=94.94% Macro-F1=94.99%
+Epoch 2/6 (731.7s) | Train Loss=0.1504 Acc=94.70% | Val Loss=0.1403 Acc=95.26% Macro-F1=95.31%
+Epoch 3/6 (731.6s) | Train Loss=0.1072 Acc=96.74% | Val Loss=0.1506 Acc=95.42% Macro-F1=95.48%
+Epoch 4/6 (729.8s) | Train Loss=0.0718 Acc=98.49% | Val Loss=0.1474 Acc=95.98% Macro-F1=96.04%
+Epoch 5/6 (729.2s) | Train Loss=0.0508 Acc=99.35% | Val Loss=0.1548 Acc=96.24% Macro-F1=96.30%
+Epoch 6/6 (729.4s) | Train Loss=0.0414 Acc=99.73% | Val Loss=0.1603 Acc=96.28% Macro-F1=96.35%

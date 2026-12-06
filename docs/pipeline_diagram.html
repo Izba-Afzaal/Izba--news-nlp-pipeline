@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News Article Processing Pipeline — 9-Step Workflow</title>
+<style>
+  :root {
+    --surface-1: #f6f6f4; --surface-2: #ffffff;
+    --text-primary: #141413; --text-secondary: #52514e; --text-muted: #7b7974;
+    --border: rgba(31, 30, 29, 0.14); --border-strong: rgba(31, 30, 29, 0.28);
+    --bg-neutral: rgba(20, 20, 19, 0.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding: 24px; background: var(--surface-1); color: var(--text-primary); }
+  .wrap { max-width: 780px; margin: 0 auto; background: var(--surface-2); border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+  .th { font-size: 14px; fill: var(--text-primary); font-weight: 600; }
+  .ts { font-size: 11px; fill: var(--text-secondary); }
+  g.c-blue>rect { fill: #e6f1fb; stroke: #185fa5; }
+  g.c-purple>rect { fill: #eeedfe; stroke: #534ab7; }
+  g.c-teal>rect { fill: #e1f5ee; stroke: #0f6e56; }
+  g.c-amber>rect { fill: #faeeda; stroke: #854f0b; }
+  g.c-coral>rect { fill: #faece7; stroke: #993c1d; }
+  g.c-green>rect { fill: #eaf3de; stroke: #3b6d11; }
+  @keyframes flow { 0% { stroke-dashoffset: 24; } 100% { stroke-dashoffset: 0; } }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.82; } }
+  .step-box { cursor: pointer; }
+  .step-box:hover rect { filter: brightness(0.96); }
+  .flow-line { stroke-dasharray: 6 3; animation: flow 1s linear infinite; }
+  .active-box rect { animation: pulse 1.8s ease-in-out infinite; }
+  .stat-bar { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--text-secondary); margin: 6px 0; }
+  .bar-fill { height: 6px; border-radius: 3px; flex: 1; background: var(--bg-neutral); overflow: hidden; }
+  .bar-inner { height: 100%; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <svg id="pipeline-svg" width="100%" viewBox="0 0 680 620" role="img">
+    <title>News Article Pipeline Workflow</title>
+    <defs>
+      <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M2 1L8 5L2 9" fill="none" stroke="#7F77DD" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </marker>
+      <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M2 1L8 5L2 9" fill="none" stroke="#1D9E75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </marker>
+      <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M2 1L8 5L2 9" fill="none" stroke="#BA7517" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </marker>
+      <marker id="arrow-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M2 1L8 5L2 9" fill="none" stroke="#993C1D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </marker>
+    </defs>
+
+    <text class="th" x="340" y="28" text-anchor="middle" font-size="15">News Article Processing Pipeline</text>
+    <text class="ts" x="340" y="46" text-anchor="middle">9 steps · End-to-End AI/ML · 70K articles scraped</text>
+
+    <g class="step-box c-blue" id="step1" onclick="showDetail(1)">
+      <rect x="40" y="68" width="148" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="114" y="90" text-anchor="middle">Step 1</text>
+      <text class="ts" x="114" y="108" text-anchor="middle">Data Scraping</text>
+      <text class="ts" x="114" y="122" text-anchor="middle">70K articles · RSS</text>
+    </g>
+    <line class="flow-line" x1="190" y1="100" x2="232" y2="100" stroke="#7F77DD" stroke-width="1.5" marker-end="url(#arrow-purple)"/>
+
+    <g class="step-box c-purple" id="step2" onclick="showDetail(2)">
+      <rect x="234" y="68" width="148" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="308" y="90" text-anchor="middle">Step 2</text>
+      <text class="ts" x="308" y="108" text-anchor="middle">Data Cleaning</text>
+      <text class="ts" x="308" y="122" text-anchor="middle">Dedup · Normalize</text>
+    </g>
+    <line class="flow-line" x1="384" y1="100" x2="426" y2="100" stroke="#7F77DD" stroke-width="1.5" marker-end="url(#arrow-purple)"/>
+
+    <g class="step-box c-purple" id="step3" onclick="showDetail(3)">
+      <rect x="428" y="68" width="210" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="533" y="90" text-anchor="middle">Step 3</text>
+      <text class="ts" x="533" y="108" text-anchor="middle">Article Summarization</text>
+      <text class="ts" x="533" y="122" text-anchor="middle">LLM API · Max 5 sentences</text>
+    </g>
+
+    <line class="flow-line" x1="533" y1="134" x2="533" y2="162" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+    <line class="flow-line" x1="533" y1="168" x2="308" y2="168" stroke="#1D9E75" stroke-width="1.5"/>
+    <line class="flow-line" x1="308" y1="168" x2="308" y2="186" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+
+    <g class="step-box c-teal" id="step4" onclick="showDetail(4)">
+      <rect x="234" y="188" width="148" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="308" y="210" text-anchor="middle">Step 4</text>
+      <text class="ts" x="308" y="228" text-anchor="middle">Save Clean Data</text>
+      <text class="ts" x="308" y="242" text-anchor="middle">CSV + JSON format</text>
+    </g>
+    <line class="flow-line" x1="232" y1="220" x2="190" y2="220" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+
+    <g class="step-box c-teal" id="step5" onclick="showDetail(5)">
+      <rect x="40" y="188" width="148" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="114" y="210" text-anchor="middle">Step 5</text>
+      <text class="ts" x="114" y="228" text-anchor="middle">Feature Engineering</text>
+      <text class="ts" x="114" y="242" text-anchor="middle">NER · 384D Embeddings</text>
+    </g>
+    <line class="flow-line" x1="384" y1="220" x2="426" y2="220" stroke="#1D9E75" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+
+    <g class="step-box c-teal" id="step6" onclick="showDetail(6)">
+      <rect x="428" y="188" width="210" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="533" y="210" text-anchor="middle">Step 6</text>
+      <text class="ts" x="533" y="228" text-anchor="middle">Clustering</text>
+      <text class="ts" x="533" y="242" text-anchor="middle">K-Means · DBSCAN · Silhouette</text>
+    </g>
+
+    <line class="flow-line" x1="114" y1="254" x2="114" y2="282" stroke="#BA7517" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+    <line class="flow-line" x1="114" y1="288" x2="308" y2="288" stroke="#BA7517" stroke-width="1.5"/>
+    <line class="flow-line" x1="308" y1="288" x2="308" y2="306" stroke="#BA7517" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+    <line class="flow-line" x1="533" y1="254" x2="533" y2="282" stroke="#BA7517" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+    <line class="flow-line" x1="533" y1="288" x2="430" y2="288" stroke="#BA7517" stroke-width="1.5"/>
+
+    <g class="step-box c-amber" id="step7" onclick="showDetail(7)">
+      <rect x="234" y="308" width="148" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="308" y="330" text-anchor="middle">Step 7</text>
+      <text class="ts" x="308" y="348" text-anchor="middle">Cluster Labeling</text>
+      <text class="ts" x="308" y="362" text-anchor="middle">LLM API · Human review</text>
+    </g>
+    <line class="flow-line" x1="384" y1="340" x2="426" y2="340" stroke="#BA7517" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+    <line class="flow-line" x1="232" y1="340" x2="190" y2="340" stroke="#BA7517" stroke-width="1.5" marker-end="url(#arrow-amber)"/>
+
+    <g class="step-box c-amber" id="step7b" onclick="showDetail(7)">
+      <rect x="40" y="308" width="148" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="114" y="330" text-anchor="middle">Data Split</text>
+      <text class="ts" x="114" y="348" text-anchor="middle">Train / Val / Test</text>
+      <text class="ts" x="114" y="362" text-anchor="middle">70 / 15 / 15 + Audit</text>
+    </g>
+
+    <g class="step-box c-coral" id="step8" onclick="showDetail(8)">
+      <rect x="428" y="308" width="210" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="533" y="330" text-anchor="middle">Step 8</text>
+      <text class="ts" x="533" y="348" text-anchor="middle">Model Training</text>
+      <text class="ts" x="533" y="362" text-anchor="middle">RoBERTa-base Exp-4 (6 Ep)</text>
+    </g>
+    <line class="flow-line" x1="533" y1="374" x2="533" y2="402" stroke="#993C1D" stroke-width="1.5" marker-end="url(#arrow-coral)"/>
+
+    <g class="step-box c-coral active-box" id="step9" onclick="showDetail(9)">
+      <rect x="234" y="404" width="348" height="64" rx="10" stroke-width="1"/>
+      <text class="th" x="408" y="426" text-anchor="middle">Step 9</text>
+      <text class="ts" x="408" y="444" text-anchor="middle">Evaluation &amp; Iteration</text>
+      <text class="ts" x="408" y="458" text-anchor="middle">96.05% Acc · 96.15% F1 · 0.9964 AUC</text>
+    </g>
+
+    <g class="c-green">
+      <rect x="40" y="404" width="180" height="64" rx="10" stroke-width="1" stroke-dasharray="5 3"/>
+      <text class="th" x="130" y="426" text-anchor="middle">Final Output</text>
+      <text class="ts" x="130" y="444" text-anchor="middle">best_model.pt</text>
+      <text class="ts" x="130" y="458" text-anchor="middle">Title+Summary+Entities</text>
+    </g>
+    <line class="flow-line" x1="232" y1="436" x2="222" y2="436" stroke="#639922" stroke-width="1.5" marker-end="url(#arrow-teal)"/>
+
+    <rect x="40" y="500" width="600" height="90" rx="10" fill="none" stroke="rgba(31,30,29,0.18)" stroke-width="1"/>
+    <text class="ts" x="60" y="520" font-weight="600">Phase</text>
+    <rect x="60" y="530" width="12" height="12" rx="3" fill="#E6F1FB" stroke="#185FA5"/><text class="ts" x="78" y="540">Data Collection</text>
+    <rect x="165" y="530" width="12" height="12" rx="3" fill="#EEEDFE" stroke="#534AB7"/><text class="ts" x="183" y="540">NLP Processing</text>
+    <rect x="275" y="530" width="12" height="12" rx="3" fill="#E1F5EE" stroke="#0F6E56"/><text class="ts" x="293" y="540">Feature + Cluster</text>
+    <rect x="390" y="530" width="12" height="12" rx="3" fill="#FAEEDA" stroke="#854F0B"/><text class="ts" x="408" y="540">Label + Split</text>
+    <rect x="480" y="530" width="12" height="12" rx="3" fill="#FAECE7" stroke="#993C1D"/><text class="ts" x="498" y="540">Training + Eval</text>
+    <text class="ts" x="60" y="568">Click any step for details · Dashed arrow = data flow · Pulsing = final deliverable</text>
+  </svg>
+
+  <div id="detail-panel" style="display:none; margin-top:12px; border:1px solid var(--border); border-radius:10px; padding:14px 18px; background:var(--surface-1);">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+      <span id="detail-title" style="font-size:14px; font-weight:600;"></span>
+      <button onclick="document.getElementById('detail-panel').style.display='none'" style="font-size:12px; background:none; border:none; cursor:pointer;">Close</button>
+    </div>
+    <div id="detail-body" style="font-size:13px; color:var(--text-secondary); line-height:1.6;"></div>
+    <div id="detail-stats" style="margin-top:8px;"></div>
+  </div>
+</div>
+
+<script>
+const details = {
+  1: { title: "Step 1 — Data Scraping", body: "Collected 70,000 balanced English news articles (7 categories x 10,000) via RSS feeds with crash-safe checkpointing and 0 duplicates.", stats: [{label:"Collected articles", val:"70,000", pct:100, color:"#378ADD"}], output: "01_scraping/sample_data/scrapped_data_sample_80.csv" },
+  2: { title: "Step 2 — Data Cleaning", body: "Deduplicated URLs/titles/content, normalized Unicode (NFKC), stripped HTML/boilerplate, validated English text & dates -> 69,976 valid rows.", stats: [{label:"Clean retained", val:"69,976 (99.97%)", pct:100, color:"#534AB7"}], output: "02_data_cleaning/sample_data/clean_data_sample_80.csv" },
+  3: { title: "Step 3 — Article Summarization", body: "Generated concise <=5-sentence summaries via Google AI Studio (gemini-3.5-flash-lite) across 69,975 articles (avg 3.46 sentences).", stats: [{label:"Summarized", val:"69,975 / 69,976", pct:100, color:"#7F77DD"}], output: "03_preprocessing_and_features/sample_data/summarized_data_sample_80.csv" },
+  4: { title: "Step 4 — Save Clean & Summarized Data", body: "Stored structured intermediate outputs with preserved Article_IDs and zero category/tag leakage.", stats: [{label:"Data integrity", val:"ID preserved", pct:100, color:"#1D9E75"}], output: "03_preprocessing_and_features/sample_data/processed_data_sample_80.csv" },
+  5: { title: "Step 5 — Feature Engineering", body: "Extracted spaCy NER entities (avg 5.03/article) + encoded Title+Summary+Entities into 384-D normalized all-MiniLM-L6-v2 embeddings.", stats: [{label:"Embedding dim", val:"384-D MiniLM + NER", pct:95, color:"#0F6E56"}], output: "03_preprocessing_and_features/sample_data/processed_data_sample_80.csv" },
+  6: { title: "Step 6 — Unsupervised Clustering", body: "Evaluated K-Means, DBSCAN, and Agglomerative; selected spherical K-Means (k=7, Cosine Silhouette 0.0984, Imbalance Ratio 2.11x).", stats: [{label:"Selected K-Means", val:"k=7 balanced clusters", pct:90, color:"#1D9E75"}], output: "04_clustering_and_labeling/sample_data/cluster_data_sample_80.csv" },
+  7: { title: "Step 7 — Cluster Labeling & Split", body: "Hybrid LLM + manual cluster validation into 7 categories, stratified 70/15/15 split, and borderline mislabel fixing (336 rows fixed, 0 deleted).", stats: [{label:"Train / Val / Test", val:"70% / 15% / 15%", pct:100, color:"#BA7517"}], output: "05_data_splitting_and_relabeling/sample_data/relabeled_full_exp4/" },
+  8: { title: "Step 8 — Model Training (RoBERTa Exp-4)", body: "Fine-tuned roberta-base (124.9M params) for 6 epochs on Title+Summary+Entities using Mean Pooling, Focal Loss (gamma=1.5), Label Smoothing (0.05), and Cosine LR.", stats: [{label:"Best Epoch 6 Val Acc", val:"96.28%", pct:96, color:"#D85A30"}], output: "06_modeling_and_evaluation/configs/config_roberta_exp4_full_relabeled.json" },
+  9: { title: "Step 9 — Evaluation (10,497 Held-Out Test)", body: "Achieved 96.05% Test Accuracy, 96.15% Macro-F1, and 0.9964 Macro ROC-AUC across all 7 categories with 415/10,497 errors.", stats: [{label:"Test Acc / Macro-F1 / AUC", val:"96.05% / 96.15% / 0.9964", pct:96, color:"#993C1D"}], output: "06_modeling_and_evaluation/results/test_report.txt" }
+};
+function showDetail(n) {
+  const d = details[n]; if (!d) return;
+  document.getElementById("detail-title").textContent = d.title;
+  document.getElementById("detail-body").textContent = d.body;
+  let html = d.stats.map(s => `<div class="stat-bar"><span style="min-width:170px">${s.label}</span><div class="bar-fill"><div class="bar-inner" style="width:${s.pct}%;background:${s.color}"></div></div><span>${s.val}</span></div>`).join("");
+  html += `<div style="margin-top:6px;font-size:12px">Output: <code>${d.output}</code></div>`;
+  document.getElementById("detail-stats").innerHTML = html;
+  document.getElementById("detail-panel").style.display = "block";
+}
+</script>
+</body>
+</html>

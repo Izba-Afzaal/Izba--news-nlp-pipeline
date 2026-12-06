@@ -36,17 +36,14 @@ flowchart LR
 
 Instead of stopping at the first baseline, we followed a systematic **diagnose → hypothesize → fix → verify** loop:
 
-1. **Colab GPU Hang & Tokenizer Fork Deadlock:**
-   - *Problem:* Initial `roberta-base` training stalled silently due to Colab free GPU fallback to CPU and `RobertaTokenizerFast` deadlocking with `DataLoader(num_workers=2)`.
-   - *Solution:* Enforced `TOKENIZERS_PARALLELISM=false`, `num_workers=0`, `flush=True` progress logging, explicit CUDA assertions, and executed full 6-epoch training on Kaggle T4/P100 GPUs.
-2. **Validation Loss Drift & Overconfident Baseline Predictions (`Val Loss = 0.2993`):**
-   - *Problem:* Standard `[CLS]` pooling + Weighted Cross-Entropy on `Title + Summary` became overconfident by Epochs 4–5 (`Val Loss` climbed to `0.2993`).
-   - *Solution:* Added **`Entities`** alongside `Title + Summary`, switched to **Mean Pooling** + a **`384`-dim custom head**, replaced Cross-Entropy with **Focal Loss (`gamma=1.5`) + Label Smoothing (`0.05`) + Cosine LR + Weight Decay (`0.02`)**, and boosted weaker classes (`Politics: 1.25x`, `Consumer Tech: 1.15x`) — dropping validation loss to **`0.1603`**.
-3. **Post-Hoc Threshold Tuning Overfitting the Validation Set:**
-   - *Problem:* Wide per-class threshold grid search (`0.10–0.90`) inflated validation F1 (`95.13% → 95.33%`) but reduced held-out test accuracy (`94.90% → 94.80%`).
-   - *Solution:* Disabled post-hoc thresholding (`thresholding.enabled = false`) and used calibrated `raw_argmax`, restoring stronger generalization.
-4. **Cross-Class Label Noise (`Politics & Government` ↔ `Consumer Technology`):**
-   - *Problem:* Error analysis revealed identical `Politics ↔ Consumer Tech` confusion across multiple models caused by noisy unsupervised K-Means assignments on borderline stories (`Cosine_Dist_To_Centroid > 0.60`).
+1. **Validation Loss Drift & Overconfident Baseline Predictions (`Val Loss = 0.2993`):**
+   - *Problem:* Baseline `[CLS]` pooling + Weighted Cross-Entropy on `Title + Summary` became overconfident by Epochs 4–5 (`Val Loss` climbed to `0.2993`).
+   - *Solution:* Added **`Entities`** alongside `Title + Summary`, switched to **Mean Pooling** + a **`384`-dim custom head**, and replaced Cross-Entropy with **Focal Loss (`gamma=1.5`) + Label Smoothing (`0.05`) + Cosine LR + Weight Decay (`0.02`)** — cutting best-epoch validation loss to **`0.1603`**.
+2. **Weakest Class Bias & Post-Hoc Threshold Overfitting (`Politics` & `Consumer Technology`):**
+   - *Problem:* `Politics & Government` (`92.61%` F1) and `Consumer Technology` (`92.82%` F1) lagged behind other categories, while wide per-class threshold tuning (`0.10–0.90`) overfit `val.csv` (`95.33%`) and hurt test accuracy (`94.90% → 94.80%`).
+   - *Solution:* Applied targeted class-weight boosts (`Politics: 1.25x`, `Consumer Tech: 1.15x`) during training, disabled post-hoc thresholding (`thresholding.enabled = false`), and relied on calibrated `raw_argmax`.
+3. **Cross-Class Label Noise (`Politics & Government` ↔ `Consumer Technology`):**
+   - *Problem:* Error analysis showed identical `Politics ↔ Consumer Tech` confusion across multiple models caused by noisy unsupervised K-Means assignments on borderline stories (`Cosine_Dist_To_Centroid > 0.60`).
    - *Solution:* Applied high-confidence Confident Learning relabeling (`dist > 0.60`, `conf >= 0.93`) while keeping **100% of all `69,975` articles (`0` rows deleted)** — fixing **`336` (`0.48%`)** verified mislabels (`30` Politics→Tech, `31` Tech→Politics), cutting Politics↔Tech test errors (`63 → 41`), and lifting Test Accuracy from **`94.90% → 96.05%`** (`+120` fewer errors) over **6 epochs**.
 
 ---

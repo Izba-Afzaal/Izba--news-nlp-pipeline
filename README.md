@@ -28,6 +28,9 @@ flowchart LR
     S7b --> S7c["Step 7c: Borderline Audit<br/>336 fixed (0 deleted)"]
     S7c --> S8["Step 8-9: RoBERTa Exp-4<br/>6 Epochs, Focal + LS"]
     S8 --> OUT["96.05% Test Acc<br/>96.15% F1 | 0.9964 AUC"]
+    OUT --> S10["Stage 07: Pinecone RAG<br/>26 Chunks + MiniLM + Gemini"]
+    OUT --> S11["Stage 08: LlamaIndex MCP Agent<br/>SQLite DB + Firecrawl + GDrive"]
+    S11 --> S12["Stage 09: LangGraph Workflow<br/>6-Node Essay Generator"]
 ```
 
 ---
@@ -90,7 +93,11 @@ Izba--news-nlp-pipeline/
 ├── 03_preprocessing_and_features/         # Steps 3-5: code/, notebooks/, sample_data/ (80 rows), reports/, README.md
 ├── 04_clustering_and_labeling/            # Steps 6-7: code/, notebooks/, sample_data/ (80 rows), reports/, README.md
 ├── 05_data_splitting_and_relabeling/      # Steps 7b-7c: code/, sample_data/ (80 rows + audit), reports/, README.md
-└── 06_modeling_and_evaluation/            # Steps 8-9: RoBERTa Exp-4 code/, configs/, notebooks/, results/, reports/
+├── 06_modeling_and_evaluation/            # Steps 8-9: RoBERTa Exp-4 code/, configs/, notebooks/, results/, reports/
+│
+├── 07_rag_assistant/                      # Stage 07: Pinecone RAG + 26-chunk Knowledge Base + Gradio Colab
+├── 08_llamaindex_mcp_agent/               # Stage 08: LlamaIndex ReActAgent + SQLite DB + Firecrawl & GDrive MCP + Streamlit
+└── 09_langgraph_essay_workflow/           # Stage 09: 6-Node LangGraph Essay Generator (Intro + 3 Headings) + Streamlit
 ```
 
 ---
@@ -131,3 +138,14 @@ python Model/main.py --stage all --config Model/config_roberta_exp4_full_relabel
 | **Class Boost** | `Politics: 1.25x`, `Consumer Tech: 1.15x` | Targets the two weakest overlapping categories |
 | **Optimizer & LR** | `AdamW` (`lr=2e-5`, `wd=0.02`), `Cosine` (`warmup=0.1`) | Smooth convergence with strong regularization |
 | **Epochs & Seed** | `6` Epochs (`Best Ep 6`), `random_state=42` | Reproducible full-corpus convergence (`0` rows removed) |
+
+---
+
+## 7. Agentic AI & RAG Extensions (`Stages 07–09`)
+
+1. **Stage 07 — Project RAG Assistant ([`07_rag_assistant/`](07_rag_assistant/)):**
+   - Converts [`RAG_PROJECT_DOCUMENT.md`](07_rag_assistant/RAG_PROJECT_DOCUMENT.md) (`13,988` chars) into **`26` sentence-boundary chunks** (`max_chars=750`, `1`-sentence overlap), embeds them with `all-MiniLM-L6-v2` (`384-D`), stores them in **Pinecone Serverless** (`izba-news-nlp-rag`, cosine), and serves grounded answers via **Gemini + Gradio** in Google Colab ([`rag_pinecone_colab.ipynb`](07_rag_assistant/rag_pinecone_colab.ipynb)).
+2. **Stage 08 — LlamaIndex Multi-Tool + MCP AI Agent ([`08_llamaindex_mcp_agent/`](08_llamaindex_mcp_agent/)):**
+   - Connects **`ReActAgent`** (`gemini-3.5-flash-lite`) to **10 tools**: local **100-student SQLite DB** (`lookup_student`, `query_department_stats`), resilient **live `web_search`** (`DDGS` + Google News RSS fallback), **Google Drive & Docs MCP** (`create_google_doc`, `save_text_file_to_drive`, `list_drive_files`, `read_google_doc`), **Firecrawl MCP** (`firecrawl_scrape_url`, `firecrawl_search_web`), and the Stage 09 **LangGraph Essay tool** (`generate_structured_essay`), wrapped in a multi-theme **Streamlit UI** with live tool-call tracing.
+3. **Stage 09 — LangGraph Essay Generator Workflow ([`09_langgraph_essay_workflow/`](09_langgraph_essay_workflow/)):**
+   - A 6-node stateful **`StateGraph`** (`plan_outline -> write_introduction -> write_section_1 -> write_section_2 -> write_section_3 -> compile_essay`) generating an **Introduction + 3 Headings** from a Title and Description, with a live-streaming **Streamlit UI** (Light/Dark toggle + `.md`/`.txt` export).

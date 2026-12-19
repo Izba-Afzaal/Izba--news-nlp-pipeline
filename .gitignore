@@ -2,6 +2,9 @@
 .env
 .env.*
 !.env.example
+credentials.json
+token.json
+*.db
 
 # Large Model Weights, Checkpoints & Embeddings (>100 MB GitHub limit)
 *.pt

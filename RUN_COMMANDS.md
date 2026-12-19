@@ -83,3 +83,24 @@ python Model/main.py --stage predict --config Model/config_roberta_exp4_full_rel
   --title "Federal Reserve holds interest rates steady as tech stocks rally" \
   --summary "Wall Street indexes gained after Chair Jerome Powell emphasized inflation monitoring."
 ```
+
+## 7. Stage 07 — Project RAG Assistant (`07_rag_assistant/`)
+- Open `07_rag_assistant/rag_pinecone_colab.ipynb` in Google Colab, provide `PINECONE_API_KEY` + `GEMINI_API_KEY`, upload `07_rag_assistant/RAG_PROJECT_DOCUMENT.md`, and run all cells to launch the Gradio RAG chat interface.
+
+## 8. Stage 08 — LlamaIndex Multi-Tool + MCP AI Agent (`08_llamaindex_mcp_agent/`)
+```bash
+cd 08_llamaindex_mcp_agent
+pip install -r requirements.txt
+copy .env.example .env            # Add GEMINI_API_KEY & optional FIRECRAWL_API_KEY
+# Add your Google OAuth Desktop credentials.json for Google Drive/Docs MCP
+python setup_db.py
+python -m streamlit run app.py --server.port 8501
+```
+
+## 9. Stage 09 — LangGraph Essay Generator (`09_langgraph_essay_workflow/`)
+```bash
+cd 09_langgraph_essay_workflow
+pip install -r requirements.txt
+copy .env.example .env            # Add GEMINI_API_KEY
+python -m streamlit run app.py --server.port 8502
+```
